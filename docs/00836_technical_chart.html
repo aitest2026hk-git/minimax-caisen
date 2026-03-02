@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>00836 华润电力 W-Pattern Breakout Chart - Cai Sen's Methodology</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+
+        .chart-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #0f172a;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .chart-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .chart-header h1 {
+            font-size: 24px;
+            color: #f59e0b;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .chart-header .stock-code {
+            font-size: 18px;
+            color: #22c55e;
+            margin-bottom: 4px;
+        }
+
+        .chart-header p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .chart-title {
+            font-size: 18px;
+            color: #22c55e;
+            text-align: center;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+
+        svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        .legend-color {
+            width: 16px;
+            height: 4px;
+            border-radius: 2px;
+        }
+
+        .summary-box {
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .summary-box h3 {
+            color: #22c55e;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .summary-box p {
+            color: #86efac;
+            font-size: 14px;
+        }
+
+        .current-price {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .current-price h3 {
+            color: #38bdf8;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .current-price .price {
+            font-size: 32px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .current-price .change {
+            font-size: 14px;
+            color: #22c55e;
+        }
+
+        .stock-info {
+            background: rgba(250, 204, 21, 0.1);
+            border: 1px solid rgba(250, 204, 21, 0.3);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .stock-info h3 {
+            color: #facc15;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .stock-info p {
+            color: #fef3c7;
+            font-size: 13px;
+        }
+
+        .signal-box {
+            background: rgba(168, 85, 247, 0.1);
+            border: 1px solid rgba(168, 85, 247, 0.3);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .signal-box h3 {
+            color: #a855f7;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .signal-box p {
+            color: #d8b4fe;
+            font-size: 13px;
+        }
+
+        .target-box {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .target-box h3 {
+            color: #38bdf8;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .target-box p {
+            color: #93c5fd;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            .chart-container {
+                padding: 16px;
+            }
+
+            .legend {
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="chart-container">
+        <div class="chart-header">
+            <div class="stock-code">00836 华润电力</div>
+            <h1>China Resources Power</h1>
+            <p>Cai Sen's Methodology | W-Pattern Formation: Dec 3, 2025 - Feb 27, 2026</p>
+        </div>
+
+        <div class="chart-title">W-Pattern Breakout Confirmed - Strong Buy Signal</div>
+
+        <svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+            <!-- Background Grid -->
+            <defs>
+                <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+                    <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+                </pattern>
+                <linearGradient id="priceGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#22c55e;stop-opacity:0.3" />
+                    <stop offset="100%" style="stop-color:#22c55e;stop-opacity:0" />
+                </linearGradient>
+                <linearGradient id="wZoneGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#f59e0b;stop-opacity:0.2" />
+                    <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:0.05" />
+                </linearGradient>
+            </defs>
+
+            <rect width="100%" height="100%" fill="url(#grid)"/>
+
+            <!-- Y-Axis Labels (HKD) -->
+            <text x="10" y="45" fill="#64748b" font-size="10" font-family="monospace">26</text>
+            <text x="10" y="95" fill="#64748b" font-size="10" font-family="monospace">24</text>
+            <text x="10" y="145" fill="#64748b" font-size="10" font-family="monospace">22</text>
+            <text x="10" y="195" fill="#64748b" font-size="10" font-family="monospace">20</text>
+            <text x="10" y="245" fill="#64748b" font-size="10" font-family="monospace">18</text>
+            <text x="10" y="295" fill="#64748b" font-size="10" font-family="monospace">16</text>
+            <text x="10" y="345" fill="#64748b" font-size="10" font-family="monospace">14</text>
+            <text x="10" y="395" fill="#64748b" font-size="10" font-family="monospace">12</text>
+            <text x="10" y="445" fill="#64748b" font-size="10" font-family="monospace">10</text>
+
+            <!-- X-Axis Labels -->
+            <text x="100" y="495" fill="#64748b" font-size="10" text-anchor="middle">Dec 3 '25</text>
+            <text x="200" y="495" fill="#64748b" font-size="10" text-anchor="middle">Jan '26</text>
+            <text x="350" y="495" fill="#64748b" font-size="10" text-anchor="middle">Feb 10</text>
+            <text x="500" y="495" fill="#64748b" font-size="10" text-anchor="middle">Feb 27</text>
+            <text x="700" y="495" fill="#64748b" font-size="10" text-anchor="middle">Mar 2026</text>
+            <text x="850" y="495" fill="#64748b" font-size="10" text-anchor="middle">Current</text>
+
+            <!-- W-Pattern Zone -->
+            <path d="M 80,350
+                     Q 120,340 160,330
+                     Q 200,320 240,310
+                     L 280,290
+                     Q 320,270 360,280
+                     Q 400,290 440,310
+                     Q 480,330 520,350
+                     Q 560,370 600,360
+                     Q 640,350 680,340
+                     Q 720,330 760,310
+                     L 800,290
+                     Q 830,270 860,250"
+                  fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,4" opacity="0.4"/>
+
+            <!-- W-Shape Overlay -->
+            <!-- Left Bottom -->
+            <circle cx="180" cy="330" r="8" fill="#ef4444" stroke="#fff" stroke-width="2"/>
+            <text x="120" y="355" fill="#ef4444" font-size="10" font-weight="bold">Left Bottom</text>
+            <text x="130" y="370" fill="#ef4444" font-size="9">~14.5 HKD</text>
+
+            <!-- Right Bottom -->
+            <circle cx="420" cy="310" r="8" fill="#ef4444" stroke="#fff" stroke-width="2"/>
+            <text x="350" y="335" fill="#ef4444" font-size="10" font-weight="bold">Right Bottom</text>
+            <text x="360" y="350" fill="#ef4444" font-size="9">~15.0 HKD</text>
+
+            <!-- Neckline (Key Resistance) -->
+            <line x1="280" y1="250" x2="820" y2="250" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8,4"/>
+            <text x="700" y="240" fill="#f59e0b" font-size="11" font-weight="bold">Neckline</text>
+            <text x="720" y="255" fill="#f59e0b" font-size="9">17.5-18.0 HKD</text>
+
+            <!-- Breakout Point -->
+            <circle cx="500" cy="250" r="10" fill="#22c55e" stroke="#fff" stroke-width="3"/>
+            <polygon points="495,265 500,250 510,265" fill="#22c55e"/>
+            <text x="420" y="225" fill="#22c55e" font-size="11" font-weight="bold">BREAKOUT</text>
+            <text x="440" y="240" fill="#22c55e" font-size="9">Feb 27, 2026</text>
+
+            <!-- Target Price Lines -->
+            <!-- First Target: 20.5 -->
+            <line x1="50" y1="185" x2="870" y2="185" stroke="#3b82f6" stroke-width="2" stroke-dasharray="5,5"/>
+            <text x="60" y="180" fill="#3b82f6" font-size="11" font-weight="bold">Target 1: 20.5 HKD</text>
+            <text x="60" y="195" fill="#3b82f6" font-size="9">+14%</text>
+
+            <!-- Second Target: 23.5 -->
+            <line x1="50" y1="125" x2="870" y2="125" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="5,5"/>
+            <text x="60" y="120" fill="#8b5cf6" font-size="11" font-weight="bold">Target 2: 23.5 HKD</text>
+            <text x="60" y="135" fill="#8b5cf6" font-size="9">+30%</text>
+
+            <!-- Third Target: 25.5 -->
+            <line x1="50" y1="75" x2="870" y2="75" stroke="#ec4899" stroke-width="2" stroke-dasharray="5,5"/>
+            <text x="60" y="70" fill="#ec4899" font-size="11" font-weight="bold">Target 3: 25.5 HKD</text>
+            <text x="60" y="85" fill="#ec4899" font-size="9">+42%</text>
+
+            <!-- Price Line -->
+            <path d="M 80,360
+                     Q 120,350 160,340
+                     Q 200,330 240,300
+                     Q 280,270 320,280
+                     Q 360,290 400,310
+                     Q 440,330 480,320
+                     Q 520,310 560,270
+                     Q 600,230 640,220
+                     Q 680,210 720,200
+                     Q 760,190 800,180
+                     Q 830,170 860,160"
+                  fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+
+            <!-- Area under price -->
+            <path d="M 80,360
+                     Q 120,350 160,340
+                     Q 200,330 240,300
+                     Q 280,270 320,280
+                     Q 360,290 400,310
+                     Q 440,330 480,320
+                     Q 520,310 560,270
+                     Q 600,230 640,220
+                     Q 680,210 720,200
+                     Q 760,190 800,180
+                     Q 830,170 860,160
+                     L 860,490 L 80,490 Z"
+                  fill="url(#priceGradient)" stroke="none"/>
+
+            <!-- Current Price -->
+            <circle cx="860" cy="160" r="8" fill="#3b82f6" stroke="#fff" stroke-width="3"/>
+            <line x1="860" y1="160" x2="860" y2="490" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4,2"/>
+            <text x="780" y="145" fill="#fff" font-size="12" font-weight="bold">Current</text>
+            <text x="780" y="165" fill="#22c55e" font-size="11" font-weight="bold">~18.0-18.68 HKD</text>
+
+            <!-- W Pattern Arrows -->
+            <defs>
+                <marker id="arrowheadGreen" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#22c55e"/>
+                </marker>
+                <marker id="arrowheadRed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#ef4444"/>
+                </marker>
+            </defs>
+
+            <!-- Upward Arrow from W bottom to breakout -->
+            <line x1="180" y1="330" x2="500" y2="250" stroke="#22c55e" stroke-width="2" marker-end="url(#arrowheadGreen)"/>
+            <text x="300" y="280" fill="#22c55e" font-size="10" font-weight="bold">W-Pattern Formation</text>
+
+            <!-- Continued Uptrend -->
+            <line x1="500" y1="250" x2="860" y2="160" stroke="#22c55e" stroke-width="3" marker-end="url(#arrowheadGreen)"/>
+            <text x="650" y="200" fill="#22c55e" font-size="10" font-weight="bold">Breakout Rally</text>
+
+            <!-- Volume Bars -->
+            <rect x="90" y="460" width="15" height="20" fill="#64748b" opacity="0.3"/>
+            <rect x="130" y="450" width="15" height="30" fill="#64748b" opacity="0.3"/>
+            <rect x="170" y="440" width="15" height="40" fill="#ef4444" opacity="0.4"/>
+            <rect x="210" y="445" width="15" height="35" fill="#64748b" opacity="0.3"/>
+            <rect x="250" y="450" width="15" height="30" fill="#64748b" opacity="0.3"/>
+            <rect x="290" y="455" width="15" height="25" fill="#64748b" opacity="0.3"/>
+            <rect x="330" y="460" width="15" height="20" fill="#64748b" opacity="0.3"/>
+            <rect x="370" y="455" width="15" height="25" fill="#64748b" opacity="0.3"/>
+            <rect x="410" y="450" width="15" height="30" fill="#ef4444" opacity="0.4"/>
+            <rect x="450" y="440" width="15" height="40" fill="#64748b" opacity="0.3"/>
+            <rect x="490" y="430" width="15" height="50" fill="#22c55e" opacity="0.6"/>
+            <rect x="530" y="420" width="15" height="60" fill="#22c55e" opacity="0.7"/>
+            <rect x="570" y="415" width="15" height="65" fill="#22c55e" opacity="0.8"/>
+            <rect x="610" y="410" width="15" height="70" fill="#22c55e" opacity="0.8"/>
+            <rect x="650" y="420" width="15" height="60" fill="#22c55e" opacity="0.7"/>
+            <rect x="690" y="425" width="15" height="55" fill="#22c55e" opacity="0.7"/>
+            <rect x="730" y="430" width="15" height="50" fill="#22c55e" opacity="0.6"/>
+            <rect x="770" y="435" width="15" height="45" fill="#22c55e" opacity="0.6"/>
+            <rect x="810" y="440" width="15" height="40" fill="#22c55e" opacity="0.5"/>
+            <rect x="850" y="445" width="15" height="35" fill="#22c55e" opacity="0.5"/>
+            <text x="480" y="495" fill="#64748b" font-size="9" text-anchor="middle">Volume (High at Breakout)</text>
+        </svg>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background: #22c55e;"></div>
+                <span>Price Line</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #f59e0b;"></div>
+                <span>W-Pattern</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #ef4444;"></div>
+                <span>W Bottoms</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #3b82f6;"></div>
+                <span>Target Prices</span>
+            </div>
+        </div>
+
+        <div class="stock-info">
+            <h3>Stock Information</h3>
+            <p>00836 华润电力 (China Resources Power) | Power Generation / New Energy</p>
+            <p>P/E: 6.72 | Dividend Yield: 5.60% | Analyst Rating: 81.25% Strong Buy</p>
+        </div>
+
+        <div class="signal-box">
+            <h3>W-Pattern Breakout Status: CONFIRMED ✅</h3>
+            <p>Formation: Dec 3, 2025 - Feb 27, 2026 (~3 months) | Breakout with Volume | Target: 20.5-23.5 HKD</p>
+        </div>
+
+        <div class="target-box">
+            <h3>Price Targets</h3>
+            <p>Target 1: 20.5 HKD (+14%) | Target 2: 23.5 HKD (+30%) | Target 3: 25.5 HKD (+42%)</p>
+        </div>
+
+        <div class="summary-box">
+            <h3>Analysis Result: VALID BUY SIGNAL ✅</h3>
+            <p>W-Pattern breakout confirmed | Analyst target 23.51 HKD | Potential upside: +30% | Stop-loss: 16.5 HKD</p>
+        </div>
+
+        <div class="current-price">
+            <h3>Current Price (March 2, 2026)</h3>
+            <div class="price">HKD 18.0-18.68</div>
+            <div class="change">+2.32% (10日) | +0.84% (5日)</div>
+        </div>
+    </div>
+</body>
+</html>
