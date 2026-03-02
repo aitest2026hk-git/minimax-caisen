@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01880 中国中免 Technical Analysis Chart - Cai Sen's Methodology</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+
+        .chart-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #0f172a;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .chart-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .chart-header h1 {
+            font-size: 24px;
+            color: #38bdf8;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .chart-header .stock-code {
+            font-size: 18px;
+            color: #facc15;
+            margin-bottom: 4px;
+        }
+
+        .chart-header p {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .chart-title {
+            font-size: 18px;
+            color: #facc15;
+            text-align: center;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+
+        svg {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        .legend-color {
+            width: 16px;
+            height: 4px;
+            border-radius: 2px;
+        }
+
+        .summary-box {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .summary-box h3 {
+            color: #ef4444;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .summary-box p {
+            color: #fca5a5;
+            font-size: 14px;
+        }
+
+        .current-price {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .current-price h3 {
+            color: #38bdf8;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .current-price .price {
+            font-size: 32px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .current-price .change {
+            font-size: 14px;
+            color: #ef4444;
+        }
+
+        .stock-info {
+            background: rgba(250, 204, 21, 0.1);
+            border: 1px solid rgba(250, 204, 21, 0.3);
+            border-radius: 12px;
+            padding: 16px;
+            margin-top: 16px;
+            text-align: center;
+        }
+
+        .stock-info h3 {
+            color: #facc15;
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        .stock-info p {
+            color: #fef3c7;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            .chart-container {
+                padding: 16px;
+            }
+
+            .legend {
+                gap: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="chart-container">
+        <div class="chart-header">
+            <div class="stock-code">01880 中国中免</div>
+            <h1>China Duty Free Group</h1>
+            <p>Cai Sen's Methodology | Data: 2025 - March 2026</p>
+        </div>
+
+        <div class="chart-title">Death Cross + Strong Downtrend - Bearish</div>
+
+        <svg viewBox="0 0 900 500" xmlns="http://www.w3.org/2000/svg">
+            <!-- Background Grid -->
+            <defs>
+                <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+                    <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+                </pattern>
+                <linearGradient id="priceGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#38bdf8;stop-opacity:0.3" />
+                    <stop offset="100%" style="stop-color:#38bdf8;stop-opacity:0" />
+                </linearGradient>
+                <linearGradient id="resistanceGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#ef4444;stop-opacity:0.2" />
+                    <stop offset="100%" style="stop-color:#ef4444;stop-opacity:0.05" />
+                </linearGradient>
+                <linearGradient id="supportGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" style="stop-color:#22c55e;stop-opacity:0.2" />
+                    <stop offset="100%" style="stop-color:#22c55e;stop-opacity:0.05" />
+                </linearGradient>
+            </defs>
+
+            <rect width="100%" height="100%" fill="url(#grid)"/>
+
+            <!-- Y-Axis Labels (HKD) -->
+            <text x="10" y="45" fill="#64748b" font-size="10" font-family="monospace">110</text>
+            <text x="10" y="95" fill="#64748b" font-size="10" font-family="monospace">100</text>
+            <text x="10" y="145" fill="#64748b" font-size="10" font-family="monospace">90</text>
+            <text x="10" y="195" fill="#64748b" font-size="10" font-family="monospace">80</text>
+            <text x="10" y="245" fill="#64748b" font-size="10" font-family="monospace">70</text>
+            <text x="10" y="295" fill="#64748b" font-size="10" font-family="monospace">60</text>
+            <text x="10" y="345" fill="#64748b" font-size="10" font-family="monospace">50</text>
+            <text x="10" y="395" fill="#64748b" font-size="10" font-family="monospace">40</text>
+
+            <!-- X-Axis Labels -->
+            <text x="80" y="480" fill="#64748b" font-size="10" text-anchor="middle">2025 Q1</text>
+            <text x="220" y="480" fill="#64748b" font-size="10" text-anchor="middle">2025 Q2</text>
+            <text x="360" y="480" fill="#64748b" font-size="10" text-anchor="middle">2025 Q3</text>
+            <text x="500" y="480" fill="#64748b" font-size="10" text-anchor="middle">2025 Q4</text>
+            <text x="640" y="480" fill="#64748b" font-size="10" text-anchor="middle">Jan 2026</text>
+            <text x="780" y="480" fill="#64748b" font-size="10" text-anchor="middle">Mar 2026</text>
+
+            <!-- Resistance Zone (85-90) -->
+            <rect x="60" y="170" width="780" height="50" fill="url(#resistanceGradient)"/>
+            <line x1="60" y1="170" x2="840" y2="170" stroke="#ef4444" stroke-width="1" stroke-dasharray="5,5"/>
+            <line x1="60" y1="220" x2="840" y2="220" stroke="#ef4444" stroke-width="1" stroke-dasharray="5,5"/>
+            <text x="750" y="200" fill="#ef4444" font-size="11" font-weight="bold">Resistance</text>
+            <text x="750" y="215" fill="#ef4444" font-size="9">85-90 HKD</text>
+
+            <!-- Support Zone (72-75) -->
+            <rect x="60" y="380" width="780" height="40" fill="url(#supportGradient)"/>
+            <line x1="60" y1="380" x2="840" y2="380" stroke="#22c55e" stroke-width="1" stroke-dasharray="5,5"/>
+            <line x1="60" y1="420" x2="840" y2="420" stroke="#22c55e" stroke-width="1" stroke-dasharray="5,5"/>
+            <text x="750" y="405" fill="#22c55e" font-size="11" font-weight="bold">Support Zone</text>
+            <text x="750" y="420" fill="#22c55e" font-size="9">72-75 HKD</text>
+
+            <!-- Death Cross Zone -->
+            <rect x="500" y="45" width="340" height="100" fill="rgba(239, 68, 68, 0.1)"/>
+            <text x="670" y="80" fill="#ef4444" font-size="11" font-weight="bold">Death Cross Zone</text>
+            <text x="670" y="100" fill="#ef4444" font-size="9">50-day MA &lt; 250-day MA</text>
+
+            <!-- Bearish Trend Line -->
+            <line x1="200" y1="70" x2="750" y2="400" stroke="#ef4444" stroke-width="2" stroke-dasharray="6,3"/>
+            <text x="450" y="220" fill="#ef4444" font-size="10" transform="rotate(-25 450,220)">Lower Highs Trend</text>
+
+            <!-- Price Line -->
+            <path d="M 80,350
+                     Q 120,320 160,300
+                     Q 200,250 240,200
+                     Q 280,150 320,120
+                     Q 360,100 400,95
+                     Q 440,110 480,130
+                     Q 520,160 560,190
+                     Q 600,200 640,250
+                     Q 680,300 720,350
+                     Q 760,380 800,420"
+                  fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+
+            <!-- Area under price -->
+            <path d="M 80,350
+                     Q 120,320 160,300
+                     Q 200,250 240,200
+                     Q 280,150 320,120
+                     Q 360,100 400,95
+                     Q 440,110 480,130
+                     Q 520,160 560,190
+                     Q 600,200 640,250
+                     Q 680,300 720,350
+                     Q 760,380 800,420
+                     L 800,450 L 80,450 Z"
+                  fill="url(#priceGradient)" stroke="none"/>
+
+            <!-- Key Points -->
+            <!-- Peak at 107 -->
+            <circle cx="400" cy="95" r="8" fill="#facc15"/>
+            <text x="350" y="80" fill="#facc15" font-size="11" font-weight="bold">Peak</text>
+            <text x="365" y="95" fill="#facc15" font-size="10">~107 HKD</text>
+
+            <!-- Death Cross Point -->
+            <circle cx="560" cy="190" r="6" fill="#ef4444"/>
+            <text x="520" y="175" fill="#ef4444" font-size="10" font-weight="bold">Death Cross</text>
+
+            <!-- Current Price -->
+            <circle cx="800" cy="420" r="8" fill="#3b82f6" stroke="#fff" stroke-width="3"/>
+            <line x1="800" y1="420" x2="800" y2="450" stroke="#3b82f6" stroke-width="2" stroke-dasharray="4,2"/>
+            <text x="815" y="425" fill="#fff" font-size="12" font-weight="bold">Current</text>
+            <text x="815" y="445" fill="#38bdf8" font-size="11" font-weight="bold">~75.5 HKD</text>
+
+            <!-- Decline Arrow -->
+            <defs>
+                <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#ef4444"/>
+                </marker>
+            </defs>
+            <line x1="400" y1="70" x2="400" y2="200" stroke="#ef4444" stroke-width="2" marker-end="url(#arrowhead)"/>
+            <text x="415" y="140" fill="#ef4444" font-size="11" font-weight="bold">-30%</text>
+
+            <!-- Volume Bars (simplified) -->
+            <rect x="90" y="430" width="20" height="15" fill="#38bdf8" opacity="0.4"/>
+            <rect x="130" y="425" width="20" height="20" fill="#38bdf8" opacity="0.5"/>
+            <rect x="170" y="420" width="20" height="25" fill="#38bdf8" opacity="0.5"/>
+            <rect x="210" y="415" width="20" height="30" fill="#38bdf8" opacity="0.4"/>
+            <rect x="250" y="410" width="20" height="35" fill="#38bdf8" opacity="0.5"/>
+            <rect x="290" y="405" width="20" height="40" fill="#38bdf8" opacity="0.6"/>
+            <rect x="330" y="400" width="20" height="45" fill="#38bdf8" opacity="0.5"/>
+            <rect x="370" y="395" width="20" height="50" fill="#38bdf8" opacity="0.4"/>
+            <rect x="410" y="390" width="20" height="55" fill="#38bdf8" opacity="0.3"/>
+            <rect x="450" y="395" width="20" height="50" fill="#38bdf8" opacity="0.4"/>
+            <rect x="490" y="400" width="20" height="45" fill="#ef4444" opacity="0.5"/>
+            <rect x="530" y="405" width="20" height="40" fill="#ef4444" opacity="0.6"/>
+            <rect x="570" y="410" width="20" height="35" fill="#ef4444" opacity="0.7"/>
+            <rect x="610" y="415" width="20" height="30" fill="#ef4444" opacity="0.8"/>
+            <rect x="650" y="420" width="20" height="25" fill="#ef4444" opacity="0.7"/>
+            <rect x="690" y="425" width="20" height="20" fill="#ef4444" opacity="0.8"/>
+            <rect x="730" y="430" width="20" height="15" fill="#ef4444" opacity="0.7"/>
+            <rect x="770" y="435" width="20" height="10" fill="#ef4444" opacity="0.8"/>
+            <text x="450" y="480" fill="#64748b" font-size="9" text-anchor="middle">Volume (Higher on declines - Distribution)</text>
+
+            <!-- Key Levels -->
+            <line x1="60" y1="195" x2="840" y2="195" stroke="#ef4444" stroke-width="1" opacity="0.5"/>
+            <text x="70" y="190" fill="#ef4444" font-size="9">80 HKD</text>
+        </svg>
+
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color" style="background: #38bdf8;"></div>
+                <span>Price Line</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #ef4444;"></div>
+                <span>Bearish/Resistance</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #22c55e;"></div>
+                <span>Support</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background: #facc15;"></div>
+                <span>Key Points</span>
+            </div>
+        </div>
+
+        <div class="stock-info">
+            <h3>Stock Information</h3>
+            <p>01880 中国中免 (China Duty Free Group) | Market Cap: ~HKD 165B</p>
+        </div>
+
+        <div class="summary-box">
+            <h3>Analysis Result: BEARISH (看跌)</h3>
+            <p>Death Cross confirmed | 破底翻 NOT yet formed | Strong downtrend | -30% from peak</p>
+        </div>
+
+        <div class="current-price">
+            <h3>Current Price (March 2, 2026)</h3>
+            <div class="price">HKD 75.5</div>
+            <div class="change">-4.31% from previous close</div>
+        </div>
+    </div>
+</body>
+</html>
