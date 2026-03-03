@@ -1,0 +1,4 @@
+{
+  "success": false,
+  "error": "HTTP request error: 500, message='Internal Server Error', url='http://10.138.255.202:8080/llm/external-api/stock/get-fundamentals?symbol=03690.HK&modules=summaryDetail'"
+}

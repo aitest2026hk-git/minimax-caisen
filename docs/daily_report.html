@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cai Sen Daily Stock Analysis Report</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .header h1 {
+            font-size: 32px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #94a3b8;
+        }
+
+        .hsi-card {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
+        }
+
+        .hsi-card h2 {
+            color: #93c5fd;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .hsi-price {
+            font-size: 48px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .hsi-change {
+            font-size: 18px;
+            color: #bfdbfe;
+            margin-top: 5px;
+        }
+
+        .summary-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .stat-box {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-box .number {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .stat-box .label {
+            font-size: 12px;
+            color: #bfdbfe;
+        }
+
+        .stat-box.buy .number { color: #22c55e; }
+        .stat-box.sell .number { color: #ef4444; }
+        .stat-box.hold .number { color: #f59e0b; }
+
+        .stock-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stock-card {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 20px;
+            border-left: 4px solid;
+            transition: transform 0.2s;
+        }
+
+        .stock-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .stock-card.buy { border-left-color: #22c55e; }
+        .stock-card.sell { border-left-color: #ef4444; }
+        .stock-card.hold { border-left-color: #f59e0b; }
+        .stock-card.watch { border-left-color: #64748b; }
+
+        .stock-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .stock-code {
+            font-size: 20px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .stock-name {
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        .stock-price {
+            text-align: right;
+        }
+
+        .stock-price .price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .stock-price .change {
+            font-size: 14px;
+        }
+
+        .stock-price .change.up { color: #22c55e; }
+        .stock-price .change.down { color: #ef4444; }
+
+        .recommendation-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .recommendation-badge.buy { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
+        .recommendation-badge.sell { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+        .recommendation-badge.hold { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
+        .recommendation-badge.watch { background: rgba(100, 116, 139, 0.2); color: #94a3b8; }
+
+        .score-bar {
+            height: 8px;
+            background: #0f172a;
+            border-radius: 4px;
+            margin: 10px 0;
+            overflow: hidden;
+        }
+
+        .score-fill {
+            height: 100%;
+            border-radius: 4px;
+            transition: width 0.5s;
+        }
+
+        .score-fill.high { background: linear-gradient(90deg, #22c55e, #10b981); }
+        .score-fill.medium { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+        .score-fill.low { background: linear-gradient(90deg, #ef4444, #dc2626); }
+
+        .signals-list {
+            margin-top: 10px;
+        }
+
+        .signal-item {
+            font-size: 12px;
+            color: #94a3b8;
+            padding: 4px 0;
+            border-bottom: 1px solid rgba(100, 116, 139, 0.2);
+        }
+
+        .signal-item:last-child { border-bottom: none; }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .stock-grid { grid-template-columns: 1fr; }
+            .header h1 { font-size: 24px; }
+            .hsi-price { font-size: 36px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Cai Sen Daily Stock Analysis</h1>
+            <div class="subtitle">蔡森技術分析每日報告 | Analysis Date: 2026-03-03 15:29</div>
+        </div>
+
+        <div class="hsi-card">
+            <h2>HSI 恆生指數</h2>
+            <div class="hsi-price">26,190.24</div>
+            <div class="hsi-change">+130.39 (+0.50%)</div>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div class="number">30%</div>
+                    <div class="label">Signal Score</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">Sell</div>
+                    <div class="label">Recommendation</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">28,056</div>
+                    <div class="label">52W High</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">19,260</div>
+                    <div class="label">52W Low</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="summary-stats" style="margin-bottom: 30px;">
+            <div class="stat-box buy">
+                <div class="number">2</div>
+                <div class="label">Buy Signals</div>
+            </div>
+            <div class="stat-box hold">
+                <div class="number">2</div>
+                <div class="label">Hold</div>
+            </div>
+            <div class="stat-box sell">
+                <div class="number">2</div>
+                <div class="label">Sell Signals</div>
+            </div>
+        </div>
+<div class="stock-grid">
+        <div class="stock-card buy">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00354</div>
+                    <div class="stock-name">Chinasoft International</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$4.27</div>
+                    <div class="change up">+2.64%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge buy">Buy</span>
+            <div class="score-bar">
+                <div class="score-fill high" style="width: 80%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 80%</div>
+            <div class="signals-list">
+<div class="signal-item">• High volume activity</div><div class="signal-item">• Near 52w low - possible W-bottom</div><div class="signal-item">• Favorable risk/reward ratio</div>
+            </div>
+        </div>
+
+        <div class="stock-card buy">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">03690</div>
+                    <div class="stock-name">Meituan</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$77.40</div>
+                    <div class="change down">-4.62%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge buy">Buy</span>
+            <div class="score-bar">
+                <div class="score-fill high" style="width: 75%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 75%</div>
+            <div class="signals-list">
+<div class="signal-item">• Near 52w low - possible W-bottom</div><div class="signal-item">• Favorable risk/reward ratio</div>
+            </div>
+        </div>
+
+        <div class="stock-card hold">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">02318</div>
+                    <div class="stock-name">China Ping An</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$66.40</div>
+                    <div class="change down">-2.35%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge watch">Watch</span>
+            <div class="score-bar">
+                <div class="score-fill medium" style="width: 50%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 50%</div>
+            <div class="signals-list">
+<div class="signal-item">• Price above 30% from 52w low - potential uptrend</div><div class="signal-item">• Near 52w high - monitor for reversal</div><div class="signal-item">• Unfavorable risk/reward - downside exceeds upside</div>
+            </div>
+        </div>
+
+        <div class="stock-card hold">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00020</div>
+                    <div class="stock-name">SenseTime</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$2.32</div>
+                    <div class="change down">-9.38%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge watch">Watch</span>
+            <div class="score-bar">
+                <div class="score-fill medium" style="width: 50%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 50%</div>
+            <div class="signals-list">
+<div class="signal-item">• Price above 30% from 52w low - potential uptrend</div><div class="signal-item">• High volume activity</div><div class="signal-item">• Middle range - unclear direction</div>
+            </div>
+        </div>
+
+        <div class="stock-card hold">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00916</div>
+                    <div class="stock-name">Longyuan Power</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$8.50</div>
+                    <div class="change down">-3.41%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge hold">Hold</span>
+            <div class="score-bar">
+                <div class="score-fill medium" style="width: 60%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 60%</div>
+            <div class="signals-list">
+<div class="signal-item">• Favorable risk/reward ratio</div>
+            </div>
+        </div>
+
+        <div class="stock-card sell">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">01880</div>
+                    <div class="stock-name">China Shenhua</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$28.50</div>
+                    <div class="change down">-1.72%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge sell">Sell</span>
+            <div class="score-bar">
+                <div class="score-fill low" style="width: 35%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 35%</div>
+            <div class="signals-list">
+<div class="signal-item">• Unfavorable risk/reward - downside exceeds upside</div>
+            </div>
+        </div>
+
+        <div class="stock-card hold">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00728</div>
+                    <div class="stock-name">China Telecom</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$4.20</div>
+                    <div class="change down">-2.33%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge hold">Hold</span>
+            <div class="score-bar">
+                <div class="score-fill medium" style="width: 65%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 65%</div>
+            <div class="signals-list">
+<div class="signal-item">• High volume activity</div><div class="signal-item">• Favorable risk/reward ratio</div>
+            </div>
+        </div>
+
+        <div class="stock-card hold">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00700</div>
+                    <div class="stock-name">Tencent</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$420.00</div>
+                    <div class="change down">-2.33%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge watch">Watch</span>
+            <div class="score-bar">
+                <div class="score-fill medium" style="width: 45%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 45%</div>
+            <div class="signals-list">
+<div class="signal-item">• Price above 30% from 52w low - potential uptrend</div><div class="signal-item">• Unfavorable risk/reward - downside exceeds upside</div>
+            </div>
+        </div>
+
+        <div class="stock-card hold">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00836</div>
+                    <div class="stock-name">China Resources Power</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$15.80</div>
+                    <div class="change down">-2.47%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge watch">Watch</span>
+            <div class="score-bar">
+                <div class="score-fill medium" style="width: 50%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 50%</div>
+            <div class="signals-list">
+
+            </div>
+        </div>
+
+        <div class="stock-card sell">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00390</div>
+                    <div class="stock-name">China Mobile</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$68.00</div>
+                    <div class="change down">-2.86%</div>
+                </div>
+            </div>
+            <span class="recommendation-badge sell">Sell</span>
+            <div class="score-bar">
+                <div class="score-fill low" style="width: 30%"></div>
+            </div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: 30%</div>
+            <div class="signals-list">
+<div class="signal-item">• Near 52w high - monitor for reversal</div><div class="signal-item">• Near 52w high - possible M-top formation</div><div class="signal-item">• Unfavorable risk/reward - downside exceeds upside</div>
+            </div>
+        </div>
+
+        </div>
+
+        <div class="footer">
+            <p>本報告採用蔡森技術分析四大核心原則與十二大形態</p>
+            <p>Generated by Cai Sen Auto-Analyst | Data Source: Yahoo Finance</p>
+        </div>
+    </div>
+</body>
+</html>
