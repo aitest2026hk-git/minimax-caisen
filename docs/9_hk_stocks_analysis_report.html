@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>9 Hong Kong Stocks - Cai Sen Technical Analysis Report</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .header h1 {
+            font-size: 36px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            font-size: 18px;
+            color: #94a3b8;
+            margin-bottom: 20px;
+        }
+
+        .header .principles {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .principle-badge {
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #22c55e;
+        }
+
+        .summary-box {
+            background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(220, 38, 38, 0.3);
+        }
+
+        .summary-box h2 {
+            font-size: 24px;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .summary-box p {
+            font-size: 16px;
+            color: #fecaca;
+        }
+
+        .ranking-section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 24px;
+            color: #22c55e;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #22c55e;
+        }
+
+        .stock-card {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border-left: 5px solid;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .stock-card.buy {
+            border-left-color: #22c55e;
+        }
+
+        .stock-card.wait {
+            border-left-color: #f59e0b;
+        }
+
+        .stock-card.avoid {
+            border-left-color: #ef4444;
+        }
+
+        .stock-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .stock-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .stock-code {
+            font-size: 16px;
+            color: #94a3b8;
+            margin-left: 10px;
+        }
+
+        .score-badge {
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .score-badge.buy {
+            background: rgba(34, 197, 94, 0.2);
+            color: #22c55e;
+        }
+
+        .score-badge.wait {
+            background: rgba(245, 158, 11, 0.2);
+            color: #f59e0b;
+        }
+
+        .score-badge.avoid {
+            background: rgba(239, 68, 68, 0.2);
+            color: #ef4444;
+        }
+
+        .stock-price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        .price-change {
+            font-size: 14px;
+            color: #22c55e;
+            margin-left: 10px;
+        }
+
+        .analysis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .analysis-item {
+            background: rgba(15, 23, 42, 0.5);
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        .analysis-label {
+            font-size: 12px;
+            color: #64748b;
+            margin-bottom: 5px;
+        }
+
+        .analysis-value {
+            font-size: 14px;
+            color: #e2e8f0;
+        }
+
+        .analysis-value.pass {
+            color: #22c55e;
+        }
+
+        .analysis-value.fail {
+            color: #ef4444;
+        }
+
+        .analysis-value.warning {
+            color: #f59e0b;
+        }
+
+        .signal-box {
+            margin-top: 15px;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .signal-box.buy {
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid rgba(34, 197, 94, 0.3);
+        }
+
+        .signal-box.wait {
+            background: rgba(245, 158, 11, 0.1);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+        }
+
+        .signal-box.avoid {
+            background: rgba(239, 68, 68, 0.1);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+        }
+
+        .signal-label {
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        .signal-value {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .signal-box.buy .signal-value {
+            color: #22c55e;
+        }
+
+        .signal-box.wait .signal-value {
+            color: #f59e0b;
+        }
+
+        .signal-box.avoid .signal-value {
+            color: #ef4444;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .disclaimer {
+            background: rgba(100, 116, 139, 0.1);
+            border: 1px solid rgba(100, 116, 139, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        .disclaimer h3 {
+            color: #94a3b8;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .disclaimer p {
+            font-size: 12px;
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 24px;
+            }
+
+            .principle-badge {
+                font-size: 12px;
+                padding: 6px 12px;
+            }
+
+            .analysis-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 9 Hong Kong Stocks Analysis</h1>
+            <div class="subtitle">Cai Sen Technical Analysis | Multi-Year (2023-2026)</div>
+            <div class="subtitle">Analysis Date: March 2, 2026</div>
+            <div class="principles">
+                <span class="principle-badge">量在价先 Volume First</span>
+                <span class="principle-badge">小赔大赚 Small Losses/Big Gains</span>
+                <span class="principle-badge">严守停损 Strict Stop-Loss</span>
+                <span class="principle-badge">随势而为 Follow the Trend</span>
+            </div>
+        </div>
+
+        <div class="summary-box">
+            <h2>⚠️ No Stock Fully Meets Cai Sen Buy Criteria</h2>
+            <p>Under strict application of 4 Core Principles + 12 Patterns, none of the 9 stocks satisfy all buy conditions simultaneously.</p>
+        </div>
+
+        <div class="ranking-section">
+            <h2 class="section-title">🏆 Ranking by Buy Signal Strength</h2>
+
+            <!-- Stock 1: 03690 Meituan -->
+            <div class="stock-card buy">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">03690 美团</span>
+                        <span class="stock-code">Meituan</span>
+                    </div>
+                    <div class="score-badge buy">Score: 65%</div>
+                </div>
+                <div class="stock-price">
+                    HKD 77-81
+                    <span class="price-change">Target: 119 (+54%)</span>
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value warning">⚠️ 55% - Moderate</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value pass">✅ 80% - Good R/R</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 72 HKD</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value warning">⚠️ 55% - Recovering</div>
+                    </div>
+                </div>
+                <div class="signal-box buy">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">⚠️ PRELIMINARY BUY - Wait for confirmation</div>
+                </div>
+            </div>
+
+            <!-- Stock 2: 00916 Longyuan Power -->
+            <div class="stock-card buy">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">00916 龙源电力</span>
+                        <span class="stock-code">Longyuan Power</span>
+                    </div>
+                    <div class="score-badge buy">Score: 65%</div>
+                </div>
+                <div class="stock-price">
+                    HKD 7.24-7.57
+                    <span class="price-change">Target: 8.00 (+6%)</span>
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value warning">⚠️ 60% - Moderate</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value pass">✅ 75% - Good</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 6.5 HKD</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value warning">⚠️ 55% - Short-term bullish</div>
+                    </div>
+                </div>
+                <div class="signal-box buy">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">⚠️ PRELIMINARY BUY - Small position, strict stop</div>
+                </div>
+            </div>
+
+            <!-- Stock 3: 02202 China Coal -->
+            <div class="stock-card wait">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">02202 中煤能源</span>
+                        <span class="stock-code">China Coal Energy</span>
+                    </div>
+                    <div class="score-badge wait">Score: 55%</div>
+                </div>
+                <div class="stock-price">
+                    ~RMB 15-16
+                    <span class="price-change">YTD: +62%</span>
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value warning">⚠️ 55% - Some volume</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value warning">⚠️ 60% - Already risen</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 14 RMB</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value warning">⚠️ 50% - Overbought</div>
+                    </div>
+                </div>
+                <div class="signal-box wait">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">⚠️ WAIT - Caution, already risen significantly</div>
+                </div>
+            </div>
+
+            <!-- Stock 4: 00020 CMB -->
+            <div class="stock-card wait">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">00020 招商银行</span>
+                        <span class="stock-code">CMB (Please confirm code)</span>
+                    </div>
+                    <div class="score-badge wait">Score: 55%</div>
+                </div>
+                <div class="stock-price">
+                    ~RMB 38
+                    <span class="price-change">2025: +32%</span>
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value warning">⚠️ 55% - Average</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value warning">⚠️ 60% - Fair value</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 35 RMB</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value warning">⚠️ 55% - Range-bound</div>
+                    </div>
+                </div>
+                <div class="signal-box wait">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">⚠️ WAIT - Confirm stock code</div>
+                </div>
+            </div>
+
+            <!-- Stock 5: 00168 Shenzhen Expressway -->
+            <div class="stock-card wait">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">00168 深圳高速</span>
+                        <span class="stock-code">Shenzhen Expressway</span>
+                    </div>
+                    <div class="score-badge wait">Score: 50%</div>
+                </div>
+                <div class="stock-price">
+                    HKD 7.2-7.4
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value warning">⚠️ 50% - Weak</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value warning">⚠️ 55% - Limited</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 6.8 HKD</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value warning">⚠️ 50% - Range-bound</div>
+                    </div>
+                </div>
+                <div class="signal-box wait">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">⚠️ WAIT - No clear signal</div>
+                </div>
+            </div>
+
+            <!-- Stock 6: 00728 China Telecom -->
+            <div class="stock-card avoid">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">00728 中国电信</span>
+                        <span class="stock-code">China Telecom</span>
+                    </div>
+                    <div class="score-badge avoid">Score: 45%</div>
+                </div>
+                <div class="stock-price">
+                    HKD 4.96-4.98
+                    <span class="price-change" style="color:#ef4444">YTD: -23%</span>
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value fail">❌ 40% - Weak</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value warning">⚠️ 60% - Limited</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 4.5 HKD</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value fail">❌ 30% - Downtrend</div>
+                    </div>
+                </div>
+                <div class="signal-box avoid">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">❌ AVOID - Don't buy</div>
+                </div>
+            </div>
+
+            <!-- Stock 7: 02318 Ping An -->
+            <div class="stock-card avoid">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">02318 中国平安</span>
+                        <span class="stock-code">Ping An Insurance</span>
+                    </div>
+                    <div class="score-badge avoid">Score: 40%</div>
+                </div>
+                <div class="stock-price">
+                    HKD 66-68
+                    <span class="price-change">YTD: +67%</span>
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value fail">❌ 35% - Problem volume</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value warning">⚠️ 60% - Volatile</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 60 HKD</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value warning">⚠️ 45% - Pullback</div>
+                    </div>
+                </div>
+                <div class="signal-box avoid">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">❌ AVOID - Triple top broken</div>
+                </div>
+            </div>
+
+            <!-- Stock 8: 00354 China Software -->
+            <div class="stock-card avoid">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">00354 中国软件国际</span>
+                        <span class="stock-code">China Software International</span>
+                    </div>
+                    <div class="score-badge avoid">Score: 40%</div>
+                </div>
+                <div class="stock-price">
+                    HKD 4.03-4.27
+                    <span class="price-change" style="color:#ef4444">YTD: -42%</span>
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value fail">❌ 50% - Problem volume</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value warning">⚠️ 60% - Some support</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 3.8 HKD</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value fail">❌ 20% - Downtrend</div>
+                    </div>
+                </div>
+                <div class="signal-box avoid">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">❌ AVOID - Strong downtrend</div>
+                </div>
+            </div>
+
+            <!-- Stock 9: 01880 China Duty Free -->
+            <div class="stock-card avoid">
+                <div class="stock-header">
+                    <div>
+                        <span class="stock-name">01880 中国中免</span>
+                        <span class="stock-code">China Duty Free</span>
+                    </div>
+                    <div class="score-badge avoid">Score: 35%</div>
+                </div>
+                <div class="stock-price">
+                    HKD 75-79
+                    <span class="price-change" style="color:#ef4444">YTD: -37%</span>
+                </div>
+                <div class="analysis-grid">
+                    <div class="analysis-item">
+                        <div class="analysis-label">Volume Precedes Price</div>
+                        <div class="analysis-value fail">❌ 30% - Heavy outflow</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Small Losses/Big Gains</div>
+                        <div class="analysis-value warning">⚠️ 60% - Uncertain</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Strict Stop-Loss</div>
+                        <div class="analysis-value pass">✅ Stop: 70 HKD</div>
+                    </div>
+                    <div class="analysis-item">
+                        <div class="analysis-label">Follow the Trend</div>
+                        <div class="analysis-value fail">❌ 25% - Strong downtrend</div>
+                    </div>
+                </div>
+                <div class="signal-box avoid">
+                    <div class="signal-label">Signal</div>
+                    <div class="signal-value">❌ STRONGLY AVOID - Capital outflow, death cross</div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="disclaimer">
+            <h3>⚠️ Disclaimer</h3>
+            <p>This analysis is based on Cai Sen's technical analysis methodology (4 Core Principles + 12 Patterns) and is for educational purposes only. It does not constitute investment advice. Past performance does not guarantee future results. Always conduct your own research and consult with a financial advisor before making investment decisions. The analysis involves subjective interpretation and may not accurately predict future price movements.</p>
+        </div>
+
+        <div class="footer">
+            <p>Analysis performed by MiniMax Agent using Cai Sen's Methodology</p>
+            <p>Data as of March 2, 2026</p>
+        </div>
+    </div>
+</body>
+</html>
