@@ -10,107 +10,106 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - in production, this would be fetched from an API
-# Current data from web search March 2026
+# Stock data - Updated March 3, 2026 from web search
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 26190.24,
+        "price": 26630.54,
         "prev_close": 26059.85,
         "high_52w": 28056.10,
-        "low_52w": 19260.00,
-        "volume": 3672158893
+        "low_52w": 19260.21,
+        "volume": 3500000000
     },
     "00354": {
         "name": "Chinasoft International",
         "symbol": "00354.HK",
         "price": 4.27,
-        "prev_close": 4.16,
+        "prev_close": 4.27,
         "high_52w": 6.99,
-        "low_52w": 4.04,
-        "volume": 33932104
+        "low_52w": 4.03,
+        "volume": 32000000
     },
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
         "price": 77.40,
-        "prev_close": 81.15,
+        "prev_close": 77.40,
         "high_52w": 189.60,
-        "low_52w": 75.90,
+        "low_52w": 75.35,
         "volume": 28862140
     },
     "02318": {
         "name": "China Ping An",
         "symbol": "02318.HK",
         "price": 66.40,
-        "prev_close": 68.00,
+        "prev_close": 66.40,
         "high_52w": 74.70,
         "low_52w": 39.60,
-        "volume": 27371140
+        "volume": 36000000
     },
     "00020": {
         "name": "SenseTime",
         "symbol": "00020.HK",
         "price": 2.32,
-        "prev_close": 2.56,
+        "prev_close": 2.32,
         "high_52w": 2.94,
         "low_52w": 1.24,
-        "volume": 500000000
+        "volume": 61410000
     },
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 8.50,
-        "prev_close": 8.80,
-        "high_52w": 12.00,
-        "low_52w": 7.20,
+        "price": 7.57,
+        "prev_close": 7.39,
+        "high_52w": 8.66,
+        "low_52w": 6.62,
         "volume": 15000000
     },
     "01880": {
         "name": "China Shenhua",
         "symbol": "01880.HK",
-        "price": 28.50,
-        "prev_close": 29.00,
-        "high_52w": 38.00,
-        "low_52w": 22.00,
-        "volume": 25000000
+        "price": 44.96,
+        "prev_close": 44.96,
+        "high_52w": 45.84,
+        "low_52w": 29.05,
+        "volume": 23000000
     },
     "00728": {
         "name": "China Telecom",
         "symbol": "00728.HK",
-        "price": 4.20,
-        "prev_close": 4.30,
-        "high_52w": 5.50,
-        "low_52w": 3.80,
-        "volume": 35000000
+        "price": 4.97,
+        "prev_close": 4.96,
+        "high_52w": 6.49,
+        "low_52w": 4.86,
+        "volume": 26000000
     },
     "00700": {
         "name": "Tencent",
         "symbol": "00700.HK",
-        "price": 420.00,
-        "prev_close": 430.00,
-        "high_52w": 580.00,
-        "low_52w": 320.00,
-        "volume": 20000000
+        "price": 514.00,
+        "prev_close": 514.00,
+        "high_52w": 683.00,
+        "low_52w": 419.00,
+        "volume": 13800000
     },
     "00836": {
         "name": "China Resources Power",
         "symbol": "00836.HK",
-        "price": 15.80,
-        "prev_close": 16.20,
-        "high_52w": 22.00,
-        "low_52w": 12.50,
-        "volume": 12000000
+        "price": 18.68,
+        "prev_close": 18.91,
+        "high_52w": 21.45,
+        "low_52w": 16.90,
+        "volume": 28000000
     },
-    "00390": {
+    "00941": {
         "name": "China Mobile",
-        "symbol": "00390.HK",
-        "price": 68.00,
-        "prev_close": 70.00,
-        "high_52w": 75.00,
-        "low_52w": 55.00,
-        "volume": 18000000
+        "symbol": "00941.HK",
+        "price": 78.65,
+        "prev_close": 79.30,
+        "high_52w": 90.60,
+        "low_52w": 65.00,
+        "volume": 15000000
     }
 }
 
