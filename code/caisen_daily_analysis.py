@@ -10,12 +10,12 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - Updated March 3, 2026 from web search
+# Stock data - Updated with user corrected prices
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 26630.54,
+        "price": 25762.00,
         "prev_close": 26059.85,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
@@ -24,16 +24,16 @@ STOCKS_DATA = {
     "00354": {
         "name": "Chinasoft International",
         "symbol": "00354.HK",
-        "price": 4.27,
-        "prev_close": 4.27,
+        "price": 3.80,
+        "prev_close": 4.00,
         "high_52w": 6.99,
-        "low_52w": 4.03,
+        "low_52w": 3.50,
         "volume": 32000000
     },
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
-        "price": 77.40,
+        "price": 76.30,
         "prev_close": 77.40,
         "high_52w": 189.60,
         "low_52w": 75.35,
@@ -60,8 +60,8 @@ STOCKS_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 7.57,
-        "prev_close": 7.39,
+        "price": 7.68,
+        "prev_close": 7.80,
         "high_52w": 8.66,
         "low_52w": 6.62,
         "volume": 15000000
