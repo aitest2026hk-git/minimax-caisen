@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-03-03T16:04:35.380931",
+  "timestamp": "2026-03-03T16:13:15.902771",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
       "symbol": "^HSI",
-      "price": 25762.0,
+      "price": 25908.55,
       "prev_close": 26059.85,
       "high_52w": 28056.1,
       "low_52w": 19260.21,
@@ -13,8 +13,8 @@
     "00354": {
       "name": "Chinasoft International",
       "symbol": "00354.HK",
-      "price": 3.8,
-      "prev_close": 4.0,
+      "price": 4.2,
+      "prev_close": 4.27,
       "high_52w": 6.99,
       "low_52w": 3.5,
       "volume": 32000000
@@ -22,7 +22,7 @@
     "03690": {
       "name": "Meituan",
       "symbol": "03690.HK",
-      "price": 76.3,
+      "price": 77.4,
       "prev_close": 77.4,
       "high_52w": 189.6,
       "low_52w": 75.35,
@@ -32,7 +32,7 @@
       "name": "China Ping An",
       "symbol": "02318.HK",
       "price": 66.4,
-      "prev_close": 66.4,
+      "prev_close": 68.0,
       "high_52w": 74.7,
       "low_52w": 39.6,
       "volume": 36000000
@@ -49,8 +49,8 @@
     "00916": {
       "name": "Longyuan Power",
       "symbol": "00916.HK",
-      "price": 7.68,
-      "prev_close": 7.8,
+      "price": 7.57,
+      "prev_close": 7.39,
       "high_52w": 8.66,
       "low_52w": 6.62,
       "volume": 15000000
@@ -58,7 +58,7 @@
     "01880": {
       "name": "China Shenhua",
       "symbol": "01880.HK",
-      "price": 44.96,
+      "price": 45.04,
       "prev_close": 44.96,
       "high_52w": 45.84,
       "low_52w": 29.05,
@@ -77,7 +77,7 @@
       "name": "Tencent",
       "symbol": "00700.HK",
       "price": 514.0,
-      "prev_close": 514.0,
+      "prev_close": 511.5,
       "high_52w": 683.0,
       "low_52w": 419.0,
       "volume": 13800000
@@ -85,8 +85,8 @@
     "00836": {
       "name": "China Resources Power",
       "symbol": "00836.HK",
-      "price": 18.68,
-      "prev_close": 18.91,
+      "price": 18.91,
+      "prev_close": 18.68,
       "high_52w": 21.45,
       "low_52w": 16.9,
       "volume": 28000000
@@ -94,8 +94,8 @@
     "00941": {
       "name": "China Mobile",
       "symbol": "00941.HK",
-      "price": 78.65,
-      "prev_close": 79.3,
+      "price": 78.85,
+      "prev_close": 78.65,
       "high_52w": 90.6,
       "low_52w": 65.0,
       "volume": 15000000
@@ -115,22 +115,21 @@
     },
     "00354": {
       "trend": "bearish",
-      "price_momentum": -5.000000000000004,
-      "distance_from_high": 45.63662374821173,
-      "distance_from_low": 8.571428571428566,
-      "score": 80,
-      "recommendation": "Buy",
+      "price_momentum": -1.6393442622950678,
+      "distance_from_high": 39.91416309012876,
+      "distance_from_low": 20.000000000000004,
+      "score": 65,
+      "recommendation": "Hold",
       "signals": [
         "High volume activity",
-        "Near 52w low - possible W-bottom",
         "Favorable risk/reward ratio"
       ]
     },
     "03690": {
       "trend": "bearish",
-      "price_momentum": -1.421188630490967,
-      "distance_from_high": 59.757383966244724,
-      "distance_from_low": 1.2607830126078339,
+      "price_momentum": 0.0,
+      "distance_from_high": 59.17721518987341,
+      "distance_from_low": 2.7206370272063856,
       "score": 75,
       "recommendation": "Buy",
       "signals": [
@@ -140,7 +139,7 @@
     },
     "02318": {
       "trend": "bearish",
-      "price_momentum": 0.0,
+      "price_momentum": -2.35294117647058,
       "distance_from_high": 11.111111111111107,
       "distance_from_low": 67.67676767676768,
       "score": 55,
@@ -167,10 +166,10 @@
       ]
     },
     "00916": {
-      "trend": "bearish",
-      "price_momentum": -1.5384615384615399,
-      "distance_from_high": 11.316397228637417,
-      "distance_from_low": 16.01208459214501,
+      "trend": "bullish",
+      "price_momentum": 2.4357239512855293,
+      "distance_from_high": 12.586605080831406,
+      "distance_from_low": 14.350453172205441,
       "score": 40,
       "recommendation": "Watch",
       "signals": [
@@ -179,10 +178,10 @@
       ]
     },
     "01880": {
-      "trend": "bearish",
-      "price_momentum": 0.0,
-      "distance_from_high": 1.9197207678883128,
-      "distance_from_low": 54.76764199655766,
+      "trend": "bullish",
+      "price_momentum": 0.17793594306049443,
+      "distance_from_high": 1.7452006980802883,
+      "distance_from_low": 55.04302925989673,
       "score": 40,
       "recommendation": "Watch",
       "signals": [
@@ -205,8 +204,8 @@
       ]
     },
     "00700": {
-      "trend": "bearish",
-      "price_momentum": 0.0,
+      "trend": "bullish",
+      "price_momentum": 0.4887585532746823,
       "distance_from_high": 24.743777452415813,
       "distance_from_low": 22.673031026252982,
       "score": 50,
@@ -214,21 +213,22 @@
       "signals": []
     },
     "00836": {
-      "trend": "bearish",
-      "price_momentum": -1.2162876784769985,
-      "distance_from_high": 12.913752913752912,
-      "distance_from_low": 10.532544378698233,
-      "score": 55,
-      "recommendation": "Hold",
+      "trend": "bullish",
+      "price_momentum": 1.231263383297647,
+      "distance_from_high": 11.84149184149184,
+      "distance_from_low": 11.893491124260365,
+      "score": 40,
+      "recommendation": "Watch",
       "signals": [
-        "Near 52w high - monitor for reversal"
+        "Near 52w high - monitor for reversal",
+        "Unfavorable risk/reward - downside exceeds upside"
       ]
     },
     "00941": {
-      "trend": "bearish",
-      "price_momentum": -0.8196721311475302,
-      "distance_from_high": 13.189845474613676,
-      "distance_from_low": 21.000000000000007,
+      "trend": "bullish",
+      "price_momentum": 0.254291163382058,
+      "distance_from_high": 12.969094922737307,
+      "distance_from_low": 21.3076923076923,
       "score": 40,
       "recommendation": "Watch",
       "signals": [

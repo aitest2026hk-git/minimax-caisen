@@ -10,12 +10,12 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - Updated with user corrected prices
+# Stock data - Updated with latest prices from Yahoo Finance/Investing.com (March 3, 2026)
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 25762.00,
+        "price": 25908.55,
         "prev_close": 26059.85,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
@@ -24,8 +24,8 @@ STOCKS_DATA = {
     "00354": {
         "name": "Chinasoft International",
         "symbol": "00354.HK",
-        "price": 3.80,
-        "prev_close": 4.00,
+        "price": 4.20,
+        "prev_close": 4.27,
         "high_52w": 6.99,
         "low_52w": 3.50,
         "volume": 32000000
@@ -33,7 +33,7 @@ STOCKS_DATA = {
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
-        "price": 76.30,
+        "price": 77.40,
         "prev_close": 77.40,
         "high_52w": 189.60,
         "low_52w": 75.35,
@@ -43,7 +43,7 @@ STOCKS_DATA = {
         "name": "China Ping An",
         "symbol": "02318.HK",
         "price": 66.40,
-        "prev_close": 66.40,
+        "prev_close": 68.00,
         "high_52w": 74.70,
         "low_52w": 39.60,
         "volume": 36000000
@@ -60,8 +60,8 @@ STOCKS_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 7.68,
-        "prev_close": 7.80,
+        "price": 7.57,
+        "prev_close": 7.39,
         "high_52w": 8.66,
         "low_52w": 6.62,
         "volume": 15000000
@@ -69,7 +69,7 @@ STOCKS_DATA = {
     "01880": {
         "name": "China Shenhua",
         "symbol": "01880.HK",
-        "price": 44.96,
+        "price": 45.04,
         "prev_close": 44.96,
         "high_52w": 45.84,
         "low_52w": 29.05,
@@ -88,7 +88,7 @@ STOCKS_DATA = {
         "name": "Tencent",
         "symbol": "00700.HK",
         "price": 514.00,
-        "prev_close": 514.00,
+        "prev_close": 511.50,
         "high_52w": 683.00,
         "low_52w": 419.00,
         "volume": 13800000
@@ -96,8 +96,8 @@ STOCKS_DATA = {
     "00836": {
         "name": "China Resources Power",
         "symbol": "00836.HK",
-        "price": 18.68,
-        "prev_close": 18.91,
+        "price": 18.91,
+        "prev_close": 18.68,
         "high_52w": 21.45,
         "low_52w": 16.90,
         "volume": 28000000
@@ -105,8 +105,8 @@ STOCKS_DATA = {
     "00941": {
         "name": "China Mobile",
         "symbol": "00941.HK",
-        "price": 78.65,
-        "prev_close": 79.30,
+        "price": 78.85,
+        "prev_close": 78.65,
         "high_52w": 90.60,
         "low_52w": 65.00,
         "volume": 15000000
