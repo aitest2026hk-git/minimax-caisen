@@ -1,0 +1,1225 @@
+# Source URL: https://finance.yahoo.com/quote/3690.HK/
+# Content Length: 75820 characters
+# Extracted at: 2026-03-04 09:42:19
+#============================================================
+
+Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo Finance
+Oops, something went wrong
+[Skip to navigation](#navigation-container) [Skip to main content](#nimbus-app) [Skip to right column](#right-rail)
+### [News](https://www.yahoo.com/)
+\* [Today's news](https://www.yahoo.com/news/)
+\* [US](https://www.yahoo.com/news/us/)
+\* [Politics](https://www.yahoo.com/news/politics/)
+\* [World](https://www.yahoo.com/news/world/)
+\* [Weather](https://weather.yahoo.com/)
+\* [Climate change](https://www.yahoo.com/issues/climate-change/)
+\* [Health](https://health.yahoo.com/)
++ [Wellness](https://health.yahoo.com/wellness/)
+- [Mental health](https://health.yahoo.com/wellness/mental-health/)
+- [Sexual health](https://health.yahoo.com/wellness/sexual-health/)
+- [Dermatology](https://health.yahoo.com/wellness/dermatology/)
+- [Oral health](https://health.yahoo.com/wellness/oral-health/)
+- [Hair loss](https://health.yahoo.com/wellness/hair-loss/)
+- [Foot health](https://health.yahoo.com/wellness/foot-health/)
++ [Nutrition](https://health.yahoo.com/nutrition/)
+- [Healthy eating](https://health.yahoo.com/nutrition/healthy-eating/)
+- [Meal delivery](https://health.yahoo.com/nutrition/meal-delivery/)
+- [Weight loss](https://health.yahoo.com/nutrition/weight-loss/)
+- [Vitamins and supplements](https://health.yahoo.com/nutrition/vitamins-supplements/)
++ [Fitness](https://health.yahoo.com/fitness/)
+- [Equipment](https://health.yahoo.com/fitness/equipment/)
+- [Exercise](https://health.yahoo.com/fitness/exercise/)
++ [Women's health](https://health.yahoo.com/womens-health/)
++ [Sleep](https://health.yahoo.com/sleep/)
++ [Healthy aging](https://health.yahoo.com/healthy-aging/)
+- [Hearing](https://health.yahoo.com/healthy-aging/hearing/)
+- [Mobility](https://health.yahoo.com/healthy-aging/mobility/)
+\* [Science](https://www.yahoo.com/news/science/)
+\* [Originals](https://www.yahoo.com/guides/originals/)
+\* [Newsletters](https://news.yahoo.com/newsletters/)
+\* [Games](https://www.yahoo.com/games)
+### [Life](https://www.yahoo.com/lifestyle/)
+\* [Health](https://health.yahoo.com/)
++ [Wellness](https://health.yahoo.com/wellness/)
+- [Nutrition](https://health.yahoo.com/wellness/nutrition/)
+- [Fitness](https://health.yahoo.com/wellness/fitness/)
+- [Healthy aging](https://health.yahoo.com/wellness/healthy-aging/)
+- [Sleep](https://health.yahoo.com/wellness/sleep/)
++ [Your body](https://health.yahoo.com/your-body/)
+- [Children's health](https://health.yahoo.com/your-body/childrens-health/)
+- [Dermatology](https://health.yahoo.com/your-body/dermatology/)
+- [Foot health](https://health.yahoo.com/your-body/foot-health/)
+- [Hair loss](https://health.yahoo.com/your-body/hair-loss/)
+- [Oral health](https://health.yahoo.com/your-body/oral-health/)
+- [Sexual health](https://health.yahoo.com/your-body/sexual-health/)
+- [Weight management](https://health.yahoo.com/your-body/weight-management/)
+- [Women's health](https://health.yahoo.com/your-body/womens-health/)
++ [Conditions](https://health.yahoo.com/conditions/)
+- [Cardiovascular health](https://health.yahoo.com/conditions/cardiovascular-health/)
+- [Digestive health](https://health.yahoo.com/conditions/digestive-health/)
+- [Endocrine system](https://health.yahoo.com/conditions/endocrine-system/)
+- [Hearing](https://health.yahoo.com/conditions/hearing/)
+- [Mental health](https://health.yahoo.com/conditions/mental-health/)
+\* [Parenting](https://www.yahoo.com/lifestyle/family-relationships/)
++ [Family health](https://www.yahoo.com/lifestyle/family-relationships/)
++ [So mini ways](https://www.yahoo.com/guides/so-mini-ways/)
+\* [Style and beauty](https://www.yahoo.com/lifestyle/style-beauty/)
++ [It Figures](https://www.yahoo.com/guides/it-figures/)
++ [Unapologetically](https://www.yahoo.com/guides/unapologetically/)
+\* [Horoscopes](https://www.yahoo.com/lifestyle/horoscope/)
+\* [Shopping](https://shopping.yahoo.com/)
++ [Style](https://shopping.yahoo.com/style/)
+- [Accessories](https://shopping.yahoo.com/style/accessories/)
+- [Clothing](https://shopping.yahoo.com/style/clothing/)
+- [Luggage](https://shopping.yahoo.com/style/luggage/)
+- [Shoes](https://shopping.yahoo.com/style/shoes/)
++ [Beauty](https://shopping.yahoo.com/beauty/)
+- [Fragrance](https://shopping.yahoo.com/beauty/fragrance/)
+- [Hair](https://shopping.yahoo.com/beauty/hair/)
+- [Makeup](https://shopping.yahoo.com/beauty/makeup/)
+- [Nails](https://shopping.yahoo.com/beauty/nails/)
+- [Skincare](https://shopping.yahoo.com/beauty/skincare/)
+- [Sunscreen](https://shopping.yahoo.com/beauty/sunscreen/)
++ [Health](https://shopping.yahoo.com/health/)
+- [Dental](https://shopping.yahoo.com/health/dental/)
+- [Fitness](https://shopping.yahoo.com/health/fitness/)
+- [Hair loss](https://shopping.yahoo.com/health/hair-loss/)
+- [Hearing](https://shopping.yahoo.com/health/hearing/)
+- [Mental health](https://shopping.yahoo.com/health/mental-health/)
+- [Mobility](https://shopping.yahoo.com/health/mobility/)
+- [Nutrition](https://shopping.yahoo.com/health/nutrition/)
+- [Personal care](https://shopping.yahoo.com/health/personal-care/)
+- [Sexual health](https://shopping.yahoo.com/health/sexual-health/)
+- [Sleep](https://shopping.yahoo.com/health/sleep/)
+- [Women's health](https://shopping.yahoo.com/health/womens-health/)
+- [Home decor](https://shopping.yahoo.com/home-garden/home-decor/)
++ [Home and garden](https://shopping.yahoo.com/home-garden/)
+- [Bath](https://shopping.yahoo.com/home-garden/bath/)
+- [Bedding](https://shopping.yahoo.com/home-garden/bedding/)
+- [Cleaning](https://shopping.yahoo.com/home-garden/cleaning/)
+- [Gardening](https://shopping.yahoo.com/home-garden/gardening/)
+- [Home decor](https://shopping.yahoo.com/home-garden/home-decor/)
+- [Home improvement](https://shopping.yahoo.com/home-garden/home-improvement/)
+- [Kitchen](https://shopping.yahoo.com/home-garden/kitchen/)
+- [Outdoor](https://shopping.yahoo.com/home-garden/outdoor/)
++ [Pets](https://shopping.yahoo.com/pets/)
++ [Tech](https://shopping.yahoo.com/tech/)
+- [Accessories](https://shopping.yahoo.com/tech/accessories/)
+- [Audio](https://shopping.yahoo.com/tech/audio/)
+- [Auto](https://shopping.yahoo.com/tech/auto/)
+- [Computers](https://shopping.yahoo.com/tech/computing/)
+- [Phones](https://shopping.yahoo.com/tech/phones/)
+- [Smart home](https://shopping.yahoo.com/tech/smart-home/)
+- [Streaming](https://shopping.yahoo.com/tech/streaming/)
+- [TVs](https://shopping.yahoo.com/tech/tvs/)
++ [Gift ideas](https://shopping.yahoo.com/gift-ideas/)
+- [Best gifts for men](https://shopping.yahoo.com/gift-ideas/article/best-gift-ideas-for-men-200430444.html)
+- [Best gift cards](https://shopping.yahoo.com/gift-ideas/article/best-gift-cards-184432258.html)
+- [Best gifts for mom](https://shopping.yahoo.com/gift-ideas/article/best-gifts-for-mom-172933189.html)
+- [Best gifts for teens](https://shopping.yahoo.com/gift-ideas/article/best-gifts-for-teens-185109070.html)
+- [Best gifts for couples](https://shopping.yahoo.com/gift-ideas/article/the-best-gifts-for-couples-that-theyll-both-enjoy-172612914.html)
+- [Best gifts for sister-in-law](https://shopping.yahoo.com/gift-ideas/article/best-gifts-for-sister-in-law-183727870.html)
+- [Best gifts for girlfriends](https://www.yahoo.com/lifestyle/gift-ideas/article/best-gifts-for-girlfriend-181221554.html)
+- [Best gifts for grandma](https://shopping.yahoo.com/gift-ideas/article/best-gifts-for-grandma-161601644.html)
+- [Best gifts for sisters](https://shopping.yahoo.com/gift-ideas/article/best-gifts-for-sisters-201742159.html)
+- [Best gifts for husbands](https://shopping.yahoo.com/gift-ideas/article/best-gifts-for-husband-164048138.html)
+- [Best birthday gifts for her](https://shopping.yahoo.com/gift-ideas/article/birthday-gifts-for-her-214215513.html)
+- [Best get well soon gifts](https://shopping.yahoo.com/gift-ideas/article/best-get-well-soon-gifts-163733353.html)
+- [Best travel gifts](https://shopping.yahoo.com/gift-ideas/article/the-best-travel-gifts-for-the-jet-setters-in-your-life-according-to-frequent-fliers-173720063.html)
+- [Best gifts for mother-in-law](https://shopping.yahoo.com/gift-ideas/article/best-gifts-for-mother-in-law-170519303.html)
+- [Best anniversary gifts for wife](https://shopping.yahoo.com/gift-ideas/article/anniversary-gift-wife-180730480.html)
++ [Stores](https://shopping.yahoo.com/stores/)
+- [Amazon](https://shopping.yahoo.com/stores/amazon/)
+- [Best Buy](https://shopping.yahoo.com/stores/best-buy/)
+- [Coach Outlet](https://shopping.yahoo.com/stores/coach-outlet/)
+- [Home Depot](https://shopping.yahoo.com/stores/home-depot/)
+- [Kate Spade New York](https://shopping.yahoo.com/stores/kate-spade-new-york/)
+- [Lowes](https://shopping.yahoo.com/stores/lowes/)
+- [Macy's](https://shopping.yahoo.com/stores/macys/)
+- [Nordstrom](https://shopping.yahoo.com/stores/nordstrom/)
+- [Sephora](https://shopping.yahoo.com/stores/sephora/)
+- [Sur La Table](https://shopping.yahoo.com/stores/sur-la-table/)
+- [Target](https://shopping.yahoo.com/stores/target/)
+- [Ulta](https://shopping.yahoo.com/stores/ulta-beauty/)
+- [Walmart](https://shopping.yahoo.com/stores/walmart/)
+- [Wayfair](https://shopping.yahoo.com/stores/wayfair/)
+- [Zappos](https://shopping.yahoo.com/stores/zappos/)
++ [Shopping Guides](https://shopping.yahoo.com/guides/)
+- [Best cordless stick vacuums](https://shopping.yahoo.com/home-garden/cleaning/article/best-cordless-stick-vacuums-194920452.html)
+- [Best water bottles](https://shopping.yahoo.com/home-garden/kitchen/article/best-water-bottles-151922237.html)
+- [Best vacuums](https://shopping.yahoo.com/home-garden/cleaning/article/best-vacuums-tested-and-reviewed-220428339.html)
+- [Best air fryers](https://shopping.yahoo.com/home-garden/kitchen/article/best-air-fryers-191551179.html)
+- [Best luggage](https://shopping.yahoo.com/style/luggage/article/best-luggage-185322761.html)
+- [Best jeans](https://shopping.yahoo.com/style/clothing/article/best-jeans-193623018.html)
+- [Best bras](https://shopping.yahoo.com/style/clothing/article/best-bras-152359298.html)
+- [Best nontoxic nail polish](https://shopping.yahoo.com/beauty/nails/article/the-best-non-toxic-nail-polish-201830177.html)
+- [Best under eye cream](https://shopping.yahoo.com/beauty/skincare/article/best-under-eye-creams-223255282.html)
+- [Best skin tightening creams](https://shopping.yahoo.com/beauty/skincare/article/best-skin-tightening-creams-212112383.html)
+- [Best coffee makers](https://shopping.yahoo.com/home-garden/kitchen/article/best-single-serve-coffee-maker-215624408.html)
+- [Best comforters](https://shopping.yahoo.com/home-garden/bedding/article/best-comforters-182052430.html)
+- [Best mops](https://shopping.yahoo.com/home-garden/cleaning/article/best-mops-191618379.html)
+- [Best Hoka shoes for walking](https://shopping.yahoo.com/style/shoes/article/best-hoka-shoes-for-walking-153232234.html)
+- [Best instant pot](https://shopping.yahoo.com/home-garden/kitchen/article/best-instant-pot-191632372.html)
++ [Deals](https://shopping.yahoo.com/deals/)
++ [Toys and games](https://shopping.yahoo.com/toys-games/)
++ [General](https://shopping.yahoo.com/general/)
+\* [Food](https://www.yahoo.com/lifestyle/food-drink/)
+\* [Travel](https://travel.yahoo.com/)
+\* [Autos](https://autos.yahoo.com/)
++ [EV & Future Tech](https://autos.yahoo.com/ev-and-future-tech/)
++ [Classic & Collector](https://autos.yahoo.com/classic-and-collector/)
++ [Deals & Buying Guides](https://autos.yahoo.com/deals-and-buying-guides/)
++ [Ownership](https://autos.yahoo.com/ownership/)
++ [Safety & Recalls](https://autos.yahoo.com/safety-and-recalls/)
++ [Policy & Environment](https://autos.yahoo.com/policy-and-environment/)
++ [New Vehicles & Reviews](https://autos.yahoo.com/new-vehicles-and-reviews/)
++ [Auto Shows](https://autos.yahoo.com/auto-shows/)
++ [General](https://autos.yahoo.com/general/)
++ [People & Culture](https://autos.yahoo.com/people-and-culture/)
+\* [Gift ideas](https://shopping.yahoo.com/gift-ideas/)
+\* [Buying guides](https://shopping.yahoo.com/guides/)
+### [Entertainment](https://www.yahoo.com/entertainment/)
+\* [Celebrity](https://www.yahoo.com/entertainment/celebrity/)
+\* [TV](https://www.yahoo.com/entertainment/tv/)
+\* [Movies](https://www.yahoo.com/entertainment/movies/)
+\* [Music](https://www.yahoo.com/entertainment/music/)
+\* [How to Watch](https://www.yahoo.com/guides/how-to-watch/)
+\* [Interviews](https://www.yahoo.com/guides/interviews/)
+\* [Videos](https://www.yahoo.com/guides/videos/)
+### [Finance](https://finance.yahoo.com/)
+\* [My Portfolio](https://finance.yahoo.com/portfolios/)
+\* [News](https://finance.yahoo.com/news/)
++ [Latest](https://finance.yahoo.com/topic/latest-news/)
++ [Originals](https://finance.yahoo.com/topic/yahoo-finance-originals/)
++ [Premium news](https://finance.yahoo.com/topic/premium-news)
++ [Newsletters](https://finance.yahoo.com/news/sign-up-for-yahoo-finances-morning-brief-174158888.html/)
++ [Stock market](https://finance.yahoo.com/topic/stock-market-news/)
++ [Crypto](https://finance.yahoo.com/topic/crypto/)
++ [Earnings](https://finance.yahoo.com/topic/earnings/)
++ [Tariffs](https://finance.yahoo.com/topic/tariffs/)
++ [Tax Insights via H&R Block](https://finance.yahoo.com/topic/hrb-2026/)
++ [More Topics](https://finance.yahoo.com/news/)
+- [Economies](https://finance.yahoo.com/topic/economic-news/)
+- [Tech](https://finance.yahoo.com/topic/tech/)
+- [Housing](https://finance.yahoo.com/topic/housing-market/)
+\* [Markets](https://finance.yahoo.com/markets/)
++ [Stocks](https://finance.yahoo.com/markets/stocks/)
+- [Most active](https://finance.yahoo.com/markets/stocks/most-active/)
+- [Day gainers](https://finance.yahoo.com/markets/stocks/gainers/)
+- [Day losers](https://finance.yahoo.com/markets/stocks/losers/)
+- [Trending](https://finance.yahoo.com/markets/stocks/trending/)
+- [Highest dividend](https://finance.yahoo.com/markets/stocks/highest-dividend/)
+- [Small cap](https://finance.yahoo.com/markets/stocks/small-cap-stocks/)
+- [Large cap](https://finance.yahoo.com/markets/stocks/large-cap-stocks/)
+- [Most expensive](https://finance.yahoo.com/markets/stocks/most-expensive-stocks/)
+- [Highest beta](https://finance.yahoo.com/markets/stocks/highest-beta-stocks/)
+- [Pink sheet](https://finance.yahoo.com/markets/stocks/pink-sheet-stocks/)
+- [Unusual volume](https://finance.yahoo.com/markets/stocks/unusual-volume-stocks/)
++ [Crypto](https://finance.yahoo.com/markets/crypto/all/)
+- [Most active](https://finance.yahoo.com/markets/crypto/most-active/)
+- [Day gainers](https://finance.yahoo.com/markets/crypto/gainers/)
+- [Day losers](https://finance.yahoo.com/markets/crypto/losers/)
++ [Prediction markets](https://finance.yahoo.com/markets/prediction/trending/)
+- [Finance](https://finance.yahoo.com/markets/prediction/finance/)
+- [Crypto](https://finance.yahoo.com/markets/prediction/crypto/)
+- [Equities](https://finance.yahoo.com/markets/prediction/equities/)
+- [Earnings](https://finance.yahoo.com/markets/prediction/earnings/)
+- [Tech](https://finance.yahoo.com/markets/prediction/tech/)
+- [Economy](https://finance.yahoo.com/markets/prediction/economy/)
++ [Private companies](https://finance.yahoo.com/markets/private-companies/highest-valuation/)
+- [52 week gainers](https://finance.yahoo.com/markets/private-companies/52-week-gainers/)
+- [Recently funded](https://finance.yahoo.com/markets/private-companies/recently-funded/)
+- [Most funded](https://finance.yahoo.com/markets/private-companies/most-funded/)
++ [Options](https://finance.yahoo.com/markets/options/most-active/)
+- [Day gainers](https://finance.yahoo.com/markets/options/gainers/)
+- [Day losers](https://finance.yahoo.com/markets/options/losers/)
+- [Highest open interest](https://finance.yahoo.com/markets/options/highest-open-interest/)
+- [Highest implied volatility](https://finance.yahoo.com/markets/options/highest-implied-volatility/)
++ [Sectors](https://finance.yahoo.com/sectors/)
+- [Technology](https://finance.yahoo.com/sectors/technology/)
+- [Financial services](https://finance.yahoo.com/sectors/financial-services/)
+- [Consumer cyclical](https://finance.yahoo.com/sectors/consumer-cyclical/)
+- [Communication services](https://finance.yahoo.com/sectors/communication-services/)
+- [Healthcare](https://finance.yahoo.com/sectors/healthcare/)
+- [Industrials](https://finance.yahoo.com/sectors/industrials/)
+- [Consumer defensive](https://finance.yahoo.com/sectors/consumer-defensive/)
+- [Energy](https://finance.yahoo.com/sectors/energy/)
+- [Basic materials](https://finance.yahoo.com/sectors/basic-materials/)
+- [Real estate](https://finance.yahoo.com/sectors/real-estate/)
+- [Utilities](https://finance.yahoo.com/sectors/utilities/)
++ [Treasury bonds](https://finance.yahoo.com/markets/bonds/)
++ [Futures](https://finance.yahoo.com/markets/commodities/)
++ [Currencies](https://finance.yahoo.com/markets/currencies/ )
++ [World indices](https://finance.yahoo.com/markets/world-indices/)
++ [ETFs](https://finance.yahoo.com/markets/etfs/)
+\* [Research](https://finance.yahoo.com/research-hub/screener/)
++ [Stock picks](https://finance.yahoo.com/stock-picks)
++ [Screeners](https://finance.yahoo.com/research-hub/screener/)
+- [Stocks](https://finance.yahoo.com/research-hub/screener/equity/)
+- [Most shorted](https://finance.yahoo.com/research-hub/screener/most\_shorted\_stocks/)
+- [Most active penny stocks](https://finance.yahoo.com/research-hub/screener/most\_active\_penny\_stocks/)
+- [Analyst strong buy](https://finance.yahoo.com/research-hub/screener/analyst\_strong\_buy\_stocks/)
++ [Calendar](https://finance.yahoo.com/calendar/)
+- [Earnings](https://finance.yahoo.com/calendar/earnings/)
+- [Stock splits](https://finance.yahoo.com/calendar/splits/)
+- [IPOs](https://finance.yahoo.com/calendar/ipo/)
+- [Economic events](https://finance.yahoo.com/calendar/economic/)
++ [Stock comparison](https://finance.yahoo.com/compare/)
+- [NVDA vs INTC](https://finance.yahoo.com/compare?comps=NVDA,INTC)
+- [NVDA vs AMD](https://finance.yahoo.com/compare?comps=NVDA,AMD)
+- [GOOG vs AMZN](https://finance.yahoo.com/compare?comps=GOOG,AMZN)
+- [AAPL vs MSFT](https://finance.yahoo.com/compare?comps=AAPL,MSFT)
+- [TSLA vs RIVN](https://finance.yahoo.com/compare?comps=TSLA,RIVN)
++ [Currency converter](https://finance.yahoo.com/currency-converter/)
++ [Advanced charts](https://finance.yahoo.com/chart/%5EGSPC/)
++ [Investment ideas](/about/plans/select-plan/investmentIdeas/?.done=%2Fresearch%2Ftrade-ideas%3Fncid%3Ddcm\_306158753\_490172245\_127172993&ncid=dcm\_306158753\_490172245\_127172993)
++ [Research reports](/about/plans/select-plan/researchReports/?.done=%2Fresearch%3Fncid%3Ddcm\_306158756\_490172245\_127172993&ncid=dcm\_306158756\_490172245\_127172993)
+\* [Community](https://finance.yahoo.com/community/)
+\* [Personal Finance](https://finance.yahoo.com/personal-finance/)
++ [My Money](https://finance.yahoo.com/my-money/)
++ [Credit cards](https://finance.yahoo.com/personal-finance/credit-cards/)
+- [Compare Credit Cards](https://finance.yahoo.com/personal-finance/credit-cards/compare/)
+- [Best 0% APR cards](https://finance.yahoo.com/personal-finance/credit-cards/article/best-zero-percent-apr-credit-cards-202429925.html)
+- [Best balance transfer cards](https://finance.yahoo.com/personal-finance/credit-cards/article/best-balance-transfer-credit-cards-123841213.html)
+- [Best rewards cards](https://finance.yahoo.com/personal-finance/credit-cards/article/best-rewards-credit-cards-172941111.html)
+- [Best travel cards](https://finance.yahoo.com/personal-finance/credit-cards/article/best-travel-rewards-credit-card-172745542.html)
++ [Banking](https://finance.yahoo.com/personal-finance/banking/)
+- [Best CD rates](https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-201308688.html)
+- [Best high-yield savings accounts](https://finance.yahoo.com/personal-finance/banking/article/best-high-yield-savings-account-171334498.html)
+- [Best money market accounts](https://finance.yahoo.com/personal-finance/banking/article/4-percent-interest-money-market-accounts-160154289.html)
+- [Best free checking accounts](https://finance.yahoo.com/personal-finance/banking/article/best-free-checking-accounts-195709452.html)
+- [Best online banks](https://finance.yahoo.com/personal-finance/banking/article/best-online-banks-225003422.html)
++ [Mortgage](https://finance.yahoo.com/personal-finance/mortgages/)
+- [Best mortgage lenders](https://finance.yahoo.com/personal-finance/mortgages/article/best-mortgage-lenders-173044403.html)
+- [Lowest mortgage rates](https://finance.yahoo.com/personal-finance/mortgages/article/8-strategies-for-getting-the-lowest-mortgage-rate-possible-in-2026-224601956.html)
+- [Mortgage refinance](https://finance.yahoo.com/personal-finance/mortgages/article/refinance-mortgage-162831396.html)
+- [First time homebuyer](https://finance.yahoo.com/personal-finance/mortgages/article/first-time-home-buyer-195246478.html)
+- [Mortgage payment calculator](https://finance.yahoo.com/personal-finance/calculators/mortgage-payment-calculator/)
+- [Home affordability calculator](https://finance.yahoo.com/personal-finance/calculators/how-much-home-can-i-afford/)
++ [Insurance](https://finance.yahoo.com/personal-finance/insurance/)
+- [Find car insurance](https://finance.yahoo.com/personal-finance/insurance/article/cheap-car-insurance-152307402.html)
+- [Types of car insurance](https://finance.yahoo.com/personal-finance/insurance/article/types-of-car-insurance-175724082.html)
+- [Find life insurance](https://finance.yahoo.com/personal-finance/insurance/article/what-is-life-insurance-200844307.html)
++ [Taxes](https://finance.yahoo.com/personal-finance/taxes/)
+- [How to file](https://finance.yahoo.com/personal-finance/taxes/article/irs-direct-file-230748915.html)
+- [Tax brackets and rates](https://finance.yahoo.com/personal-finance/taxes/article/tax-brackets-165854746.html)
+- [Child tax credit](https://finance.yahoo.com/personal-finance/taxes/article/child-tax-credit-2023-170245284.html)
+- [Tax extension](https://finance.yahoo.com/personal-finance/taxes/article/tax-extension-220004592.html)
+- [Tax refund status](https://finance.yahoo.com/personal-finance/taxes/article/wheres-my-refund-223612874.html)
++ [Student loans](https://finance.yahoo.com/personal-finance/student-loans/)
+- [Federal vs. private](https://finance.yahoo.com/personal-finance/student-loans/article/are-federal-or-private-loans-better-175200294.html)
+- [How to apply](https://finance.yahoo.com/personal-finance/student-loans/article/how-to-apply-for-federal-student-loans-203505397.html)
+- [FAFSA 2026-27](https://finance.yahoo.com/personal-finance/student-loans/article/what-is-fafsa-173422253.html)
+- [Student loan assistance](https://finance.yahoo.com/personal-finance/student-loans/article/when-do-student-loans-resume-203115948.html)
++ [Personal loans](https://finance.yahoo.com/personal-finance/personal-loans/)
+- [Best personal loans](https://finance.yahoo.com/personal-finance/personal-loans/article/best-personal-loans-202034980.html)
+- [Improve credit score](https://finance.yahoo.com/personal-finance/banking/article/how-to-improve-credit-score-140045472.html)
+- [How to get approved](https://finance.yahoo.com/personal-finance/personal-loans/article/how-to-get-approved-for-personal-loan-173728303.html)
+\* [Videos](https://finance.yahoo.com/videos/)
++ [Latest](https://finance.yahoo.com/videos/latest/)
++ [Editor's picks](https://finance.yahoo.com/videos/editor-picks/)
++ [Trending stocks](https://finance.yahoo.com/videos/trending-stocks/)
++ [Investing insights](https://finance.yahoo.com/videos/investing-insights/)
++ [Live shows](https://finance.yahoo.com/videos/series/)
+- [Morning Brief](https://finance.yahoo.com/videos/series/morning-brief/)
+- [Opening Bid](https://finance.yahoo.com/videos/series/opening-bid/)
+- [Market Catalysts](https://finance.yahoo.com/videos/series/market-catalysts/)
+- [Market Domination](https://finance.yahoo.com/videos/series/market-domination/)
+- [Market Domination Overtime](https://finance.yahoo.com/videos/series/market-domination-overtime/)
+- [Asking for a Trend](https://finance.yahoo.com/videos/series/asking-for-a-trend/)
++ [Video podcasts](https://finance.yahoo.com/videos/series/)
+- [Stocks in Translation](https://finance.yahoo.com/videos/series/stocks-in-translation/)
+- [Trader Talk](https://finance.yahoo.com/videos/series/trader-talk/)
+- [Living Not So Fabulously](https://finance.yahoo.com/videos/series/living-fabulously/)
+- [The Big Idea](https://finance.yahoo.com/videos/series/big-idea/)
+- [Financial Freestyle](https://finance.yahoo.com/videos/series/financial-freestyle/)
++ [FA Corner](https://finance.yahoo.com/topic/fa-corner/)
++ [ETF Report](https://finance.yahoo.com/topic/etf-report/)
++ [Options Unlocked](https://finance.yahoo.com/topic/options-101/)
+\* [Watch Now](https://finance.yahoo.com/live/)
+### [Sports](https://sports.yahoo.com/)
+\* [Olympics](https://sports.yahoo.com/olympics/)
+\* [Fantasy](https://sports.yahoo.com/fantasy/)
++ [Fantasy baseball](https://baseball.fantasysports.yahoo.com/)
++ [News](https://sports.yahoo.com/fantasy/news/)
++ [Fantasy football](https://football.fantasysports.yahoo.com/)
++ [Best ball](https://bestball.fantasysports.yahoo.com/)
++ [Pro Pick 'Em](https://football.fantasysports.yahoo.com/pickem)
++ [College Pick 'Em](https://football.fantasysports.yahoo.com/college)
++ [Fantasy hockey](https://hockey.fantasysports.yahoo.com/)
++ [Fantasy basketball](https://basketball.fantasysports.yahoo.com/)
++ [Download the app](https://sports.yahoo.com/fantasy/mobile/)
+\* [Daily fantasy](https://sports.yahoo.com/dailyfantasy/)
+\* [NFL](https://sports.yahoo.com/nfl/)
++ [Scores](https://sports.yahoo.com/nfl/scoreboard/)
++ [Schedule](https://sports.yahoo.com/nfl/schedule/)
++ [Standings](https://sports.yahoo.com/nfl/standings/)
++ [Stats](https://sports.yahoo.com/nfl/stats/)
++ [Teams](https://sports.yahoo.com/nfl/teams/)
++ [Players](https://sports.yahoo.com/nfl/players/)
++ [Draft](https://sports.yahoo.com/nfl/draft/)
++ [Injuries](https://sports.yahoo.com/nfl/injuries/)
++ [Odds](https://sports.yahoo.com/nfl/odds/)
++ [Super Bowl](https://sports.yahoo.com/nfl/topic/super-bowl/)
++ [GameChannel](https://sports.yahoo.com/nfl/gamechannel/)
++ [Videos](https://sports.yahoo.com/watch/)
++ [News](https://sports.yahoo.com/nfl/news/)
+\* [NBA](https://sports.yahoo.com/nba/)
++ [Scores](https://sports.yahoo.com/nba/scoreboard/)
++ [Schedule](https://sports.yahoo.com/nba/schedule/)
++ [Standings](https://sports.yahoo.com/nba/standings/)
++ [Stats](https://sports.yahoo.com/nba/stats/)
++ [Teams](https://sports.yahoo.com/nba/teams/)
++ [Players](https://sports.yahoo.com/nba/players/)
++ [Injuries](https://sports.yahoo.com/nba/injuries/)
++ [Videos](https://sports.yahoo.com/watch/)
++ [Odds](https://sports.yahoo.com/nba/odds/)
++ [Playoffs](https://sports.yahoo.com/nba/topic/playoffs/)
++ [Draft](https://sports.yahoo.com/nba/draft/)
++ [News](https://sports.yahoo.com/nba/news/)
+\* [MLB](https://sports.yahoo.com/mlb/)
++ [Scores](https://sports.yahoo.com/mlb/scoreboard/)
++ [Schedule](https://sports.yahoo.com/mlb/schedule/)
++ [Standings](https://sports.yahoo.com/mlb/standings/)
++ [Stats](https://sports.yahoo.com/mlb/stats/)
++ [Teams](https://sports.yahoo.com/mlb/teams/)
++ [Players](https://sports.yahoo.com/mlb/players/)
++ [Playoffs](https://sports.yahoo.com/mlb/topic/postseason/)
++ [Odds](https://sports.yahoo.com/mlb/odds/)
++ [Videos](https://sports.yahoo.com/watch/)
++ [World Baseball Classic](https://sports.yahoo.com/mlb/topic/world-baseball-classic/)
++ [News](https://sports.yahoo.com/mlb/news/)
+\* [NHL](https://sports.yahoo.com/nhl/)
++ [Scores](https://sports.yahoo.com/nhl/scoreboard/)
++ [Schedule](https://sports.yahoo.com/nhl/schedule/)
++ [Standings](https://sports.yahoo.com/nhl/standings/)
++ [Stats](https://sports.yahoo.com/nhl/stats/)
++ [Teams](https://sports.yahoo.com/nhl/teams/)
++ [Players](https://sports.yahoo.com/nhl/players/)
++ [Odds](https://sports.yahoo.com/nhl/odds/)
++ [Playoffs](https://sports.yahoo.com/nhl/topic/stanley-cup-playoffs/)
++ [News](https://sports.yahoo.com/nhl/news/)
+\* [College football](https://sports.yahoo.com/college-football/)
++ [Scores](https://sports.yahoo.com/college-football/scoreboard/)
++ [Schedule](https://sports.yahoo.com/college-football/schedule/)
++ [Standings](https://sports.yahoo.com/college-football/standings/)
++ [Rankings](https://sports.yahoo.com/college-football/rankings/)
++ [Stats](https://sports.yahoo.com/college-football/stats/)
++ [Teams](https://sports.yahoo.com/college-football/teams/)
++ [College Football Playoff](https://sports.yahoo.com/college-football/topic/playoffs-bowl-games/)
++ [News](https://sports.yahoo.com/college-football/news/)
+\* [College basketball](https://sports.yahoo.com/college-basketball/)
++ [Men's college basketball](https://sports.yahoo.com/college-basketball/)
++ [Women's college basketball](https://sports.yahoo.com/college-womens-basketball/)
++ [March Madness](https://sports.yahoo.com/college-basketball/topic/march-madness/)
+\* [Soccer](https://sports.yahoo.com/soccer/)
++ [Schedule](https://sports.yahoo.com/soccer/schedule/)
++ [Scores](https://sports.yahoo.com/soccer/scoreboard/)
++ [Premier League](https://sports.yahoo.com/soccer/premier-league/)
++ [MLS](https://sports.yahoo.com/soccer/mls/)
++ [NWSL](https://sports.yahoo.com/soccer/nwsl/)
++ [Liga MX](https://sports.yahoo.com/soccer/ligamx-clausura/)
++ [CONCACAF League](https://sports.yahoo.com/soccer/concacaf-league/)
++ [Champions League](https://sports.yahoo.com/soccer/champions-league/)
++ [La Liga](https://sports.yahoo.com/soccer/la-liga/)
++ [Serie A](https://sports.yahoo.com/soccer/serie-a/)
++ [Bundesliga](https://sports.yahoo.com/soccer/bundesliga/)
++ [Ligue 1](https://sports.yahoo.com/soccer/ligue-1/)
++ [World Cup](https://sports.yahoo.com/soccer/world-cup/)
++ [News](https://sports.yahoo.com/soccer/news/)
+\* [Yahoo Sports AM](https://sports.yahoo.com/newsletters/yahoo-sports-am/)
+\* [Show all](https://sports.yahoo.com/)
++ [WNBA](https://sports.yahoo.com/wnba/)
++ [Sportsbook](https://sports.yahoo.com/sportsbook/)
++ [Tennis](https://sports.yahoo.com/tennis/)
++ [Golf](https://sports.yahoo.com/golf/)
++ [NASCAR](https://sports.yahoo.com/nascar/)
++ [Boxing](https://sports.yahoo.com/boxing/)
++ [UFL](https://sports.yahoo.com/ufl/)
++ [Cycling](https://sports.yahoo.com/cycling/)
++ [Racing](https://sports.yahoo.com/racing/)
++ [Horse racing](https://sports.yahoo.com/horse-racing/)
++ [GameChannel](https://sports.yahoo.com/mlb/gamechannel/)
++ [Newsletters](https://sports.yahoo.com/newsletters/)
++ [Podcasts](https://sports.yahoo.com/podcasts/)
++ [Videos](https://sports.yahoo.com/videos/)
++ [RSS](https://sports.yahoo.com/syndication/)
++ [Jobs](https://sports.yahoo.com/jobs/)
++ [Help](https://help.yahoo.com/kb/sports-news)
++ [More news](https://sports.yahoo.com/news/)
+### New on Yahoo
+\* [Yahoo Scout](https://scout.yahoo.com/?fr=fp-more-sct&fr2=p:fp,m:more-sct)
+\* [Creators](https://creators.yahoo.com/)
+\* [Tech](https://tech.yahoo.com/)
++ [AI](https://tech.yahoo.com/ai/)
+- [Apple Intelligence](https://tech.yahoo.com/ai/apple-intelligence/)
+- [ChatGPT](https://tech.yahoo.com/ai/chatgpt/)
+- [Claude](https://tech.yahoo.com/ai/claude/)
+- [Gemini](https://tech.yahoo.com/ai/gemini/)
+- [Meta](https://tech.yahoo.com/ai/meta-ai/)
+- [Microsoft Copilot](https://tech.yahoo.com/ai/copilot/)
+- [Perplexity](https://tech.yahoo.com/ai/perplexity-ai/)
++ [Audio](https://tech.yahoo.com/audio/)
+- [Audio deals](https://tech.yahoo.com/audio/deals/)
++ [Computing](https://tech.yahoo.com/computing/)
++ [Gaming](https://tech.yahoo.com/gaming/)
+- [Gaming deals](https://tech.yahoo.com/gaming/deals/)
+- [Nintendo](https://tech.yahoo.com/gaming/nintendo/)
+- [PC](https://tech.yahoo.com/gaming/pc/)
+- [PlayStation](https://tech.yahoo.com/gaming/playstation/)
+- [Xbox](https://tech.yahoo.com/gaming/xbox/)
++ [Home entertainment](https://tech.yahoo.com/home-entertainment/)
+- [TVs](https://tech.yahoo.com/home-entertainment/tvs/)
++ [Phones](https://tech.yahoo.com/phones/)
++ [Puzzle hints](https://tech.yahoo.com/puzzles/)
+- [Connections](https://tech.yahoo.com/puzzles/connections/)
+- [Quordle](https://tech.yahoo.com/puzzles/quordle/)
+- [Strands](https://tech.yahoo.com/puzzles/strands/)
+- [Wordle](https://tech.yahoo.com/puzzles/wordle/)
++ [Science](https://tech.yahoo.com/science/)
+- [Space](https://tech.yahoo.com/science/space/)
++ [Streaming](https://tech.yahoo.com/streaming/)
+- [Stream Super Bowl LX](https://tech.yahoo.com/streaming/article/how-to-watch-the-2026-super-bowl-seahawks-vs-patriots-tv-channel-streaming-info-start-time-and-more-201636299.html)
+- [Streaming reviews](https://tech.yahoo.com/streaming/reviews/)
+- [Streaming deals](https://tech.yahoo.com/streaming/deals/)
++ [Tech News](https://tech.yahoo.com/news/)
++ [VPN](https://tech.yahoo.com/vpn/)
+- [VPN deals](https://tech.yahoo.com/vpn/deals/)
++ [Deals](https://tech.yahoo.com/deals/)
++ [More](#)
+- [Apps](https://tech.yahoo.com/apps/)
+- [AR and VR](https://tech.yahoo.com/ar-vr/)
+- [Business](https://tech.yahoo.com/business/)
+- [Cameras](https://tech.yahoo.com/cameras/)
+- [Cybersecurity](https://tech.yahoo.com/cybersecurity/)
+- [Entertainment](https://tech.yahoo.com/entertainment/)
+- [General](https://tech.yahoo.com/general/)
+- [Reviews and guides](https://tech.yahoo.com/reviews-and-guides/)
+- [Smart home](https://tech.yahoo.com/home/)
+- [Social media](https://tech.yahoo.com/social-media/)
+- [Transportation](https://tech.yahoo.com/transportation/)
+- [Wearables](https://tech.yahoo.com/wearables/)
+\* [Local](https://local.yahoo.com/)
++ [Moving](https://local.yahoo.com/movers/)
++ [Roofing](https://local.yahoo.com/roofing/)
++ [Painting](https://local.yahoo.com/painting/)
++ [Plumbing](https://local.yahoo.com/plumbing/)
++ [Awards](https://local.yahoo.com/awards/)
+\* [Terms](https://guce.yahoo.com/terms?locale=en-US)
+\* [Privacy](https://guce.yahoo.com/privacy-policy?locale=en-US)
+\* [Your Privacy Choices ![](https://s.yimg.com/dv/static/siteApp/img/privacy-choice-control.png)](https://guce.yahoo.com/state-controls?locale=en-US&state=CA)
+\* [CA Privacy Notice](https://guce.yahoo.com/ca-notice?locale=en-US)
+\* [Feedback](https://yahoo.uservoice.com/forums/952723-finance-b3)
+© 2026 All rights reserved.
+[About our ads](https://legal.yahoo.com/us/en/yahoo/privacy/adinfo/index.html) [Advertising](https://www.adtech.yahooinc.com/advertising/solutions) [Careers](https://www.yahooinc.com/careers/)
+# Yahoo Finance
+[Yahoo Finance](https://finance.yahoo.com/)
+Search query
+Tip: Try a valid symbol or a specific company name for relevant results
+### Trending Tickers
+\* C
+CRWD
+391.42
+(+1.70%)
+\* M
+MOBX
+1.1200
+(+532.77%)
+\* M
+MRNA
+49.83
+(-5.71%)
+\* M
+MU
+379.68
+(-7.99%)
+\* ![](https://s.yimg.com/lb/brands/150x150\_target.png)
+TGT
+120.80
+(+6.74%)
+Select edition
+\* [USEnglish](https://www.yahoo.com/?p=dnr)
+\* [US y LATAMEspañol](https://espanol.yahoo.com/?p=dnr)
+\* [AustraliaEnglish](https://au.yahoo.com/?p=dnr)
+\* [CanadaEnglish](https://ca.yahoo.com/?p=dnr)
+\* [CanadaFrançais](https://qc.yahoo.com/?p=dnr)
+\* [DeutschlandDeutsch](https://de.yahoo.com/?p=dnr)
+\* [FranceFrançais](https://fr.yahoo.com/?p=dnr)
+\* [香港繁中](https://hk.yahoo.com/?p=dnr)
+\* [MalaysiaEnglish](https://malaysia.yahoo.com/?p=dnr)
+\* [New ZealandEnglish](https://nz.yahoo.com/?p=dnr)
+\* [SingaporeEnglish](https://sg.yahoo.com/?p=dnr)
+\* [台灣繁中](https://tw.yahoo.com/?p=dnr)
+\* [UKEnglish](https://uk.yahoo.com/?p=dnr)
+\* [News](https://www.yahoo.com/)
+\* [Finance](https://finance.yahoo.com/)
+\* [Sports](https://sports.yahoo.com/)
+\* More
++ [News](https://www.yahoo.com/)
+- [Today's news](https://www.yahoo.com/news/)
+- [US](https://www.yahoo.com/news/us/)
+- [Politics](https://www.yahoo.com/news/politics/)
+- [World](https://www.yahoo.com/news/world/)
+- [Weather](https://weather.yahoo.com/)
+- [Climate change](https://www.yahoo.com/issues/climate-change/)
+- [Health](https://health.yahoo.com/)
+- [Science](https://www.yahoo.com/news/science/)
+- [Originals](https://www.yahoo.com/guides/originals/)
+- [Newsletters](https://news.yahoo.com/newsletters/)
+- [Games](https://www.yahoo.com/games)
++ [Life](https://www.yahoo.com/lifestyle/)
+- [Health](https://health.yahoo.com/)
+- [Parenting](https://www.yahoo.com/lifestyle/family-relationships/)
+- [Style and beauty](https://www.yahoo.com/lifestyle/style-beauty/)
+- [Horoscopes](https://www.yahoo.com/lifestyle/horoscope/)
+- [Shopping](https://shopping.yahoo.com/)
+- [Food](https://www.yahoo.com/lifestyle/food-drink/)
+- [Travel](https://travel.yahoo.com/)
+- [Autos](https://autos.yahoo.com/)
+- [Gift ideas](https://shopping.yahoo.com/gift-ideas/)
+- [Buying guides](https://shopping.yahoo.com/guides/)
++ [Entertainment](https://www.yahoo.com/entertainment/)
+- [Celebrity](https://www.yahoo.com/entertainment/celebrity/)
+- [TV](https://www.yahoo.com/entertainment/tv/)
+- [Movies](https://www.yahoo.com/entertainment/movies/)
+- [Music](https://www.yahoo.com/entertainment/music/)
+- [How to Watch](https://www.yahoo.com/guides/how-to-watch/)
+- [Interviews](https://www.yahoo.com/guides/interviews/)
+- [Videos](https://www.yahoo.com/guides/videos/)
++ [Finance](https://finance.yahoo.com/)
+- [My portfolio](https://finance.yahoo.com/portfolios/)
+- [News](https://finance.yahoo.com/news/)
+- [Markets](https://finance.yahoo.com/markets/)
+- [Research](https://finance.yahoo.com/research-hub/screener/)
+- [Community](https://finance.yahoo.com/community/)
+- [Personal finance](https://finance.yahoo.com/personal-finance/)
+- [Videos](https://finance.yahoo.com/videos/)
++ [Sports](https://sports.yahoo.com/)
+- [Olympics](https://sports.yahoo.com/olympics/)
+- [Fantasy](https://sports.yahoo.com/fantasy/)
+- [Daily fantasy](https://sports.yahoo.com/dailyfantasy/)
+- [NFL](https://sports.yahoo.com/nfl/)
+- [NBA](https://sports.yahoo.com/nba/)
+- [MLB](https://sports.yahoo.com/mlb/)
+- [NHL](https://sports.yahoo.com/nhl/)
+- [College football](https://sports.yahoo.com/college-football/)
+- [College basketball](https://sports.yahoo.com/college-basketball/)
+- [Soccer](https://sports.yahoo.com/soccer/)
+- [Yahoo Sports AM](https://sports.yahoo.com/newsletters/yahoo-sports-am/)
+- [Show all](https://sports.yahoo.com/)
++ - New on Yahoo
+\* [Yahoo Scout](https://scout.yahoo.com/?fr=fp-more-sct&fr2=p:fp,m:more-sct)
+\* [Creators](https://creators.yahoo.com/)
+\* [Tech](https://tech.yahoo.com/)
+\* [Local](https://local.yahoo.com/)
+- [Selected edition](https://www.yahoo.com/everything/world/)USEnglish
+Oops, something went wrong
+Notifications
+Today
+1. [News • 42 minutes ago
+Oil prices are surging, and there's no sign of a letup. Why analysts say this price shock could be 'different' from previous flare-ups.](https://finance.yahoo.com/news/oil-prices-surge-as-analysts-say-iran-conflict-may-be-different-from-previous-flare-ups-150024247.html?.tsrc=fin-notif)
+2. [News • 1 hour ago
+Anthropic's Claude just became the most popular free app on iPhone and Android amid a high-profile showdown with the Trump administration](https://finance.yahoo.com/news/anthropics-claude-becomes-most-popular-free-app-on-iphone-and-android-amid-fallout-from-trump-fight-224115419.html?.tsrc=fin-notif)
+3. [News • 2 hours ago
+US strikes in Iran 'reinforce' a coming surge in defense spending. 3 key contractors are set to benefit.](https://finance.yahoo.com/news/how-oil-gold-and-stock-markets-reacted-in-the-month-after-previous-global-shocks-164000586.html?.tsrc=fin-notif)
+4. [Breaking News • 4 hours ago
+Stocks trimmed steep early losses but still ended sharply lower, as Wall Street grappled with the escalating war in Iran.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-trim-losses-but-end-sharply-lower-as-wall-street-assesses-iran-war-worries-210028258.html?.tsrc=fin-notif)
+5. [Breaking News • 10 hours ago
+The Dow plunged over 1,000 points, and the S&P 500 and Nasdaq both plummeted over 2%. Follow our live coverage.](https://finance.yahoo.com/news/live/stock-market-today-dow-plunges-over-1000-points-sp-500-and-nasdaq-sink-as-oil-surges-amid-war-worries-150425791.html?.tsrc=fin-notif)
+6. [Breaking News • 11 hours ago
+The Dow sank over 900 points near the open as stocks sold off and oil leaped amid fresh war worries](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-plunge-oil-surges-as-fresh-strikes-intensify-iran-conflict-143416462.html?.tsrc=fin-notif)
+7. [News • 12 hours ago
+The market's 3 biggest questions about the Iran conflict](https://finance.yahoo.com/news/the-markets-3-biggest-questions-about-the-iran-conflict-110008625.html?.tsrc=fin-notif)
+8. [Breaking News • 12 hours ago
+Dow futures fell over 700 points, and Nasdaq futures lost 2% as fresh strikes in Iran stoked worries about a drawn-out regional war.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-plunge-as-fresh-strikes-intensify-iran-conflict-235309696.html?.tsrc=fin-notif)
+9. [News • yesterday
+Apple kicked off a week of product announcements with a new phone and iPads. Here's everything the company just announced.](https://finance.yahoo.com/news/apple-debuts-599-iphone-17e-more-powerful-ipad-airs-155633374.html?.tsrc=fin-notif)
+10. [News • yesterday
+A study finds that nearly 70% of Gen Z would consider Chinese cars like BYD and Geely. Here's why.](https://finance.yahoo.com/news/no-cap-nearly-70-of-gen-z-would-consider-chinese-cars-like-byd-and-geely-study-finds-201337126.html?.tsrc=fin-notif)
+11. [News • yesterday
+Trump’s Iran war adds potential shock for the US economy and voters (Bloomberg)](https://finance.yahoo.com/news/trump-iran-war-adds-potential-202107501.html?.tsrc=fin-notif)
+12. [Breaking News • yesterday
+Stocks recovered from steep early losses to close mostly positive. Oil spiked as Wall Street assessed the early fallout of the Iran conflict.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-avoid-steep-sell-off-as-oil-spikes-amid-early-iran-fallout-210209121.html?.tsrc=fin-notif)
+13. [News • yesterday
+Gas prices likely to rise 'very quickly' as oil surges amid Iran war](https://finance.yahoo.com/news/gas-prices-likely-to-rise-very-quickly-as-oil-surges-amid-iran-war-174948922.html?.tsrc=fin-notif)
+14. [Breaking News • yesterday
+The S&P 500 and Nasdaq turned positive as Wall Street recovered from a steep sell-off in late-morning trading. See the latest updates.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-recover-from-major-sell-off-as-wall-street-watches-iran-fallout-163639442.html?.tsrc=fin-notif)
+15. [Breaking News • yesterday
+Dow leads US stocks sharply lower, while oil prices jump after Iran attacks jolt markets](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-while-oil-prices-jump-as-iran-attacks-jolt-markets-235000934.html?.tsrc=fin-notif)
+16. [Breaking News • yesterday
+Stock futures sank, setting up Wall Street for an ugly start to the week. Oil prices surged as the Iran conflict jolted markets.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-sink-while-oil-prices-jump-as-iran-attacks-jolt-markets-235000604.html?.tsrc=fin-notif)
+17. [News • 2 days ago
+"A stark contrast": Wall Street weighs winners and losers amid AI-driven tech sell-off](https://finance.yahoo.com/news/a-stark-contrast-wall-street-weighs-winners-and-losers-amid-ai-driven-tech-sell-off-160017420.html?.tsrc=fin-notif)
+18. [News • 2 days ago
+US stock futures sink, oil prices surge as markets react to Iran conflict](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-sink-oil-prices-surge-as-markets-react-to-iran-conflict-235000315.html?.tsrc=fin-notif)
+19. [News • 2 days ago
+Dollar surges as traders brace for war impact (Bloomberg)](https://finance.yahoo.com/news/dollar-surges-traders-brace-war-201322505.html?.tsrc=fin-notif)
+20. [Breaking News • 2 days ago
+UAE stock markets to close for two days amid Iran strikes (Bloomberg)](https://finance.yahoo.com/news/uae-stock-markets-close-two-185344680.html?.tsrc=fin-notif)
+21. [News • 2 days ago
+Own a home? The One Big Beautiful Bill might give you new tax deductions.](https://finance.yahoo.com/personal-finance/taxes/article/own-a-home-the-one-big-beautiful-bill-might-give-you-new-tax-deductions-140041761.html?.tsrc=fin-notif)
+22. [News • 2 days ago
+Action on lawmaker stock trading remains stuck — even after Trump's State of the Union push](https://finance.yahoo.com/news/action-on-lawmaker-stock-trading-remains-stuck--even-after-trumps-state-of-the-union-push-150034371.html?.tsrc=fin-notif)
+23. [News • 2 days ago
+The Fed is debating whether AI will boost productivity and lead to lower inflation, and how it may disrupt the job market](https://finance.yahoo.com/news/the-debate-at-the-fed-about-the-impact-of-ai-140008943.html?.tsrc=fin-notif)
+24. [News • 2 days ago
+February jobs data, Broadcom earnings, and AI fears abound: The week ahead](https://finance.yahoo.com/news/february-jobs-data-broadcom-earnings-and-ai-fears-abound-what-to-watch-this-week-124739613.html?.tsrc=fin-notif)
+25. [News • 3 days ago
+Why more retirees are moving abroad — and where they're settling](https://finance.yahoo.com/news/why-more-retirees-are-moving-abroad--and-where-theyre-settling-143031133.html?.tsrc=fin-notif)
+26. [News • 3 days ago
+2026 Dodge Ram 1500 pickup review: The Hemi V8 is back](https://finance.yahoo.com/news/2026-dodge-ram-1500-pickup-review-the-hemi-v8-is-back-163051999.html?.tsrc=fin-notif)
+27. [News • 3 days ago
+How TrumpRx may help you save money on prescription drugs](https://finance.yahoo.com/personal-finance/banking/article/trumprx-promises-lower-drug-prices-how-it-works--and-whether-it-can-save-you-money-153118202.html?.tsrc=fin-notif)
+28. [News • 3 days ago
+Why townhomes are taking over, especially for first-time homebuyers](https://finance.yahoo.com/news/why-townhomes-are-taking-over-especially-for-first-time-homebuyers-130040851.html?.tsrc=fin-notif)
+29. [Breaking News • 3 days ago
+US strikes against Iran could see oil prices jump $10 to $20 or more with no deescalation](https://finance.yahoo.com/news/us-strikes-against-iran-could-see-oil-prices-jump-10-to-20-or-more-with-no-deescalation-143847017.html?.tsrc=fin-notif)
+30. [News • 3 days ago
+Warren Buffett's successor Greg Abel publishes first letter to Berkshire Hathaway shareholders (AP)](https://finance.yahoo.com/news/warren-buffetts-successor-greg-abel-131701152.html?.tsrc=fin-notif)
+31. [News • 4 days ago
+Will getting banks back into mortgage lending bring down rates? The Fed thinks so](https://finance.yahoo.com/news/will-getting-banks-back-into-mortgage-lending-bring-down-rates-the-fed-thinks-so-181718424.html?.tsrc=fin-notif)
+32. [News • 4 days ago
+SpaceX may seek IPO valuation of over $1.75 trillion as soon as March (Bloomberg)](https://finance.yahoo.com/news/spacex-weighs-confidential-ipo-filing-202517382.html?.tsrc=fin-notif)
+33. [Breaking News • 4 days ago
+Trump directs US government to cease using Anthropic's technology amid Pentagon feud](https://finance.yahoo.com/news/trump-directs-government-to-cease-using-anthropics-technology-after-pentagon-stand-off-211948140.html?.tsrc=fin-notif)
+34. [Breaking News • 4 days ago
+The Dow, S&P 500, and Nasdaq fell to cap a volatile month as AI worries buffeted stocks.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-fall-to-end-volatile-month-as-ai-worries-buffet-markets-211239963.html?.tsrc=fin-notif)
+35. [Breaking News • 4 days ago
+US stocks open lower after wholesale inflation surprise, Block's big AI shift](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-after-ppi-inflation-comes-in-hot-block-lays-out-ai-shift-235202604.html?.tsrc=fin-notif)
+36. [News • 5 days ago
+A hot Pokémon card has a surprise winner with Wall Street ties](https://finance.yahoo.com/news/anthony-scaramucci-on-son-buying-logan-pauls-165-million-pokemon-card-hes-going-to-be-a-force-133149939.html?.tsrc=fin-notif)
+37. [Breaking News • 5 days ago
+Netflix dropped out of the fight to buy Warner Bros., paving the way for Paramount to clinch its $111 billion deal. (Bloomberg)](https://finance.yahoo.com/news/netflix-drops-warner-bros-bid-230550395.html?.tsrc=fin-notif)
+38. [News • 5 days ago
+Trump pushed for lower gas prices and got them. The oil industry is paying the price.](https://finance.yahoo.com/news/trump-pushed-for-lower-gas-prices-and-got-them-the-oil-industry-is-paying-the-price-100021352.html?.tsrc=fin-notif)
+39. [Breaking News • 5 days ago
+Warner Bros. said Paramount's revised offer was superior to its existing deal with Netflix, giving the streaming giant four days to respond.](https://finance.yahoo.com/news/warner-bros-says-paramount-bid-212426717.html?.tsrc=fin-notif)
+40. [Breaking News • 5 days ago
+The S&P 500 and Nasdaq retreated as Nvidia shares fell over 5% despite its strong earnings report](https://finance.yahoo.com/news/live/stock-market-today-sp-500-nasdaq-retreat-as-nvidia-falls-5-despite-stellar-earnings-210034836.html?.tsrc=fin-notif)
+41. [Breaking News • 5 days ago
+The Nasdaq led the way down, falling nearly 2%, as Nvidia's stellar report still left investors wanting more.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-as-nvidia-leaves-investors-wanting-more-143538874.html?.tsrc=fin-notif)
+42. [News • 5 days ago
+Mortgage rates fall below 6% for first time in over 3 years](https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-refinance-interest-rates-today-thursday-february-26-2026-110032524.html?.tsrc=fin-notif)
+43. [Breaking News • 5 days ago
+The Dow rose but the S&P 500 and Nasdaq fell at the open, as Nvidia's big earnings beat failed to wow investors](https://finance.yahoo.com/news/live/stock-market-today-dow-climbs-sp-500-and-nasdaq-slip-as-nvidia-leaves-investors-wanting-more-143538606.html?.tsrc=fin-notif)
+44. [News • 6 days ago
+Several industries have gotten rocked by the AI 'scare trade.' Here's who's getting hit hardest by the 'wrecking ball.'](https://finance.yahoo.com/news/5-industries-that-have-gotten-rocked-by-the-ai-scare-trade-defining-markets-this-year-164746958.html?.tsrc=fin-notif)
+45. [News • 6 days ago
+Trump's 'affordability' quandary was laid bare by his State of the Union speech](https://finance.yahoo.com/news/trump-offers-scant-affordability-proposals-in-state-of-the-union-as-the-issue-remains-central-for-upcoming-elections-163535711.html?.tsrc=fin-notif)
+46. [News • 6 days ago
+CEO Jensen Huang said the company was 'close' to finalizing a partnership with OpenAI. See the latest from the earnings call.](https://finance.yahoo.com/news/live/nvidia-earnings-live-nvidia-stock-pops-as-earnings-beat-guidance-stifles-some-ai-concerns-215022927.html?.tsrc=fin-notif)
+47. [Breaking News • 6 days ago
+Nvidia posted an earnings beat and offered a better-than-anticipated Q1 forecast. Shares jumped in after-hours trading.](https://finance.yahoo.com/news/nvidia-beats-on-q4-expectations-and-offers-better-than-anticipated-q1-outlook-191031308.html?.tsrc=fin-notif)
+48. [Breaking News • 6 days ago
+Wall Street got another jolt from tech stocks on Wednesday ahead of Nvidia's high-stakes earnings reveal](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rally-on-tech-jolt-as-nvidia-earnings-loom-210052281.html?.tsrc=fin-notif)
+49. [News • 6 days ago
+Trump just laid out a new ground rule for Big Tech's AI build-out](https://finance.yahoo.com/news/trump-lays-out-a-new-ground-rule-for-big-techs-ai-build-out-bring-your-own-power-161403379.html?.tsrc=fin-notif)
+50. [Breaking News • 6 days ago
+Stocks rose at the open, as Nvidia's crucial earnings report loomed as a gut check for the AI trade](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-with-nvidia-earnings-looming-as-gut-check-for-ai-trade-143448982.html?.tsrc=fin-notif)
+View all notifications
+[Mail](https://mail.yahoo.com/)
+[Sign in](https://login.yahoo.com/?.lang=en-US&src=finance&.done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F3690.HK%2F&pspid=95993639&activity=ybar-signin)
+1. [My Portfolio](https://finance.yahoo.com/portfolios/)
+2. [News](https://finance.yahoo.com/news/)
+1. [Latest](https://finance.yahoo.com/topic/latest-news/)
+2. [Originals](https://finance.yahoo.com/topic/yahoo-finance-originals/)
+3. [Premium news](https://finance.yahoo.com/topic/premium-news)
+4. [Newsletters](https://finance.yahoo.com/news/sign-up-for-yahoo-finances-morning-brief-174158888.html/)
+5. [Stock market](https://finance.yahoo.com/topic/stock-market-news/)
+6. [Crypto](https://finance.yahoo.com/topic/crypto/)
+7. [Earnings](https://finance.yahoo.com/topic/earnings/)
+8. [Tariffs](https://finance.yahoo.com/topic/tariffs/)
+9. [Tax Insights via H&R Block](https://finance.yahoo.com/topic/hrb-2026/)
+10. More Topics
+1. [Economies](https://finance.yahoo.com/topic/economic-news/)
+2. [Tech](https://finance.yahoo.com/topic/tech/)
+3. [Housing](https://finance.yahoo.com/topic/housing-market/)
+3. [Markets](https://finance.yahoo.com/markets/)
+1. [Stocks](https://finance.yahoo.com/markets/stocks/)
+1. [Most active](https://finance.yahoo.com/markets/stocks/most-active/)
+2. [Day gainers](https://finance.yahoo.com/markets/stocks/gainers/)
+3. [Day losers](https://finance.yahoo.com/markets/stocks/losers/)
+4. [Trending](https://finance.yahoo.com/markets/stocks/trending/)
+5. [Highest dividend](https://finance.yahoo.com/markets/stocks/highest-dividend/)
+6. [Small cap](https://finance.yahoo.com/markets/stocks/small-cap-stocks/)
+7. [Large cap](https://finance.yahoo.com/markets/stocks/large-cap-stocks/)
+8. [Most expensive](https://finance.yahoo.com/markets/stocks/most-expensive-stocks/)
+9. [Highest beta](https://finance.yahoo.com/markets/stocks/highest-beta-stocks/)
+10. [Pink sheet](https://finance.yahoo.com/markets/stocks/pink-sheet-stocks/)
+11. [Unusual volume](https://finance.yahoo.com/markets/stocks/unusual-volume-stocks/)
+2. [Crypto](https://finance.yahoo.com/markets/crypto/all/)
+1. [Most active](https://finance.yahoo.com/markets/crypto/most-active/)
+2. [Day gainers](https://finance.yahoo.com/markets/crypto/gainers/)
+3. [Day losers](https://finance.yahoo.com/markets/crypto/losers/)
+3. [Prediction markets](https://finance.yahoo.com/markets/prediction/trending/)
+1. [Finance](https://finance.yahoo.com/markets/prediction/finance/)
+2. [Crypto](https://finance.yahoo.com/markets/prediction/crypto/)
+3. [Equities](https://finance.yahoo.com/markets/prediction/equities/)
+4. [Earnings](https://finance.yahoo.com/markets/prediction/earnings/)
+5. [Tech](https://finance.yahoo.com/markets/prediction/tech/)
+6. [Economy](https://finance.yahoo.com/markets/prediction/economy/)
+4. [Private companies](https://finance.yahoo.com/markets/private-companies/highest-valuation/)
+1. [52 week gainers](https://finance.yahoo.com/markets/private-companies/52-week-gainers/)
+2. [Recently funded](https://finance.yahoo.com/markets/private-companies/recently-funded/)
+3. [Most funded](https://finance.yahoo.com/markets/private-companies/most-funded/)
+5. [Options](https://finance.yahoo.com/markets/options/most-active/)
+1. [Day gainers](https://finance.yahoo.com/markets/options/gainers/)
+2. [Day losers](https://finance.yahoo.com/markets/options/losers/)
+3. [Highest open interest](https://finance.yahoo.com/markets/options/highest-open-interest/)
+4. [Highest implied volatility](https://finance.yahoo.com/markets/options/highest-implied-volatility/)
+6. [Sectors](https://finance.yahoo.com/sectors/)
+1. [Technology](https://finance.yahoo.com/sectors/technology/)
+2. [Financial services](https://finance.yahoo.com/sectors/financial-services/)
+3. [Consumer cyclical](https://finance.yahoo.com/sectors/consumer-cyclical/)
+4. [Communication services](https://finance.yahoo.com/sectors/communication-services/)
+5. [Healthcare](https://finance.yahoo.com/sectors/healthcare/)
+6. [Industrials](https://finance.yahoo.com/sectors/industrials/)
+7. [Consumer defensive](https://finance.yahoo.com/sectors/consumer-defensive/)
+8. [Energy](https://finance.yahoo.com/sectors/energy/)
+9. [Basic materials](https://finance.yahoo.com/sectors/basic-materials/)
+10. [Real estate](https://finance.yahoo.com/sectors/real-estate/)
+11. [Utilities](https://finance.yahoo.com/sectors/utilities/)
+7. [Treasury bonds](https://finance.yahoo.com/markets/bonds/)
+8. [Futures](https://finance.yahoo.com/markets/commodities/)
+9. [Currencies](https://finance.yahoo.com/markets/currencies/ )
+10. [World indices](https://finance.yahoo.com/markets/world-indices/)
+11. [ETFs](https://finance.yahoo.com/markets/etfs/)
+4. [Research](https://finance.yahoo.com/research-hub/screener/)
+1. [Stock picks](https://finance.yahoo.com/stock-picks)
+2. [Screeners](https://finance.yahoo.com/research-hub/screener/)
+1. [Stocks](https://finance.yahoo.com/research-hub/screener/equity/)
+2. [Most shorted](https://finance.yahoo.com/research-hub/screener/most\_shorted\_stocks/)
+3. [Most active penny stocks](https://finance.yahoo.com/research-hub/screener/most\_active\_penny\_stocks/)
+4. [Analyst strong buy](https://finance.yahoo.com/research-hub/screener/analyst\_strong\_buy\_stocks/)
+3. [Calendar](https://finance.yahoo.com/calendar/)
+1. [Earnings](https://finance.yahoo.com/calendar/earnings/)
+2. [Stock splits](https://finance.yahoo.com/calendar/splits/)
+3. [IPOs](https://finance.yahoo.com/calendar/ipo/)
+4. [Economic events](https://finance.yahoo.com/calendar/economic/)
+4. [Stock comparison](https://finance.yahoo.com/compare/)
+1. [NVDA vs INTC](https://finance.yahoo.com/compare?comps=NVDA,INTC)
+2. [NVDA vs AMD](https://finance.yahoo.com/compare?comps=NVDA,AMD)
+3. [GOOG vs AMZN](https://finance.yahoo.com/compare?comps=GOOG,AMZN)
+4. [AAPL vs MSFT](https://finance.yahoo.com/compare?comps=AAPL,MSFT)
+5. [TSLA vs RIVN](https://finance.yahoo.com/compare?comps=TSLA,RIVN)
+5. [Currency converter](https://finance.yahoo.com/currency-converter/)
+6. [Advanced charts](https://finance.yahoo.com/chart/%5EGSPC/)
+7. [Investment ideas](/about/plans/select-plan/investmentIdeas/?.done=%2Fresearch%2Ftrade-ideas%3Fncid%3Ddcm\_306158753\_490172245\_127172993&ncid=dcm\_306158753\_490172245\_127172993)
+8. [Research reports](/about/plans/select-plan/researchReports/?.done=%2Fresearch%3Fncid%3Ddcm\_306158756\_490172245\_127172993&ncid=dcm\_306158756\_490172245\_127172993)
+5. [Community](https://finance.yahoo.com/community/)
+6. [Personal Finance](https://finance.yahoo.com/personal-finance/)
+1. [My MoneyBETA](https://finance.yahoo.com/my-money/)
+2. [Credit cards](https://finance.yahoo.com/personal-finance/credit-cards/)
+1. [Compare Credit Cards](https://finance.yahoo.com/personal-finance/credit-cards/compare/)
+2. [Best 0% APR cards](https://finance.yahoo.com/personal-finance/credit-cards/article/best-zero-percent-apr-credit-cards-202429925.html)
+3. [Best balance transfer cards](https://finance.yahoo.com/personal-finance/credit-cards/article/best-balance-transfer-credit-cards-123841213.html)
+4. [Best rewards cards](https://finance.yahoo.com/personal-finance/credit-cards/article/best-rewards-credit-cards-172941111.html)
+5. [Best travel cards](https://finance.yahoo.com/personal-finance/credit-cards/article/best-travel-rewards-credit-card-172745542.html)
+3. [Banking](https://finance.yahoo.com/personal-finance/banking/)
+1. [Best CD rates](https://finance.yahoo.com/personal-finance/banking/article/best-cd-rates-201308688.html)
+2. [Best high-yield savings accounts](https://finance.yahoo.com/personal-finance/banking/article/best-high-yield-savings-account-171334498.html)
+3. [Best money market accounts](https://finance.yahoo.com/personal-finance/banking/article/4-percent-interest-money-market-accounts-160154289.html)
+4. [Best free checking accounts](https://finance.yahoo.com/personal-finance/banking/article/best-free-checking-accounts-195709452.html)
+5. [Best online banks](https://finance.yahoo.com/personal-finance/banking/article/best-online-banks-225003422.html)
+4. [Mortgage](https://finance.yahoo.com/personal-finance/mortgages/)
+1. [Best mortgage lenders](https://finance.yahoo.com/personal-finance/mortgages/article/best-mortgage-lenders-173044403.html)
+2. [Lowest mortgage rates](https://finance.yahoo.com/personal-finance/mortgages/article/8-strategies-for-getting-the-lowest-mortgage-rate-possible-in-2026-224601956.html)
+3. [Mortgage refinance](https://finance.yahoo.com/personal-finance/mortgages/article/refinance-mortgage-162831396.html)
+4. [First time homebuyer](https://finance.yahoo.com/personal-finance/mortgages/article/first-time-home-buyer-195246478.html)
+5. [Mortgage payment calculator](https://finance.yahoo.com/personal-finance/calculators/mortgage-payment-calculator/)
+6. [Home affordability calculator](https://finance.yahoo.com/personal-finance/calculators/how-much-home-can-i-afford/)
+5. [Insurance](https://finance.yahoo.com/personal-finance/insurance/)
+1. [Find car insurance](https://finance.yahoo.com/personal-finance/insurance/article/cheap-car-insurance-152307402.html)
+2. [Types of car insurance](https://finance.yahoo.com/personal-finance/insurance/article/types-of-car-insurance-175724082.html)
+3. [Find life insurance](https://finance.yahoo.com/personal-finance/insurance/article/what-is-life-insurance-200844307.html)
+6. [Taxes](https://finance.yahoo.com/personal-finance/taxes/)
+1. [How to file](https://finance.yahoo.com/personal-finance/taxes/article/irs-direct-file-230748915.html)
+2. [Tax brackets and rates](https://finance.yahoo.com/personal-finance/taxes/article/tax-brackets-165854746.html)
+3. [Child tax credit](https://finance.yahoo.com/personal-finance/taxes/article/child-tax-credit-2023-170245284.html)
+4. [Tax extension](https://finance.yahoo.com/personal-finance/taxes/article/tax-extension-220004592.html)
+5. [Tax refund status](https://finance.yahoo.com/personal-finance/taxes/article/wheres-my-refund-223612874.html)
+7. [Student loans](https://finance.yahoo.com/personal-finance/student-loans/)
+1. [Federal vs. private](https://finance.yahoo.com/personal-finance/student-loans/article/are-federal-or-private-loans-better-175200294.html)
+2. [How to apply](https://finance.yahoo.com/personal-finance/student-loans/article/how-to-apply-for-federal-student-loans-203505397.html)
+3. [FAFSA 2026-27](https://finance.yahoo.com/personal-finance/student-loans/article/what-is-fafsa-173422253.html)
+4. [Student loan assistance](https://finance.yahoo.com/personal-finance/student-loans/article/when-do-student-loans-resume-203115948.html)
+8. [Personal loans](https://finance.yahoo.com/personal-finance/personal-loans/)
+1. [Best personal loans](https://finance.yahoo.com/personal-finance/personal-loans/article/best-personal-loans-202034980.html)
+2. [Improve credit score](https://finance.yahoo.com/personal-finance/banking/article/how-to-improve-credit-score-140045472.html)
+3. [How to get approved](https://finance.yahoo.com/personal-finance/personal-loans/article/how-to-get-approved-for-personal-loan-173728303.html)
+7. [Videos](https://finance.yahoo.com/videos/)
+1. [Latest](https://finance.yahoo.com/videos/latest/)
+2. [Editor's picks](https://finance.yahoo.com/videos/editor-picks/)
+3. [Trending stocks](https://finance.yahoo.com/videos/trending-stocks/)
+4. [Investing insights](https://finance.yahoo.com/videos/investing-insights/)
+5. [Live shows](https://finance.yahoo.com/videos/series/)
+1. [Morning Brief](https://finance.yahoo.com/videos/series/morning-brief/)
+2. [Opening Bid](https://finance.yahoo.com/videos/series/opening-bid/)
+3. [Market Catalysts](https://finance.yahoo.com/videos/series/market-catalysts/)
+4. [Market Domination](https://finance.yahoo.com/videos/series/market-domination/)
+5. [Market Domination Overtime](https://finance.yahoo.com/videos/series/market-domination-overtime/)
+6. [Asking for a Trend](https://finance.yahoo.com/videos/series/asking-for-a-trend/)
+6. [Video podcasts](https://finance.yahoo.com/videos/series/)
+1. [Stocks in Translation](https://finance.yahoo.com/videos/series/stocks-in-translation/)
+2. [Trader Talk](https://finance.yahoo.com/videos/series/trader-talk/)
+3. [Living Not So Fabulously](https://finance.yahoo.com/videos/series/living-fabulously/)
+4. [The Big Idea](https://finance.yahoo.com/videos/series/big-idea/)
+5. [Financial Freestyle](https://finance.yahoo.com/videos/series/financial-freestyle/)
+7. [FA Corner](https://finance.yahoo.com/topic/fa-corner/)
+8. [ETF Report](https://finance.yahoo.com/topic/etf-report/)
+9. [Options Unlocked](https://finance.yahoo.com/topic/options-101/)
+8. [Watch Now](https://finance.yahoo.com/live/)
+...
+[Upgrade to Premium](/about/plans/select-plan/?.done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F3690.HK%2F&ncid=\_1088\_DCM-PARTNER\_NATIVE\_US\_NoTargeting\_HeaderEyebrow\_YahooFinanceUsers\_\_\_RightRail\_Header-UpgradetoPaidSubscriptionButton\_\_N\_)
+3690.HK
+Meituan
+74.650 -1.32%
+\* [Summary](/quote/3690.HK/)
+\* [News](/quote/3690.HK/news/)
+\* [Research](/about/plans/select-plan/researchReports/?.done=%2Fquote%2F3690.HK%2Fresearch-reports%2F&ncid=100001122)
+\* [Chart](/quote/3690.HK/chart/)
+\* [Community](/quote/3690.HK/community/)
+\* [Statistics](/quote/3690.HK/key-statistics/)
+\* [Historical Data](/quote/3690.HK/history/)
+\* [Profile](/quote/3690.HK/profile/)
+\* [Financials](/quote/3690.HK/financials/)
+\* [Analysis](/quote/3690.HK/analysis/)
+\* [Options](/quote/3690.HK/options/)
+\* [Holders](/quote/3690.HK/holders/)
+HKSE - Delayed Quote•HKD
+# Meituan (3690.HK)
+[Get top stock picks](/about/product/research/stock-picks/?.done=%2Fstock-picks%2F&ncid=100002575)
+74.650 -1.000 (-1.32%)
+As of 9:20:21 AM GMT+8. Market Open.
+[Get top stock picks](/about/product/research/stock-picks/?.done=%2Fstock-picks%2F&ncid=100002575)
+Chart Range Bar
+1D
+5D
+### -9.73%
+1M
+### -18.99%
+6M
+### -26.38%
+YTD
+### -27.38%
+1Y
+### -53.69%
+5Y
+### -78.04%
+All
+### 2.40%
+Key Events
+Mountain
+[Advanced Chart](/chart/3690.HK)
+Loading chart for 3690.HK
+\* Previous Close 75.650
+\* Open 74.650
+\* Bid 74.700 x --
+\* Ask 74.700 x --
+\* Day's Range 74.650 - 74.650
+\* 52 Week Range 74.650 - 189.600
+\* Volume 635,700
+\* Avg. Volume 44,775,477
+\* Market Cap (intraday) 455.878B
+\* Beta (5Y Monthly) 0.26
+\* PE Ratio (TTM) 14.30
+\* EPS (TTM) 5.220
+\* Earnings Date Mar 19, 2026
+\* Forward Dividend & Yield --
+\* Ex-Dividend Date --
+\* 1y Target Est 118.04
+## Meituan OverviewInternet Retail / Consumer Cyclical
+Meituan operates as a technology driven retail company in the People's Republic of China, Hong Kong, Macao, Taiwan, and internationally. It operates through Core Local Commerce and New Initiatives segments. The company offers food delivery services; and helps consumers purchase local consumer services provided by merchants in numerous in-store categories or make reservations for hotels, and attraction and transportation ticketing. It also sells goods from B2B food distribution services and Meituan grocery; and engages in various businesses, such as Meituan Select, bike sharing and e-moped sharing, power banks, and micro-credit services. In addition, the company provides cloud computing services; merchant information technology and advisory services; online marketing services; and operates e-commerce service platform. The company was formerly known as Meituan Dianping and changed its name to Meituan in October 2020. Meituan was founded in 2003 and is headquartered in Beijing, China.
+[www.meituan.com](https://www.meituan.com)
+108,900
+### Full Time Employees
+December 31
+### Fiscal Year Ends
+[Consumer Cyclical](/sectors/consumer-cyclical/)
+### Sector
+[Internet Retail](/sectors/consumer-cyclical/internet-retail/)
+### Industry
+[More about Meituan](/quote/3690.HK/profile/)
+### Recent News: 3690.HK
+[View More](/quote/3690.HK/news/)
+All News Earnings Calls Press Releases SEC Filings
+[View More](/quote/3690.HK/news/)
+### Performance Overview: 3690.HK
+Trailing total returns as of 3/4/2026, which may include dividends or other distributions. Benchmark is [HANG SENG INDEX (^HSI)](/quote/%5EHSI/) .
+### YTD Return
+3690.HK
+27.38%
+HANG SENG INDEX (^HSI)
+0.63%
+### 1-Year Return
+3690.HK
+53.69%
+HANG SENG INDEX (^HSI)
+11.02%
+### 3-Year Return
+3690.HK
+47.54%
+HANG SENG INDEX (^HSI)
+23.83%
+### 5-Year Return
+3690.HK
+78.04%
+HANG SENG INDEX (^HSI)
+12.89%
+### Earnings Trends: 3690.HK
+[View More](/quote/3690.HK/analysis/)
+### Earnings Per Share
+gaapGAAP
+nongaapNormalized
+gaapGAAP
+nongaapNormalized
+### Revenue vs. Earnings
+yearlyAnnual
+quarterlyQuarterly
+yearlyAnnual
+quarterlyQuarterly
+Q3 FY25
+Revenue95.49B
+Earnings-16.01B
+Q4
+FY24
+Q1
+FY25
+Q2
+FY25
+Q3
+FY25
+0
+20B
+40B
+60B
+80B
+[View More](/quote/3690.HK/analysis/)
+### Analyst Insights: 3690.HK
+[View More](/quote/3690.HK/analyst-insights/)
+### Analyst Price Targets
+68.40
+118.04Average
+74.650Current
+153.46High
+### Analyst Recommendations
+\* Strong Buy
+\* Buy
+\* Hold
+\* Underperform
+\* Sell
+### Latest Rating
+Date3/28/2022
+AnalystBarclays
+Rating ActionMaintains
+RatingUnderweight
+Price ActionLowers
+Price Target29 -> 18
+[View More](/quote/3690.HK/analyst-insights/)
+### Statistics: 3690.HK
+[View More](/quote/3690.HK/key-statistics/)
+### Valuation Measures
+Current Quarterly [Annual](/about/plans/select-plan/historicalStatistics/?.done=%2Fquote%2F3690.HK%2F&ncid=100001118)
+As of 3/2/2026
+\* Market Cap
+472.67B
+\* Enterprise Value
+369.97B
+\* Trailing P/E
+14.50
+\* Forward P/E
+99.01
+\* PEG Ratio (5yr expected)
+16.84
+\* Price/Sales (ttm)
+1.16
+\* Price/Book (mrq)
+2.48
+\* Enterprise Value/Revenue
+0.90
+\* Enterprise Value/EBITDA
+9.69
+### Financial Highlights
+#### Profitability and Income Statement
+\* Profit Margin
+-0.55%
+\* Return on Assets (ttm)
+-0.91%
+\* Return on Equity (ttm)
+-1.21%
+\* Revenue (ttm)
+362.37B
+\* Net Income Avi to Common (ttm)
+-1.99B
+\* Diluted EPS (ttm)
+5.220
+#### Balance Sheet and Cash Flow
+\* Total Cash (mrq)
+141.29B
+\* Total Debt/Equity (mrq)
+30.63%
+\* Levered Free Cash Flow (ttm)
+3.8B
+[View More](/quote/3690.HK/key-statistics/)
+### Compare To: 3690.HK
+[Compare](/compare/3690.HK)
+Select to analyze similar companies using key performance metrics; select up to 4 stocks.
+[3690.HK
+Meituan](/quote/3690.HK/)
+74.650
+-1.32%
+Mkt CapHKD 455.878B
+IndustryInternet Retail
+[9618.HK
+JD.com, Inc.](/quote/9618.HK/)
+99.300
+-1.10%
+Mkt CapHKD 306.471B
+IndustryInternet Retail
+[9988.HK
+Alibaba Group Holding Limited](/quote/9988.HK/)
+131.200
+-2.67%
+Mkt CapHKD 2.506T
+IndustryInternet Retail
+[PDD
+PDD Holdings Inc.](/quote/PDD/)
+100.71
+-2.05%
+Mkt Cap 142.973B
+IndustryInternet Retail
+[JD
+JD.com, Inc.](/quote/JD/)
+25.64
+-2.69%
+Mkt Cap 37.829B
+IndustryInternet Retail
+[SE
+Sea Limited](/quote/SE/)
+87.82
+-16.53%
+Mkt Cap 51.991B
+IndustryInternet Retail
+[BABA
+Alibaba Group Holding Limited](/quote/BABA/)
+135.59
+-4.89%
+Mkt Cap 323.698B
+IndustryInternet Retail
+[PRX.AS
+Prosus N.V.](/quote/PRX.AS/)
+40.92
+-3.33%
+Mkt CapEUR 88.428B
+IndustryInternet Retail
+[9991.HK
+Baozun Inc.](/quote/9991.HK/)
+6.440
+-2.13%
+Mkt CapHKD 1.12B
+IndustryInternet Retail
+[BABAF
+Alibaba Group Holding Limited](/quote/BABAF/)
+16.75
+-12.35%
+Mkt Cap 319.902B
+IndustryInternet Retail
+[DHER.DE
+Delivery Hero SE](/quote/DHER.DE/)
+17.26
+-4.67%
+Mkt CapEUR 5.179B
+IndustryInternet Retail
+### Company Insights: 3690.HK
+### Research Reports: 3690.HK
+[View More](/research/stock-forecast/3690.HK?symbols=3690.HK)
+[View More](/research/stock-forecast/3690.HK?symbols=3690.HK)
+### People Also Watch
+9618.HK JD.com, Inc.
+\*\*99.300\*\*
+-1.10%
+9988.HK Alibaba Group Holding Limited
+\*\*131.200\*\*
+-2.67%
+1810.HK Xiaomi Corporation
+\*\*31.460\*\*
+-0.38%
+0700.HK Tencent Holdings Limited
+\*\*506.000\*\*
+-0.88%
+1024.HK Kuaishou Technology
+\*\*59.450\*\*
+-1.33%
+Copyright © 2026 Yahoo. All rights reserved.
+What's trending
+[Dow Jones](https://finance.yahoo.com/quote/%5EDJI/) [S&P 500](https://finance.yahoo.com/quote/SPY/) [DAX Index](https://finance.yahoo.com/quote/%5EGDAXI/) [Nvidia](https://finance.yahoo.com/quote/NVDA/) [Tesla](https://finance.yahoo.com/quote/TSLA/) [DJT](https://finance.yahoo.com/quote/DJT/) [Tariffs](https://finance.yahoo.com/topic/tariffs/)
+Explore more
+[Mortgages](https://finance.yahoo.com/personal-finance/mortgages/) [Credit Cards](https://finance.yahoo.com/personal-finance/credit-cards/) [Sectors](https://finance.yahoo.com/sectors/) [Crypto Heatmap](https://finance.yahoo.com/crypto/heatmap/) [Financial News](https://finance.yahoo.com/news/)
+About
+[Data Disclaimer](https://help.yahoo.com/kb/finance-for-web/SLN2310.html?locale=en\_US) [Help](https://help.yahoo.com/kb/finance-for-web) [Feedback](https://yahoo.uservoice.com/forums/952723-finance-b3) [Sitemap](https://finance.yahoo.com/sitemap/) [Licensing](https://info.wrightsmedia.com/yahoo-finance-licensing) [What's New](https://finance.yahoo.com/about/whatsnew/) [About Our Ads](https://policies.oath.com/us/en/oath/privacy/adinfo/index.html) [Premium Plans](/about/plans/)
+[Terms](https://guce.yahoo.com/terms?locale=en-US) and [Privacy Policy](https://guce.yahoo.com/privacy-policy?locale=en-US)
+[CA Privacy Notice](https://guce.yahoo.com/ca-notice?locale=en-US)
+[Your Privacy Choices ![](https://s.yimg.com/dv/static/siteApp/img/privacy-choice-control.png)](https://guce.yahoo.com/state-controls?locale=en-US&state=CA)
+[More Info](/more-info)
+Tip: Try a valid symbol or a specific company name for relevant results
+### Trending Tickers
+\* CRWD
+CrowdStrike Holdings, Inc.
+EquityNMS
+\* MOBX
+Mobix Labs, Inc.
+EquityNCM
+\* MRNA
+Moderna, Inc.
+EquityNMS
+\* MU
+Micron Technology, Inc.
+EquityNMS
+\* TGT
+Target Corporation
+EquityNYQ
+\* U.S. markets closed
+US Europe Asia Cryptocurrencies Rates Commodities Currencies
++ [S&P Futures6,798.00-26.75(-0.39%)](/quote/ES%3DF/)
++ [Dow Futures48,358.00-202.00(-0.42%)](/quote/YM%3DF/)
++ [Nasdaq Futures24,642.50-113.25(-0.46%)](/quote/NQ%3DF/)
++ [Russell 2000 Futures2,595.30-16.80(-0.64%)](/quote/RTY%3DF/)
++ [VIX23.57+2.13(+9.93%)](/quote/%5EVIX/)
++ [Gold5,157.40+33.70(+0.66%)](/quote/GC%3DF/)
+\* [Trending tickers](/trending-tickers)
++ [CRWDCrowdStrike Holdings, Inc.391.42+6.56(+1.70%)](/quote/CRWD/)
++ [MOBXMobix Labs, Inc.1.1200+0.9430(+532.77%)](/quote/MOBX/)
++ [MRNAModerna, Inc.49.83-3.02(-5.71%)](/quote/MRNA/)
++ [MUMicron Technology, Inc.379.68-32.99(-7.99%)](/quote/MU/)
++ [TGTTarget Corporation120.80+7.63(+6.74%)](/quote/TGT/)
+\* [Portfolio](/portfolios)
+[Portfolio](/portfolios)
+Sign in to access your portfolio
+[Sign in](https://login.yahoo.com/config/login?done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F3690.HK%2F&intl=us⟨=en-US&activity=dock-portfolio&pspid=95993639&src=finance)
+\* [Top gainers](/gainers/)
++ [KTBKontoor Brands, Inc.78.18+13.36(+20.61%)](/quote/KTB/)
++ [INGMIngram Micro Holding Corporation24.41+3.06(+14.33%)](/quote/INGM/)
++ [INTAIntapp, Inc.26.14+2.70(+11.52%)](/quote/INTA/)
++ [TDWTidewater Inc.87.67+7.80(+9.77%)](/quote/TDW/)
++ [AVAVAeroVironment, Inc.228.30+19.98(+9.59%)](/quote/AVAV/)
+\* [Top losers](/losers/)
++ [MDBMongoDB, Inc.252.73-72.28(-22.24%)](/quote/MDB/)
++ [STNEStoneCo Ltd.13.73-3.30(-19.38%)](/quote/STNE/)
++ [LIFLife360, Inc.43.97-9.82(-18.26%)](/quote/LIF/)
++ [SESea Limited87.82-17.39(-16.53%)](/quote/SE/)
++ [ALGAlamo Group Inc.184.78-33.69(-15.42%)](/quote/ALG/)
+\* [Most active](/most-active/)
++ [PLUGPlug Power Inc.2.2300+0.4200(+23.20%)](/quote/PLUG/)
++ [NVDANVIDIA Corporation180.05-2.32(-1.27%)](/quote/NVDA/)
++ [ONDSOndas Inc.10.02-0.65(-6.09%)](/quote/ONDS/)
++ [AALAmerican Airlines Group Inc.12.46-0.06(-0.48%)](/quote/AAL/)
++ [FFord Motor Company12.70-0.69(-5.15%)](/quote/F/)
+\* [Top economic events](/calendar/economic)
+\* [Earnings events](/calendar/earnings?day=2026-03-04)
+My earnings events
+Earnings events
+Edit your Dock
+[Terms](https://guce.yahoo.com/terms?locale=en-US) and [Privacy Policy](https://guce.yahoo.com/privacy-policy?locale=en-US)
+[CA Privacy Notice](https://guce.yahoo.com/ca-notice?locale=en-US)
+[Your Privacy Choices ![](https://s.yimg.com/dv/static/siteApp/img/privacy-choice-control.png)](https://guce.yahoo.com/state-controls?locale=en-US&state=CA)
+[Ad Terms](https://policies.oath.com/us/en/oath/privacy/adinfo/index.html) [Feedback](https://yahoo.uservoice.com/forums/952723-finance-b3) [More Info](/more-info)
