@@ -1,6 +1,6 @@
 # Source URL: https://finance.yahoo.com/quote/0916.HK/
-# Content Length: 61445 characters
-# Extracted at: 2026-03-03 17:15:01
+# Content Length: 75493 characters
+# Extracted at: 2026-03-04 10:00:28
 #============================================================
 
 China Longyuan Power Group Corporation Limited (0916.HK) Stock Price, News, Quote & History - Yahoo Finance
@@ -517,26 +517,26 @@ Oops, something went wrong
 Search query
 Tip: Try a valid symbol or a specific company name for relevant results
 ### Trending Tickers
-\* ![](https://s2.coinmarketcap.com/static/img/coins/64x64/1.png)
-BTC-USD
-67066.43
-(+0.94%)
-\* ![](https://s.yimg.com/lb/brands/150x150\_mongodb.png)
-MDB
-325.01
-(-1.05%)
-\* B
-BRK-B
-480.17
-(-4.91%)
-\* ![](https://s.yimg.com/lb/brands/150x150\_ford.png)
-F
-13.39
-(-4.97%)
 \* C
-CRDO
-114.22
-(+1.74%)
+CRWD
+391.42
+(+1.70%)
+\* M
+MOBX
+1.1200
+(+532.77%)
+\* M
+MRNA
+49.83
+(-5.71%)
+\* M
+MU
+379.68
+(-7.99%)
+\* ![](https://s.yimg.com/lb/brands/150x150\_target.png)
+TGT
+120.80
+(+6.74%)
 Select edition
 \* [USEnglish](https://www.yahoo.com/?p=dnr)
 \* [US y LATAMEspañol](https://espanol.yahoo.com/?p=dnr)
@@ -613,6 +613,110 @@ Select edition
 \* [Tech](https://tech.yahoo.com/)
 \* [Local](https://local.yahoo.com/)
 - [Selected edition](https://www.yahoo.com/everything/world/)USEnglish
+Oops, something went wrong
+Notifications
+Today
+1. [News • 1 hour ago
+Oil prices are surging, and there's no sign of a letup. Why analysts say this price shock could be 'different' from previous flare-ups.](https://finance.yahoo.com/news/oil-prices-surge-as-analysts-say-iran-conflict-may-be-different-from-previous-flare-ups-150024247.html?.tsrc=fin-notif)
+2. [News • 2 hours ago
+Anthropic's Claude just became the most popular free app on iPhone and Android amid a high-profile showdown with the Trump administration](https://finance.yahoo.com/news/anthropics-claude-becomes-most-popular-free-app-on-iphone-and-android-amid-fallout-from-trump-fight-224115419.html?.tsrc=fin-notif)
+3. [News • 3 hours ago
+US strikes in Iran 'reinforce' a coming surge in defense spending. 3 key contractors are set to benefit.](https://finance.yahoo.com/news/how-oil-gold-and-stock-markets-reacted-in-the-month-after-previous-global-shocks-164000586.html?.tsrc=fin-notif)
+4. [Breaking News • 4 hours ago
+Stocks trimmed steep early losses but still ended sharply lower, as Wall Street grappled with the escalating war in Iran.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-trim-losses-but-end-sharply-lower-as-wall-street-assesses-iran-war-worries-210028258.html?.tsrc=fin-notif)
+5. [Breaking News • 10 hours ago
+The Dow plunged over 1,000 points, and the S&P 500 and Nasdaq both plummeted over 2%. Follow our live coverage.](https://finance.yahoo.com/news/live/stock-market-today-dow-plunges-over-1000-points-sp-500-and-nasdaq-sink-as-oil-surges-amid-war-worries-150425791.html?.tsrc=fin-notif)
+6. [Breaking News • 11 hours ago
+The Dow sank over 900 points near the open as stocks sold off and oil leaped amid fresh war worries](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-plunge-oil-surges-as-fresh-strikes-intensify-iran-conflict-143416462.html?.tsrc=fin-notif)
+7. [News • 12 hours ago
+The market's 3 biggest questions about the Iran conflict](https://finance.yahoo.com/news/the-markets-3-biggest-questions-about-the-iran-conflict-110008625.html?.tsrc=fin-notif)
+8. [Breaking News • 13 hours ago
+Dow futures fell over 700 points, and Nasdaq futures lost 2% as fresh strikes in Iran stoked worries about a drawn-out regional war.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-plunge-as-fresh-strikes-intensify-iran-conflict-235309696.html?.tsrc=fin-notif)
+9. [News • yesterday
+Apple kicked off a week of product announcements with a new phone and iPads. Here's everything the company just announced.](https://finance.yahoo.com/news/apple-debuts-599-iphone-17e-more-powerful-ipad-airs-155633374.html?.tsrc=fin-notif)
+10. [News • yesterday
+A study finds that nearly 70% of Gen Z would consider Chinese cars like BYD and Geely. Here's why.](https://finance.yahoo.com/news/no-cap-nearly-70-of-gen-z-would-consider-chinese-cars-like-byd-and-geely-study-finds-201337126.html?.tsrc=fin-notif)
+11. [News • yesterday
+Trump’s Iran war adds potential shock for the US economy and voters (Bloomberg)](https://finance.yahoo.com/news/trump-iran-war-adds-potential-202107501.html?.tsrc=fin-notif)
+12. [Breaking News • yesterday
+Stocks recovered from steep early losses to close mostly positive. Oil spiked as Wall Street assessed the early fallout of the Iran conflict.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-avoid-steep-sell-off-as-oil-spikes-amid-early-iran-fallout-210209121.html?.tsrc=fin-notif)
+13. [News • yesterday
+Gas prices likely to rise 'very quickly' as oil surges amid Iran war](https://finance.yahoo.com/news/gas-prices-likely-to-rise-very-quickly-as-oil-surges-amid-iran-war-174948922.html?.tsrc=fin-notif)
+14. [Breaking News • yesterday
+The S&P 500 and Nasdaq turned positive as Wall Street recovered from a steep sell-off in late-morning trading. See the latest updates.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-recover-from-major-sell-off-as-wall-street-watches-iran-fallout-163639442.html?.tsrc=fin-notif)
+15. [Breaking News • yesterday
+Dow leads US stocks sharply lower, while oil prices jump after Iran attacks jolt markets](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-while-oil-prices-jump-as-iran-attacks-jolt-markets-235000934.html?.tsrc=fin-notif)
+16. [Breaking News • yesterday
+Stock futures sank, setting up Wall Street for an ugly start to the week. Oil prices surged as the Iran conflict jolted markets.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-sink-while-oil-prices-jump-as-iran-attacks-jolt-markets-235000604.html?.tsrc=fin-notif)
+17. [News • 2 days ago
+"A stark contrast": Wall Street weighs winners and losers amid AI-driven tech sell-off](https://finance.yahoo.com/news/a-stark-contrast-wall-street-weighs-winners-and-losers-amid-ai-driven-tech-sell-off-160017420.html?.tsrc=fin-notif)
+18. [News • 2 days ago
+US stock futures sink, oil prices surge as markets react to Iran conflict](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-sink-oil-prices-surge-as-markets-react-to-iran-conflict-235000315.html?.tsrc=fin-notif)
+19. [News • 2 days ago
+Dollar surges as traders brace for war impact (Bloomberg)](https://finance.yahoo.com/news/dollar-surges-traders-brace-war-201322505.html?.tsrc=fin-notif)
+20. [Breaking News • 2 days ago
+UAE stock markets to close for two days amid Iran strikes (Bloomberg)](https://finance.yahoo.com/news/uae-stock-markets-close-two-185344680.html?.tsrc=fin-notif)
+21. [News • 2 days ago
+Own a home? The One Big Beautiful Bill might give you new tax deductions.](https://finance.yahoo.com/personal-finance/taxes/article/own-a-home-the-one-big-beautiful-bill-might-give-you-new-tax-deductions-140041761.html?.tsrc=fin-notif)
+22. [News • 2 days ago
+Action on lawmaker stock trading remains stuck — even after Trump's State of the Union push](https://finance.yahoo.com/news/action-on-lawmaker-stock-trading-remains-stuck--even-after-trumps-state-of-the-union-push-150034371.html?.tsrc=fin-notif)
+23. [News • 2 days ago
+The Fed is debating whether AI will boost productivity and lead to lower inflation, and how it may disrupt the job market](https://finance.yahoo.com/news/the-debate-at-the-fed-about-the-impact-of-ai-140008943.html?.tsrc=fin-notif)
+24. [News • 2 days ago
+February jobs data, Broadcom earnings, and AI fears abound: The week ahead](https://finance.yahoo.com/news/february-jobs-data-broadcom-earnings-and-ai-fears-abound-what-to-watch-this-week-124739613.html?.tsrc=fin-notif)
+25. [News • 3 days ago
+Why more retirees are moving abroad — and where they're settling](https://finance.yahoo.com/news/why-more-retirees-are-moving-abroad--and-where-theyre-settling-143031133.html?.tsrc=fin-notif)
+26. [News • 3 days ago
+2026 Dodge Ram 1500 pickup review: The Hemi V8 is back](https://finance.yahoo.com/news/2026-dodge-ram-1500-pickup-review-the-hemi-v8-is-back-163051999.html?.tsrc=fin-notif)
+27. [News • 3 days ago
+How TrumpRx may help you save money on prescription drugs](https://finance.yahoo.com/personal-finance/banking/article/trumprx-promises-lower-drug-prices-how-it-works--and-whether-it-can-save-you-money-153118202.html?.tsrc=fin-notif)
+28. [News • 3 days ago
+Why townhomes are taking over, especially for first-time homebuyers](https://finance.yahoo.com/news/why-townhomes-are-taking-over-especially-for-first-time-homebuyers-130040851.html?.tsrc=fin-notif)
+29. [Breaking News • 3 days ago
+US strikes against Iran could see oil prices jump $10 to $20 or more with no deescalation](https://finance.yahoo.com/news/us-strikes-against-iran-could-see-oil-prices-jump-10-to-20-or-more-with-no-deescalation-143847017.html?.tsrc=fin-notif)
+30. [News • 3 days ago
+Warren Buffett's successor Greg Abel publishes first letter to Berkshire Hathaway shareholders (AP)](https://finance.yahoo.com/news/warren-buffetts-successor-greg-abel-131701152.html?.tsrc=fin-notif)
+31. [News • 4 days ago
+Will getting banks back into mortgage lending bring down rates? The Fed thinks so](https://finance.yahoo.com/news/will-getting-banks-back-into-mortgage-lending-bring-down-rates-the-fed-thinks-so-181718424.html?.tsrc=fin-notif)
+32. [News • 4 days ago
+SpaceX may seek IPO valuation of over $1.75 trillion as soon as March (Bloomberg)](https://finance.yahoo.com/news/spacex-weighs-confidential-ipo-filing-202517382.html?.tsrc=fin-notif)
+33. [Breaking News • 4 days ago
+Trump directs US government to cease using Anthropic's technology amid Pentagon feud](https://finance.yahoo.com/news/trump-directs-government-to-cease-using-anthropics-technology-after-pentagon-stand-off-211948140.html?.tsrc=fin-notif)
+34. [Breaking News • 4 days ago
+The Dow, S&P 500, and Nasdaq fell to cap a volatile month as AI worries buffeted stocks.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-fall-to-end-volatile-month-as-ai-worries-buffet-markets-211239963.html?.tsrc=fin-notif)
+35. [Breaking News • 4 days ago
+US stocks open lower after wholesale inflation surprise, Block's big AI shift](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-after-ppi-inflation-comes-in-hot-block-lays-out-ai-shift-235202604.html?.tsrc=fin-notif)
+36. [News • 5 days ago
+A hot Pokémon card has a surprise winner with Wall Street ties](https://finance.yahoo.com/news/anthony-scaramucci-on-son-buying-logan-pauls-165-million-pokemon-card-hes-going-to-be-a-force-133149939.html?.tsrc=fin-notif)
+37. [Breaking News • 5 days ago
+Netflix dropped out of the fight to buy Warner Bros., paving the way for Paramount to clinch its $111 billion deal. (Bloomberg)](https://finance.yahoo.com/news/netflix-drops-warner-bros-bid-230550395.html?.tsrc=fin-notif)
+38. [News • 5 days ago
+Trump pushed for lower gas prices and got them. The oil industry is paying the price.](https://finance.yahoo.com/news/trump-pushed-for-lower-gas-prices-and-got-them-the-oil-industry-is-paying-the-price-100021352.html?.tsrc=fin-notif)
+39. [Breaking News • 5 days ago
+Warner Bros. said Paramount's revised offer was superior to its existing deal with Netflix, giving the streaming giant four days to respond.](https://finance.yahoo.com/news/warner-bros-says-paramount-bid-212426717.html?.tsrc=fin-notif)
+40. [Breaking News • 5 days ago
+The S&P 500 and Nasdaq retreated as Nvidia shares fell over 5% despite its strong earnings report](https://finance.yahoo.com/news/live/stock-market-today-sp-500-nasdaq-retreat-as-nvidia-falls-5-despite-stellar-earnings-210034836.html?.tsrc=fin-notif)
+41. [Breaking News • 5 days ago
+The Nasdaq led the way down, falling nearly 2%, as Nvidia's stellar report still left investors wanting more.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-as-nvidia-leaves-investors-wanting-more-143538874.html?.tsrc=fin-notif)
+42. [News • 5 days ago
+Mortgage rates fall below 6% for first time in over 3 years](https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-refinance-interest-rates-today-thursday-february-26-2026-110032524.html?.tsrc=fin-notif)
+43. [Breaking News • 5 days ago
+The Dow rose but the S&P 500 and Nasdaq fell at the open, as Nvidia's big earnings beat failed to wow investors](https://finance.yahoo.com/news/live/stock-market-today-dow-climbs-sp-500-and-nasdaq-slip-as-nvidia-leaves-investors-wanting-more-143538606.html?.tsrc=fin-notif)
+44. [News • 6 days ago
+Several industries have gotten rocked by the AI 'scare trade.' Here's who's getting hit hardest by the 'wrecking ball.'](https://finance.yahoo.com/news/5-industries-that-have-gotten-rocked-by-the-ai-scare-trade-defining-markets-this-year-164746958.html?.tsrc=fin-notif)
+45. [News • 6 days ago
+Trump's 'affordability' quandary was laid bare by his State of the Union speech](https://finance.yahoo.com/news/trump-offers-scant-affordability-proposals-in-state-of-the-union-as-the-issue-remains-central-for-upcoming-elections-163535711.html?.tsrc=fin-notif)
+46. [News • 6 days ago
+CEO Jensen Huang said the company was 'close' to finalizing a partnership with OpenAI. See the latest from the earnings call.](https://finance.yahoo.com/news/live/nvidia-earnings-live-nvidia-stock-pops-as-earnings-beat-guidance-stifles-some-ai-concerns-215022927.html?.tsrc=fin-notif)
+47. [Breaking News • 6 days ago
+Nvidia posted an earnings beat and offered a better-than-anticipated Q1 forecast. Shares jumped in after-hours trading.](https://finance.yahoo.com/news/nvidia-beats-on-q4-expectations-and-offers-better-than-anticipated-q1-outlook-191031308.html?.tsrc=fin-notif)
+48. [Breaking News • 6 days ago
+Wall Street got another jolt from tech stocks on Wednesday ahead of Nvidia's high-stakes earnings reveal](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rally-on-tech-jolt-as-nvidia-earnings-loom-210052281.html?.tsrc=fin-notif)
+49. [News • 6 days ago
+Trump just laid out a new ground rule for Big Tech's AI build-out](https://finance.yahoo.com/news/trump-lays-out-a-new-ground-rule-for-big-techs-ai-build-out-bring-your-own-power-161403379.html?.tsrc=fin-notif)
+50. [Breaking News • 6 days ago
+Stocks rose at the open, as Nvidia's crucial earnings report loomed as a gut check for the AI trade](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-with-nvidia-earnings-looming-as-gut-check-for-ai-trade-143448982.html?.tsrc=fin-notif)
+View all notifications
 [Mail](https://mail.yahoo.com/)
 [Sign in](https://login.yahoo.com/?.lang=en-US&src=finance&.done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F0916.HK%2F&pspid=95993639&activity=ybar-signin)
 1. [My Portfolio](https://finance.yahoo.com/portfolios/)
@@ -769,7 +873,7 @@ Select edition
 [Upgrade to Premium](/about/plans/select-plan/?.done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F0916.HK%2F&ncid=\_1088\_DCM-PARTNER\_NATIVE\_US\_NoTargeting\_HeaderEyebrow\_YahooFinanceUsers\_\_\_RightRail\_Header-UpgradetoPaidSubscriptionButton\_\_N\_)
 0916.HK
 China Longyuan Power Group Corporation Limited
-7.650 -0.91%
+7.660 +0.13%
 \* [Summary](/quote/0916.HK/)
 \* [News](/quote/0916.HK/news/)
 \* [Research](/about/plans/select-plan/researchReports/?.done=%2Fquote%2F0916.HK%2Fresearch-reports%2F&ncid=100001122)
@@ -785,45 +889,45 @@ China Longyuan Power Group Corporation Limited
 HKSE - Delayed Quote•HKD
 # China Longyuan Power Group Corporation Limited (0916.HK)
 [Get top stock picks](/about/product/research/stock-picks/?.done=%2Fstock-picks%2F&ncid=100002575)
-7.650 -0.070 (-0.91%)
-At close: 4:08:27 PM GMT+8
+7.660 +0.010 (+0.13%)
+As of 9:45:13 AM GMT+8. Market Open.
 [Get top stock picks](/about/product/research/stock-picks/?.done=%2Fstock-picks%2F&ncid=100002575)
 Chart Range Bar
 1D
 5D
-### 6.10%
+### 5.80%
 1M
-### 11.84%
+### 11.01%
 6M
-### 13.17%
+### 9.43%
 YTD
-### 15.04%
+### 15.19%
 1Y
-### 25.62%
+### 25.78%
 5Y
-### -27.97%
+### -15.55%
 All
-### -13.95%
+### -13.84%
 Key Events
 Mountain
 [Advanced Chart](/chart/0916.HK)
 Loading chart for 0916.HK
-\* Previous Close 7.720
-\* Open 7.720
-\* Bid 7.640 x --
-\* Ask 7.650 x --
-\* Day's Range 7.580 - 7.780
+\* Previous Close 7.650
+\* Open 7.570
+\* Bid 7.670 x --
+\* Ask 7.680 x --
+\* Day's Range 7.530 - 7.690
 \* 52 Week Range 5.650 - 8.660
-\* Volume 40,337,668
-\* Avg. Volume 15,587,540
-\* Market Cap (intraday) 121.98B
+\* Volume 4,661,000
+\* Avg. Volume 16,067,357
+\* Market Cap (intraday) 122.14B
 \* Beta (5Y Monthly) 0.51
-\* PE Ratio (TTM) 10.93
-\* EPS (TTM) 0.700
+\* PE Ratio (TTM) 10.79
+\* EPS (TTM) 0.710
 \* Earnings Date (est.) Mar 26, 2026
 \* Forward Dividend & Yield 0.36 (4.65%)
 \* Ex-Dividend Date Nov 4, 2025
-\* 1y Target Est 7.92
+\* 1y Target Est 7.89
 ## China Longyuan Power Group Corporation Limited OverviewUtilities - Renewable / Utilities
 China Longyuan Power Group Corporation Limited, together with its subsidiaries, generates and sells wind, coal, and photovoltaic (PV) power in the Chinese Mainland, Canada, South Africa, and Ukraine. It operates through Renewable energy power generation and Thermal Power Generation segments. The company designs, develops, constructs, manages, and operates wind, coal, and photovoltaic power plants. It also operates other power projects, such as tidal, biomass, and geothermal. In addition, the company is involved in the coal trading business. Further, it provides consulting, maintenance, and training services to wind and other renewable power generation plants; and generates electric power for external power grid companies. China Longyuan Power Group Corporation Limited was formerly known as China Longyuan Electric Power Group Corporation and changed its name to China Longyuan Power Group Corporation Limited in July 2009. The company was founded in 1993 and is based in Beijing, China. China Longyuan Power Group Corporation Limited operates as a subsidiary of Chnenergy Investment Group Co.,LTD.
 [www.clypg.com.cn](https://www.clypg.com.cn)
@@ -841,27 +945,27 @@ December 31
 All News Earnings Calls Press Releases SEC Filings
 [View More](/quote/0916.HK/news/)
 ### Performance Overview: 0916.HK
-Trailing total returns as of 3/3/2026, which may include dividends or other distributions. Benchmark is [SSE Composite Index (000001.SS)](/quote/000001.SS/) .
+Trailing total returns as of 3/4/2026, which may include dividends or other distributions. Benchmark is [SSE Composite Index (000001.SS)](/quote/000001.SS/) .
 ### YTD Return
 0916.HK
-15.04%
+15.19%
 SSE Composite Index (000001.SS)
-3.88%
+3.10%
 ### 1-Year Return
 0916.HK
-32.37%
+32.54%
 SSE Composite Index (000001.SS)
-24.29%
+23.09%
 ### 3-Year Return
 0916.HK
-15.65%
+15.54%
 SSE Composite Index (000001.SS)
-23.86%
+22.93%
 ### 5-Year Return
 0916.HK
-18.44%
+4.37%
 SSE Composite Index (000001.SS)
-15.26%
+16.79%
 ### Earnings Trends: 0916.HK
 [View More](/quote/0916.HK/analysis/)
 ### Earnings Per Share
@@ -891,10 +995,10 @@ FY25
 ### Analyst Insights: 0916.HK
 [View More](/quote/0916.HK/analyst-insights/)
 ### Analyst Price Targets
-6.17Low
-7.92Average
-7.650Current
-9.61High
+6.15Low
+7.89Average
+7.660Current
+9.57High
 ### Analyst Recommendations
 \* Strong Buy
 \* Buy
@@ -938,7 +1042,7 @@ As of 3/2/2026
 \* Net Income Avi to Common (ttm)
 4.53B
 \* Diluted EPS (ttm)
-0.700
+0.710
 #### Balance Sheet and Cash Flow
 \* Total Cash (mrq)
 2.07B
@@ -952,27 +1056,27 @@ As of 3/2/2026
 Select to analyze similar companies using key performance metrics; select up to 4 stocks.
 [0916.HK
 China Longyuan Power Group Corporation Limited](/quote/0916.HK/)
-7.650
--0.91%
-Mkt CapHKD 121.98B
+7.660
++0.13%
+Mkt CapHKD 122.14B
 IndustryUtilities—Renewable
 [0182.HK
 Concord New Energy Group Limited](/quote/0182.HK/)
 0.310
-+3.33%
+0.00%
 Mkt CapHKD 2.434B
 IndustryUtilities—Renewable
 [0451.HK
 GCL New Energy Holdings Limited](/quote/0451.HK/)
 1.230
-+4.24%
+0.00%
 Mkt CapHKD 1.912B
 IndustryUtilities—Renewable
 [SUUN
 PowerBank Corporation](/quote/SUUN/)
-0.8439
-+8.57%
-Mkt Cap 37.817M
+0.7600
+-9.94%
+Mkt Cap 34.057M
 IndustryUtilities—Renewable
 ### Company Insights: 0916.HK
 ### Research Reports: 0916.HK
@@ -980,82 +1084,86 @@ IndustryUtilities—Renewable
 [View More](/research/stock-forecast/0916.HK?symbols=0916.HK)
 ### People Also Watch
 1099.HK Sinopharm Group Co. Ltd.
-\*\*20.980\*\*
--0.66%
+\*\*20.800\*\*
+-0.86%
 2208.HK Goldwind Science&Technology Co., Ltd.
-\*\*13.320\*\*
--9.08%
+\*\*13.730\*\*
++3.08%
 0836.HK China Resources Power Holdings Company Limited
-\*\*18.510\*\*
--2.12%
+\*\*18.350\*\*
+-0.86%
 0968.HK Xinyi Solar Holdings Limited
-\*\*3.110\*\*
--6.33%
+\*\*3.260\*\*
++4.82%
 2601.HK China Pacific Insurance (Group) Co., Ltd.
-\*\*34.340\*\*
--0.81%
+\*\*33.500\*\*
+-2.45%
 Copyright © 2026 Yahoo. All rights reserved.
+What's trending
+[Dow Jones](https://finance.yahoo.com/quote/%5EDJI/) [S&P 500](https://finance.yahoo.com/quote/SPY/) [DAX Index](https://finance.yahoo.com/quote/%5EGDAXI/) [Nvidia](https://finance.yahoo.com/quote/NVDA/) [Tesla](https://finance.yahoo.com/quote/TSLA/) [DJT](https://finance.yahoo.com/quote/DJT/) [Tariffs](https://finance.yahoo.com/topic/tariffs/)
+Explore more
+[Mortgages](https://finance.yahoo.com/personal-finance/mortgages/) [Credit Cards](https://finance.yahoo.com/personal-finance/credit-cards/) [Sectors](https://finance.yahoo.com/sectors/) [Crypto Heatmap](https://finance.yahoo.com/crypto/heatmap/) [Financial News](https://finance.yahoo.com/news/)
 About
-[Data Disclaimer](https://help.yahoo.com/kb/finance-for-web/SLN2310.html?locale=en\_US) [Help](https://help.yahoo.com/kb/finance-for-web) [Feedback](https://yahoo.uservoice.com/forums/952723-finance-b3) [Sitemap](/sitemap/) [What's New](/about/whatsnew/) [About Our Ads](https://policies.oath.com/us/en/oath/privacy/adinfo/index.html) [Premium Plans](/about/plans/)
+[Data Disclaimer](https://help.yahoo.com/kb/finance-for-web/SLN2310.html?locale=en\_US) [Help](https://help.yahoo.com/kb/finance-for-web) [Feedback](https://yahoo.uservoice.com/forums/952723-finance-b3) [Sitemap](https://finance.yahoo.com/sitemap/) [Licensing](https://info.wrightsmedia.com/yahoo-finance-licensing) [What's New](https://finance.yahoo.com/about/whatsnew/) [About Our Ads](https://policies.oath.com/us/en/oath/privacy/adinfo/index.html) [Premium Plans](/about/plans/)
 [Terms](https://guce.yahoo.com/terms?locale=en-US) and [Privacy Policy](https://guce.yahoo.com/privacy-policy?locale=en-US)
 [CA Privacy Notice](https://guce.yahoo.com/ca-notice?locale=en-US)
 [Your Privacy Choices ![](https://s.yimg.com/dv/static/siteApp/img/privacy-choice-control.png)](https://guce.yahoo.com/state-controls?locale=en-US&state=CA)
 [More Info](/more-info)
 Tip: Try a valid symbol or a specific company name for relevant results
 ### Trending Tickers
-\* BTC-USD
-Bitcoin USD
-CryptocurrencyCCC
-\* MDB
-MongoDB, Inc.
-EquityNGM
-\* BRK-B
-Berkshire Hathaway Inc.
-EquityNYQ
-\* F
-Ford Motor Company
-EquityNYQ
-\* CRDO
-Credo Technology Group Holding Ltd
+\* CRWD
+CrowdStrike Holdings, Inc.
 EquityNMS
-\* U.S. markets open in 5h 16m
+\* MOBX
+Mobix Labs, Inc.
+EquityNCM
+\* MRNA
+Moderna, Inc.
+EquityNMS
+\* MU
+Micron Technology, Inc.
+EquityNMS
+\* TGT
+Target Corporation
+EquityNYQ
+\* U.S. markets closed
 US Europe Asia Cryptocurrencies Rates Commodities Currencies
-+ [S&P Futures6,786.50-101.75(-1.48%)](/quote/ES%3DF/)
-+ [Dow Futures48,232.00-713.00(-1.46%)](/quote/YM%3DF/)
-+ [Nasdaq Futures24,545.25-480.00(-1.92%)](/quote/NQ%3DF/)
-+ [Russell 2000 Futures2,593.60-64.30(-2.42%)](/quote/RTY%3DF/)
-+ [VIX25.56+4.12(+19.23%)](/quote/%5EVIX/)
-+ [Gold5,302.70-8.90(-0.17%)](/quote/GC%3DF/)
++ [S&P Futures6,798.50-26.25(-0.38%)](/quote/ES%3DF/)
++ [Dow Futures48,365.00-195.00(-0.40%)](/quote/YM%3DF/)
++ [Nasdaq Futures24,650.50-105.25(-0.43%)](/quote/NQ%3DF/)
++ [Russell 2000 Futures2,595.30-16.80(-0.64%)](/quote/RTY%3DF/)
++ [VIX23.57+2.13(+9.93%)](/quote/%5EVIX/)
++ [Gold5,183.30+59.60(+1.16%)](/quote/GC%3DF/)
 \* [Trending tickers](/trending-tickers)
-+ [BTC-USDBitcoin USD67,066.43+626.39(+0.94%)](/quote/BTC-USD/)
-+ [MDBMongoDB, Inc.325.01-3.46(-1.05%)](/quote/MDB/)
-+ [BRK-BBerkshire Hathaway Inc.480.17-24.78(-4.91%)](/quote/BRK-B/)
-+ [FFord Motor Company13.39-0.70(-4.97%)](/quote/F/)
-+ [CRDOCredo Technology Group Holding Ltd114.22+1.95(+1.74%)](/quote/CRDO/)
++ [CRWDCrowdStrike Holdings, Inc.391.42+6.56(+1.70%)](/quote/CRWD/)
++ [MOBXMobix Labs, Inc.1.1200+0.9430(+532.77%)](/quote/MOBX/)
++ [MRNAModerna, Inc.49.83-3.02(-5.71%)](/quote/MRNA/)
++ [MUMicron Technology, Inc.379.68-32.99(-7.99%)](/quote/MU/)
++ [TGTTarget Corporation120.80+7.63(+6.74%)](/quote/TGT/)
 \* [Portfolio](/portfolios)
 [Portfolio](/portfolios)
 Sign in to access your portfolio
 [Sign in](https://login.yahoo.com/config/login?done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F0916.HK%2F&intl=us⟨=en-US&activity=dock-portfolio&pspid=95993639&src=finance)
 \* [Top gainers](/gainers/)
-+ [EMATEvolution Metals & Technologies Corp.10.16+2.19(+27.48%)](/quote/EMAT/)
-+ [OCULOcular Therapeutix, Inc.10.98+2.04(+22.82%)](/quote/OCUL/)
-+ [AXTIAXT, Inc.46.32+8.42(+22.22%)](/quote/AXTI/)
-+ [AAOIApplied Optoelectronics, Inc.102.51+18.28(+21.70%)](/quote/AAOI/)
-+ [LASRnLIGHT, Inc.67.69+11.50(+20.47%)](/quote/LASR/)
++ [KTBKontoor Brands, Inc.78.18+13.36(+20.61%)](/quote/KTB/)
++ [INGMIngram Micro Holding Corporation24.41+3.06(+14.33%)](/quote/INGM/)
++ [INTAIntapp, Inc.26.14+2.70(+11.52%)](/quote/INTA/)
++ [TDWTidewater Inc.87.67+7.80(+9.77%)](/quote/TDW/)
++ [AVAVAeroVironment, Inc.228.30+19.98(+9.59%)](/quote/AVAV/)
 \* [Top losers](/losers/)
-+ [TPBTurning Point Brands, Inc.108.51-28.48(-20.79%)](/quote/TPB/)
-+ [AESThe AES Corporation14.21-3.07(-17.77%)](/quote/AES/)
-+ [AVAVAeroVironment, Inc.208.32-43.93(-17.42%)](/quote/AVAV/)
-+ [ELFe.l.f. Beauty, Inc.81.64-10.41(-11.31%)](/quote/ELF/)
-+ [ADTADT Inc.7.12-0.90(-11.22%)](/quote/ADT/)
++ [MDBMongoDB, Inc.252.73-72.28(-22.24%)](/quote/MDB/)
++ [STNEStoneCo Ltd.13.73-3.30(-19.38%)](/quote/STNE/)
++ [LIFLife360, Inc.43.97-9.82(-18.26%)](/quote/LIF/)
++ [SESea Limited87.82-17.39(-16.53%)](/quote/SE/)
++ [ALGAlamo Group Inc.184.78-33.69(-15.42%)](/quote/ALG/)
 \* [Most active](/most-active/)
-+ [NVDANVIDIA Corporation182.48+5.29(+2.99%)](/quote/NVDA/)
-+ [ONDSOndas Inc.10.67+0.59(+5.85%)](/quote/ONDS/)
-+ [NOKNokia Oyj8.26+0.54(+6.99%)](/quote/NOK/)
-+ [FFord Motor Company13.39-0.70(-4.97%)](/quote/F/)
-+ [PLUGPlug Power Inc.1.8100+0.0200(+1.12%)](/quote/PLUG/)
++ [PLUGPlug Power Inc.2.2300+0.4200(+23.20%)](/quote/PLUG/)
++ [NVDANVIDIA Corporation180.05-2.32(-1.27%)](/quote/NVDA/)
++ [ONDSOndas Inc.10.02-0.65(-6.09%)](/quote/ONDS/)
++ [AALAmerican Airlines Group Inc.12.46-0.06(-0.48%)](/quote/AAL/)
++ [FFord Motor Company12.70-0.69(-5.15%)](/quote/F/)
 \* [Top economic events](/calendar/economic)
-\* [Earnings events](/calendar/earnings?day=2026-03-03)
+\* [Earnings events](/calendar/earnings?day=2026-03-04)
 My earnings events
 Earnings events
 Edit your Dock
