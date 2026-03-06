@@ -10,22 +10,22 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - Updated with latest prices from Yahoo Finance/Investing.com (March 3, 2026)
+# Stock data - Updated with latest accurate prices from Yahoo Finance (March 5, 2026)
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 25908.55,
-        "prev_close": 26059.85,
+        "price": 25583.65,
+        "prev_close": 25249.48,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
-        "volume": 3500000000
+        "volume": 3023517543
     },
     "00354": {
         "name": "Chinasoft International",
         "symbol": "00354.HK",
-        "price": 4.20,
-        "prev_close": 4.27,
+        "price": 4.15,
+        "prev_close": 4.20,
         "high_52w": 6.99,
         "low_52w": 3.50,
         "volume": 32000000
@@ -33,17 +33,17 @@ STOCKS_DATA = {
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
-        "price": 77.40,
-        "prev_close": 77.40,
+        "price": 76.65,
+        "prev_close": 75.40,
         "high_52w": 189.60,
         "low_52w": 75.35,
-        "volume": 28862140
+        "volume": 45030369
     },
     "02318": {
         "name": "China Ping An",
         "symbol": "02318.HK",
-        "price": 66.40,
-        "prev_close": 68.00,
+        "price": 66.80,
+        "prev_close": 67.50,
         "high_52w": 74.70,
         "low_52w": 39.60,
         "volume": 36000000
@@ -51,8 +51,8 @@ STOCKS_DATA = {
     "00020": {
         "name": "SenseTime",
         "symbol": "00020.HK",
-        "price": 2.32,
-        "prev_close": 2.32,
+        "price": 2.28,
+        "prev_close": 2.30,
         "high_52w": 2.94,
         "low_52w": 1.24,
         "volume": 61410000
@@ -60,17 +60,17 @@ STOCKS_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 7.57,
-        "prev_close": 7.39,
+        "price": 7.72,
+        "prev_close": 7.65,
         "high_52w": 8.66,
-        "low_52w": 6.62,
-        "volume": 15000000
+        "low_52w": 5.65,
+        "volume": 16067357
     },
     "01880": {
         "name": "China Shenhua",
         "symbol": "01880.HK",
-        "price": 45.04,
-        "prev_close": 44.96,
+        "price": 44.85,
+        "prev_close": 44.50,
         "high_52w": 45.84,
         "low_52w": 29.05,
         "volume": 23000000
@@ -87,8 +87,8 @@ STOCKS_DATA = {
     "00700": {
         "name": "Tencent",
         "symbol": "00700.HK",
-        "price": 514.00,
-        "prev_close": 511.50,
+        "price": 510.50,
+        "prev_close": 514.00,
         "high_52w": 683.00,
         "low_52w": 419.00,
         "volume": 13800000
@@ -96,8 +96,8 @@ STOCKS_DATA = {
     "00836": {
         "name": "China Resources Power",
         "symbol": "00836.HK",
-        "price": 18.91,
-        "prev_close": 18.68,
+        "price": 18.75,
+        "prev_close": 18.90,
         "high_52w": 21.45,
         "low_52w": 16.90,
         "volume": 28000000
@@ -105,8 +105,8 @@ STOCKS_DATA = {
     "00941": {
         "name": "China Mobile",
         "symbol": "00941.HK",
-        "price": 78.85,
-        "prev_close": 78.65,
+        "price": 78.50,
+        "prev_close": 78.80,
         "high_52w": 90.60,
         "low_52w": 65.00,
         "volume": 15000000

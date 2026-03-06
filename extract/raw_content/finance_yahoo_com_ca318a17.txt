@@ -1,6 +1,6 @@
 # Source URL: https://finance.yahoo.com/quote/3690.HK/
-# Content Length: 75820 characters
-# Extracted at: 2026-03-04 09:42:19
+# Content Length: 75709 characters
+# Extracted at: 2026-03-05 09:42:00
 #============================================================
 
 Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo Finance
@@ -517,26 +517,26 @@ Oops, something went wrong
 Search query
 Tip: Try a valid symbol or a specific company name for relevant results
 ### Trending Tickers
-\* C
-CRWD
-391.42
-(+1.70%)
-\* M
-MOBX
-1.1200
-(+532.77%)
-\* M
-MRNA
-49.83
-(-5.71%)
-\* M
-MU
-379.68
-(-7.99%)
-\* ![](https://s.yimg.com/lb/brands/150x150\_target.png)
-TGT
-120.80
-(+6.74%)
+\* ![](https://s.yimg.com/lb/brands/150x150\_broadcom.png)
+AVGO
+317.53
+(+1.18%)
+\* ![](https://s2.coinmarketcap.com/static/img/coins/64x64/1.png)
+BTC-USD
+72853.32
+(+6.13%)
+\* H
+HOOD
+82.21
+(+8.07%)
+\* I
+IREN
+43.84
+(+12.84%)
+\* R
+RGTI
+17.76
+(+4.72%)
 Select edition
 \* [USEnglish](https://www.yahoo.com/?p=dnr)
 \* [US y LATAMEspañol](https://espanol.yahoo.com/?p=dnr)
@@ -616,106 +616,106 @@ Select edition
 Oops, something went wrong
 Notifications
 Today
-1. [News • 42 minutes ago
-Oil prices are surging, and there's no sign of a letup. Why analysts say this price shock could be 'different' from previous flare-ups.](https://finance.yahoo.com/news/oil-prices-surge-as-analysts-say-iran-conflict-may-be-different-from-previous-flare-ups-150024247.html?.tsrc=fin-notif)
+1. [News • 41 minutes ago
+High-profile Anthropic investors are racing to contain the fallout from the AI research lab's dispute with the Pentagon (Reuters)](https://finance.yahoo.com/news/exclusive-anthropic-investors-push-escalate-165705249.html?.tsrc=fin-notif)
 2. [News • 1 hour ago
-Anthropic's Claude just became the most popular free app on iPhone and Android amid a high-profile showdown with the Trump administration](https://finance.yahoo.com/news/anthropics-claude-becomes-most-popular-free-app-on-iphone-and-android-amid-fallout-from-trump-fight-224115419.html?.tsrc=fin-notif)
+Why surging oil prices 'may bite the hands' of the Fed](https://finance.yahoo.com/news/why-surging-oil-prices-may-bite-the-hands-of-the-fed-110026136.html?.tsrc=fin-notif)
 3. [News • 2 hours ago
-US strikes in Iran 'reinforce' a coming surge in defense spending. 3 key contractors are set to benefit.](https://finance.yahoo.com/news/how-oil-gold-and-stock-markets-reacted-in-the-month-after-previous-global-shocks-164000586.html?.tsrc=fin-notif)
+Sen. Elizabeth Warren slammed the delay on tariff refunds from the Trump administration](https://finance.yahoo.com/news/elizabeth-warren-slams-trumps-effort-to-delay-tariff-refunds-as-a-theft-in-broad-daylight-110053956.html?.tsrc=fin-notif)
 4. [Breaking News • 4 hours ago
-Stocks trimmed steep early losses but still ended sharply lower, as Wall Street grappled with the escalating war in Iran.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-trim-losses-but-end-sharply-lower-as-wall-street-assesses-iran-war-worries-210028258.html?.tsrc=fin-notif)
-5. [Breaking News • 10 hours ago
-The Dow plunged over 1,000 points, and the S&P 500 and Nasdaq both plummeted over 2%. Follow our live coverage.](https://finance.yahoo.com/news/live/stock-market-today-dow-plunges-over-1000-points-sp-500-and-nasdaq-sink-as-oil-surges-amid-war-worries-150425791.html?.tsrc=fin-notif)
-6. [Breaking News • 11 hours ago
-The Dow sank over 900 points near the open as stocks sold off and oil leaped amid fresh war worries](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-plunge-oil-surges-as-fresh-strikes-intensify-iran-conflict-143416462.html?.tsrc=fin-notif)
-7. [News • 12 hours ago
-The market's 3 biggest questions about the Iran conflict](https://finance.yahoo.com/news/the-markets-3-biggest-questions-about-the-iran-conflict-110008625.html?.tsrc=fin-notif)
+The Nasdaq led a broad stock rebound amid fresh hopes of a swifter end to the Iran conflict. Bitcoin jumped to a one-month high.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rebound-on-hopes-of-iran-deescalation-as-bitcoin-surges-210937794.html?.tsrc=fin-notif)
+5. [News • 6 hours ago
+The token is up 11% in the past five days. Experts say it's acting as a 'geopolitical crisis hedge.'](https://finance.yahoo.com/news/bitcoin-tops-73000-as-etf-inflows-point-to-geopolitical-crisis-hedge-171838788.html?.tsrc=fin-notif)
+6. [News • 10 hours ago
+Apple debuted its $599 MacBook in a long-awaited foray into the low-cost computer market. Here are all the details.](https://finance.yahoo.com/news/apple-debuts-599-macbook-neo-targeting-schools-and-small-businesses-145728066.html?.tsrc=fin-notif)
+7. [Breaking News • 11 hours ago
+Stocks opened higher amid hopes for a swift end to the Iran conflict and upbeat jobs data](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-on-iran-war-hopes-upbeat-jobs-data-143516233.html?.tsrc=fin-notif)
 8. [Breaking News • 12 hours ago
-Dow futures fell over 700 points, and Nasdaq futures lost 2% as fresh strikes in Iran stoked worries about a drawn-out regional war.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-plunge-as-fresh-strikes-intensify-iran-conflict-235309696.html?.tsrc=fin-notif)
-9. [News • yesterday
-Apple kicked off a week of product announcements with a new phone and iPads. Here's everything the company just announced.](https://finance.yahoo.com/news/apple-debuts-599-iphone-17e-more-powerful-ipad-airs-155633374.html?.tsrc=fin-notif)
+Private employers added 63,000 jobs in February, beating expectations in the best monthly showing since July](https://finance.yahoo.com/news/adp-private-employers-added-63000-jobs-last-in-february-the-best-monthly-showing-since-july-132604389.html?.tsrc=fin-notif)
+9. [Morning Brief • 13 hours ago
+Why markets might be having a change of heart about the Iran war](https://finance.yahoo.com/news/why-markets-might-be-having-a-change-of-heart-about-the-iran-war-110002218.html?.tsrc=fin-notif)
 10. [News • yesterday
-A study finds that nearly 70% of Gen Z would consider Chinese cars like BYD and Geely. Here's why.](https://finance.yahoo.com/news/no-cap-nearly-70-of-gen-z-would-consider-chinese-cars-like-byd-and-geely-study-finds-201337126.html?.tsrc=fin-notif)
+Oil prices are surging, and there's no sign of a letup. Why analysts say this price shock could be 'different' from previous flare-ups.](https://finance.yahoo.com/news/oil-prices-surge-as-analysts-say-iran-conflict-may-be-different-from-previous-flare-ups-150024247.html?.tsrc=fin-notif)
 11. [News • yesterday
-Trump’s Iran war adds potential shock for the US economy and voters (Bloomberg)](https://finance.yahoo.com/news/trump-iran-war-adds-potential-202107501.html?.tsrc=fin-notif)
-12. [Breaking News • yesterday
-Stocks recovered from steep early losses to close mostly positive. Oil spiked as Wall Street assessed the early fallout of the Iran conflict.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-avoid-steep-sell-off-as-oil-spikes-amid-early-iran-fallout-210209121.html?.tsrc=fin-notif)
-13. [News • yesterday
-Gas prices likely to rise 'very quickly' as oil surges amid Iran war](https://finance.yahoo.com/news/gas-prices-likely-to-rise-very-quickly-as-oil-surges-amid-iran-war-174948922.html?.tsrc=fin-notif)
+Anthropic's Claude just became the most popular free app on iPhone and Android amid a high-profile showdown with the Trump administration](https://finance.yahoo.com/news/anthropics-claude-becomes-most-popular-free-app-on-iphone-and-android-amid-fallout-from-trump-fight-224115419.html?.tsrc=fin-notif)
+12. [News • yesterday
+US strikes in Iran 'reinforce' a coming surge in defense spending. 3 key contractors are set to benefit.](https://finance.yahoo.com/news/how-oil-gold-and-stock-markets-reacted-in-the-month-after-previous-global-shocks-164000586.html?.tsrc=fin-notif)
+13. [Breaking News • yesterday
+Stocks trimmed steep early losses but still ended sharply lower, as Wall Street grappled with the escalating war in Iran.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-trim-losses-but-end-sharply-lower-as-wall-street-assesses-iran-war-worries-210028258.html?.tsrc=fin-notif)
 14. [Breaking News • yesterday
-The S&P 500 and Nasdaq turned positive as Wall Street recovered from a steep sell-off in late-morning trading. See the latest updates.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-recover-from-major-sell-off-as-wall-street-watches-iran-fallout-163639442.html?.tsrc=fin-notif)
+The Dow plunged over 1,000 points, and the S&P 500 and Nasdaq both plummeted over 2%. Follow our live coverage.](https://finance.yahoo.com/news/live/stock-market-today-dow-plunges-over-1000-points-sp-500-and-nasdaq-sink-as-oil-surges-amid-war-worries-150425791.html?.tsrc=fin-notif)
 15. [Breaking News • yesterday
-Dow leads US stocks sharply lower, while oil prices jump after Iran attacks jolt markets](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-while-oil-prices-jump-as-iran-attacks-jolt-markets-235000934.html?.tsrc=fin-notif)
-16. [Breaking News • yesterday
-Stock futures sank, setting up Wall Street for an ugly start to the week. Oil prices surged as the Iran conflict jolted markets.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-sink-while-oil-prices-jump-as-iran-attacks-jolt-markets-235000604.html?.tsrc=fin-notif)
-17. [News • 2 days ago
-"A stark contrast": Wall Street weighs winners and losers amid AI-driven tech sell-off](https://finance.yahoo.com/news/a-stark-contrast-wall-street-weighs-winners-and-losers-amid-ai-driven-tech-sell-off-160017420.html?.tsrc=fin-notif)
+The Dow sank over 900 points near the open as stocks sold off and oil leaped amid fresh war worries](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-plunge-oil-surges-as-fresh-strikes-intensify-iran-conflict-143416462.html?.tsrc=fin-notif)
+16. [News • yesterday
+The market's 3 biggest questions about the Iran conflict](https://finance.yahoo.com/news/the-markets-3-biggest-questions-about-the-iran-conflict-110008625.html?.tsrc=fin-notif)
+17. [Breaking News • yesterday
+Dow futures fell over 700 points, and Nasdaq futures lost 2% as fresh strikes in Iran stoked worries about a drawn-out regional war.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-plunge-as-fresh-strikes-intensify-iran-conflict-235309696.html?.tsrc=fin-notif)
 18. [News • 2 days ago
-US stock futures sink, oil prices surge as markets react to Iran conflict](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-sink-oil-prices-surge-as-markets-react-to-iran-conflict-235000315.html?.tsrc=fin-notif)
+Apple kicked off a week of product announcements with a new phone and iPads. Here's everything the company just announced.](https://finance.yahoo.com/news/apple-debuts-599-iphone-17e-more-powerful-ipad-airs-155633374.html?.tsrc=fin-notif)
 19. [News • 2 days ago
-Dollar surges as traders brace for war impact (Bloomberg)](https://finance.yahoo.com/news/dollar-surges-traders-brace-war-201322505.html?.tsrc=fin-notif)
-20. [Breaking News • 2 days ago
-UAE stock markets to close for two days amid Iran strikes (Bloomberg)](https://finance.yahoo.com/news/uae-stock-markets-close-two-185344680.html?.tsrc=fin-notif)
-21. [News • 2 days ago
-Own a home? The One Big Beautiful Bill might give you new tax deductions.](https://finance.yahoo.com/personal-finance/taxes/article/own-a-home-the-one-big-beautiful-bill-might-give-you-new-tax-deductions-140041761.html?.tsrc=fin-notif)
+A study finds that nearly 70% of Gen Z would consider Chinese cars like BYD and Geely. Here's why.](https://finance.yahoo.com/news/no-cap-nearly-70-of-gen-z-would-consider-chinese-cars-like-byd-and-geely-study-finds-201337126.html?.tsrc=fin-notif)
+20. [News • 2 days ago
+Trump’s Iran war adds potential shock for the US economy and voters (Bloomberg)](https://finance.yahoo.com/news/trump-iran-war-adds-potential-202107501.html?.tsrc=fin-notif)
+21. [Breaking News • 2 days ago
+Stocks recovered from steep early losses to close mostly positive. Oil spiked as Wall Street assessed the early fallout of the Iran conflict.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-avoid-steep-sell-off-as-oil-spikes-amid-early-iran-fallout-210209121.html?.tsrc=fin-notif)
 22. [News • 2 days ago
-Action on lawmaker stock trading remains stuck — even after Trump's State of the Union push](https://finance.yahoo.com/news/action-on-lawmaker-stock-trading-remains-stuck--even-after-trumps-state-of-the-union-push-150034371.html?.tsrc=fin-notif)
-23. [News • 2 days ago
-The Fed is debating whether AI will boost productivity and lead to lower inflation, and how it may disrupt the job market](https://finance.yahoo.com/news/the-debate-at-the-fed-about-the-impact-of-ai-140008943.html?.tsrc=fin-notif)
-24. [News • 2 days ago
-February jobs data, Broadcom earnings, and AI fears abound: The week ahead](https://finance.yahoo.com/news/february-jobs-data-broadcom-earnings-and-ai-fears-abound-what-to-watch-this-week-124739613.html?.tsrc=fin-notif)
-25. [News • 3 days ago
-Why more retirees are moving abroad — and where they're settling](https://finance.yahoo.com/news/why-more-retirees-are-moving-abroad--and-where-theyre-settling-143031133.html?.tsrc=fin-notif)
+Gas prices likely to rise 'very quickly' as oil surges amid Iran war](https://finance.yahoo.com/news/gas-prices-likely-to-rise-very-quickly-as-oil-surges-amid-iran-war-174948922.html?.tsrc=fin-notif)
+23. [Breaking News • 2 days ago
+The S&P 500 and Nasdaq turned positive as Wall Street recovered from a steep sell-off in late-morning trading. See the latest updates.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-recover-from-major-sell-off-as-wall-street-watches-iran-fallout-163639442.html?.tsrc=fin-notif)
+24. [Breaking News • 2 days ago
+Dow leads US stocks sharply lower, while oil prices jump after Iran attacks jolt markets](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-while-oil-prices-jump-as-iran-attacks-jolt-markets-235000934.html?.tsrc=fin-notif)
+25. [Breaking News • 2 days ago
+Stock futures sank, setting up Wall Street for an ugly start to the week. Oil prices surged as the Iran conflict jolted markets.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-sink-while-oil-prices-jump-as-iran-attacks-jolt-markets-235000604.html?.tsrc=fin-notif)
 26. [News • 3 days ago
-2026 Dodge Ram 1500 pickup review: The Hemi V8 is back](https://finance.yahoo.com/news/2026-dodge-ram-1500-pickup-review-the-hemi-v8-is-back-163051999.html?.tsrc=fin-notif)
+"A stark contrast": Wall Street weighs winners and losers amid AI-driven tech sell-off](https://finance.yahoo.com/news/a-stark-contrast-wall-street-weighs-winners-and-losers-amid-ai-driven-tech-sell-off-160017420.html?.tsrc=fin-notif)
 27. [News • 3 days ago
-How TrumpRx may help you save money on prescription drugs](https://finance.yahoo.com/personal-finance/banking/article/trumprx-promises-lower-drug-prices-how-it-works--and-whether-it-can-save-you-money-153118202.html?.tsrc=fin-notif)
+US stock futures sink, oil prices surge as markets react to Iran conflict](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-sink-oil-prices-surge-as-markets-react-to-iran-conflict-235000315.html?.tsrc=fin-notif)
 28. [News • 3 days ago
-Why townhomes are taking over, especially for first-time homebuyers](https://finance.yahoo.com/news/why-townhomes-are-taking-over-especially-for-first-time-homebuyers-130040851.html?.tsrc=fin-notif)
+Dollar surges as traders brace for war impact (Bloomberg)](https://finance.yahoo.com/news/dollar-surges-traders-brace-war-201322505.html?.tsrc=fin-notif)
 29. [Breaking News • 3 days ago
-US strikes against Iran could see oil prices jump $10 to $20 or more with no deescalation](https://finance.yahoo.com/news/us-strikes-against-iran-could-see-oil-prices-jump-10-to-20-or-more-with-no-deescalation-143847017.html?.tsrc=fin-notif)
+UAE stock markets to close for two days amid Iran strikes (Bloomberg)](https://finance.yahoo.com/news/uae-stock-markets-close-two-185344680.html?.tsrc=fin-notif)
 30. [News • 3 days ago
+Own a home? The One Big Beautiful Bill might give you new tax deductions.](https://finance.yahoo.com/personal-finance/taxes/article/own-a-home-the-one-big-beautiful-bill-might-give-you-new-tax-deductions-140041761.html?.tsrc=fin-notif)
+31. [News • 3 days ago
+Action on lawmaker stock trading remains stuck — even after Trump's State of the Union push](https://finance.yahoo.com/news/action-on-lawmaker-stock-trading-remains-stuck--even-after-trumps-state-of-the-union-push-150034371.html?.tsrc=fin-notif)
+32. [News • 3 days ago
+The Fed is debating whether AI will boost productivity and lead to lower inflation, and how it may disrupt the job market](https://finance.yahoo.com/news/the-debate-at-the-fed-about-the-impact-of-ai-140008943.html?.tsrc=fin-notif)
+33. [News • 3 days ago
+February jobs data, Broadcom earnings, and AI fears abound: The week ahead](https://finance.yahoo.com/news/february-jobs-data-broadcom-earnings-and-ai-fears-abound-what-to-watch-this-week-124739613.html?.tsrc=fin-notif)
+34. [News • 4 days ago
+Why more retirees are moving abroad — and where they're settling](https://finance.yahoo.com/news/why-more-retirees-are-moving-abroad--and-where-theyre-settling-143031133.html?.tsrc=fin-notif)
+35. [News • 4 days ago
+2026 Dodge Ram 1500 pickup review: The Hemi V8 is back](https://finance.yahoo.com/news/2026-dodge-ram-1500-pickup-review-the-hemi-v8-is-back-163051999.html?.tsrc=fin-notif)
+36. [News • 4 days ago
+How TrumpRx may help you save money on prescription drugs](https://finance.yahoo.com/personal-finance/banking/article/trumprx-promises-lower-drug-prices-how-it-works--and-whether-it-can-save-you-money-153118202.html?.tsrc=fin-notif)
+37. [News • 4 days ago
+Why townhomes are taking over, especially for first-time homebuyers](https://finance.yahoo.com/news/why-townhomes-are-taking-over-especially-for-first-time-homebuyers-130040851.html?.tsrc=fin-notif)
+38. [Breaking News • 4 days ago
+US strikes against Iran could see oil prices jump $10 to $20 or more with no deescalation](https://finance.yahoo.com/news/us-strikes-against-iran-could-see-oil-prices-jump-10-to-20-or-more-with-no-deescalation-143847017.html?.tsrc=fin-notif)
+39. [News • 4 days ago
 Warren Buffett's successor Greg Abel publishes first letter to Berkshire Hathaway shareholders (AP)](https://finance.yahoo.com/news/warren-buffetts-successor-greg-abel-131701152.html?.tsrc=fin-notif)
-31. [News • 4 days ago
+40. [News • 5 days ago
 Will getting banks back into mortgage lending bring down rates? The Fed thinks so](https://finance.yahoo.com/news/will-getting-banks-back-into-mortgage-lending-bring-down-rates-the-fed-thinks-so-181718424.html?.tsrc=fin-notif)
-32. [News • 4 days ago
+41. [News • 5 days ago
 SpaceX may seek IPO valuation of over $1.75 trillion as soon as March (Bloomberg)](https://finance.yahoo.com/news/spacex-weighs-confidential-ipo-filing-202517382.html?.tsrc=fin-notif)
-33. [Breaking News • 4 days ago
+42. [Breaking News • 5 days ago
 Trump directs US government to cease using Anthropic's technology amid Pentagon feud](https://finance.yahoo.com/news/trump-directs-government-to-cease-using-anthropics-technology-after-pentagon-stand-off-211948140.html?.tsrc=fin-notif)
-34. [Breaking News • 4 days ago
-The Dow, S&P 500, and Nasdaq fell to cap a volatile month as AI worries buffeted stocks.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-fall-to-end-volatile-month-as-ai-worries-buffet-markets-211239963.html?.tsrc=fin-notif)
-35. [Breaking News • 4 days ago
-US stocks open lower after wholesale inflation surprise, Block's big AI shift](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-after-ppi-inflation-comes-in-hot-block-lays-out-ai-shift-235202604.html?.tsrc=fin-notif)
-36. [News • 5 days ago
-A hot Pokémon card has a surprise winner with Wall Street ties](https://finance.yahoo.com/news/anthony-scaramucci-on-son-buying-logan-pauls-165-million-pokemon-card-hes-going-to-be-a-force-133149939.html?.tsrc=fin-notif)
-37. [Breaking News • 5 days ago
-Netflix dropped out of the fight to buy Warner Bros., paving the way for Paramount to clinch its $111 billion deal. (Bloomberg)](https://finance.yahoo.com/news/netflix-drops-warner-bros-bid-230550395.html?.tsrc=fin-notif)
-38. [News • 5 days ago
-Trump pushed for lower gas prices and got them. The oil industry is paying the price.](https://finance.yahoo.com/news/trump-pushed-for-lower-gas-prices-and-got-them-the-oil-industry-is-paying-the-price-100021352.html?.tsrc=fin-notif)
-39. [Breaking News • 5 days ago
-Warner Bros. said Paramount's revised offer was superior to its existing deal with Netflix, giving the streaming giant four days to respond.](https://finance.yahoo.com/news/warner-bros-says-paramount-bid-212426717.html?.tsrc=fin-notif)
-40. [Breaking News • 5 days ago
-The S&P 500 and Nasdaq retreated as Nvidia shares fell over 5% despite its strong earnings report](https://finance.yahoo.com/news/live/stock-market-today-sp-500-nasdaq-retreat-as-nvidia-falls-5-despite-stellar-earnings-210034836.html?.tsrc=fin-notif)
-41. [Breaking News • 5 days ago
-The Nasdaq led the way down, falling nearly 2%, as Nvidia's stellar report still left investors wanting more.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-as-nvidia-leaves-investors-wanting-more-143538874.html?.tsrc=fin-notif)
-42. [News • 5 days ago
-Mortgage rates fall below 6% for first time in over 3 years](https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-refinance-interest-rates-today-thursday-february-26-2026-110032524.html?.tsrc=fin-notif)
 43. [Breaking News • 5 days ago
-The Dow rose but the S&P 500 and Nasdaq fell at the open, as Nvidia's big earnings beat failed to wow investors](https://finance.yahoo.com/news/live/stock-market-today-dow-climbs-sp-500-and-nasdaq-slip-as-nvidia-leaves-investors-wanting-more-143538606.html?.tsrc=fin-notif)
-44. [News • 6 days ago
-Several industries have gotten rocked by the AI 'scare trade.' Here's who's getting hit hardest by the 'wrecking ball.'](https://finance.yahoo.com/news/5-industries-that-have-gotten-rocked-by-the-ai-scare-trade-defining-markets-this-year-164746958.html?.tsrc=fin-notif)
+The Dow, S&P 500, and Nasdaq fell to cap a volatile month as AI worries buffeted stocks.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-fall-to-end-volatile-month-as-ai-worries-buffet-markets-211239963.html?.tsrc=fin-notif)
+44. [Breaking News • 5 days ago
+US stocks open lower after wholesale inflation surprise, Block's big AI shift](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-after-ppi-inflation-comes-in-hot-block-lays-out-ai-shift-235202604.html?.tsrc=fin-notif)
 45. [News • 6 days ago
-Trump's 'affordability' quandary was laid bare by his State of the Union speech](https://finance.yahoo.com/news/trump-offers-scant-affordability-proposals-in-state-of-the-union-as-the-issue-remains-central-for-upcoming-elections-163535711.html?.tsrc=fin-notif)
-46. [News • 6 days ago
-CEO Jensen Huang said the company was 'close' to finalizing a partnership with OpenAI. See the latest from the earnings call.](https://finance.yahoo.com/news/live/nvidia-earnings-live-nvidia-stock-pops-as-earnings-beat-guidance-stifles-some-ai-concerns-215022927.html?.tsrc=fin-notif)
-47. [Breaking News • 6 days ago
-Nvidia posted an earnings beat and offered a better-than-anticipated Q1 forecast. Shares jumped in after-hours trading.](https://finance.yahoo.com/news/nvidia-beats-on-q4-expectations-and-offers-better-than-anticipated-q1-outlook-191031308.html?.tsrc=fin-notif)
+A hot Pokémon card has a surprise winner with Wall Street ties](https://finance.yahoo.com/news/anthony-scaramucci-on-son-buying-logan-pauls-165-million-pokemon-card-hes-going-to-be-a-force-133149939.html?.tsrc=fin-notif)
+46. [Breaking News • 6 days ago
+Netflix dropped out of the fight to buy Warner Bros., paving the way for Paramount to clinch its $111 billion deal. (Bloomberg)](https://finance.yahoo.com/news/netflix-drops-warner-bros-bid-230550395.html?.tsrc=fin-notif)
+47. [News • 6 days ago
+Trump pushed for lower gas prices and got them. The oil industry is paying the price.](https://finance.yahoo.com/news/trump-pushed-for-lower-gas-prices-and-got-them-the-oil-industry-is-paying-the-price-100021352.html?.tsrc=fin-notif)
 48. [Breaking News • 6 days ago
-Wall Street got another jolt from tech stocks on Wednesday ahead of Nvidia's high-stakes earnings reveal](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rally-on-tech-jolt-as-nvidia-earnings-loom-210052281.html?.tsrc=fin-notif)
-49. [News • 6 days ago
-Trump just laid out a new ground rule for Big Tech's AI build-out](https://finance.yahoo.com/news/trump-lays-out-a-new-ground-rule-for-big-techs-ai-build-out-bring-your-own-power-161403379.html?.tsrc=fin-notif)
+Warner Bros. said Paramount's revised offer was superior to its existing deal with Netflix, giving the streaming giant four days to respond.](https://finance.yahoo.com/news/warner-bros-says-paramount-bid-212426717.html?.tsrc=fin-notif)
+49. [Breaking News • 6 days ago
+The S&P 500 and Nasdaq retreated as Nvidia shares fell over 5% despite its strong earnings report](https://finance.yahoo.com/news/live/stock-market-today-sp-500-nasdaq-retreat-as-nvidia-falls-5-despite-stellar-earnings-210034836.html?.tsrc=fin-notif)
 50. [Breaking News • 6 days ago
-Stocks rose at the open, as Nvidia's crucial earnings report loomed as a gut check for the AI trade](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-with-nvidia-earnings-looming-as-gut-check-for-ai-trade-143448982.html?.tsrc=fin-notif)
+The Nasdaq led the way down, falling nearly 2%, as Nvidia's stellar report still left investors wanting more.](https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-sink-as-nvidia-leaves-investors-wanting-more-143538874.html?.tsrc=fin-notif)
 View all notifications
 [Mail](https://mail.yahoo.com/)
 [Sign in](https://login.yahoo.com/?.lang=en-US&src=finance&.done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F3690.HK%2F&pspid=95993639&activity=ybar-signin)
@@ -873,7 +873,7 @@ View all notifications
 [Upgrade to Premium](/about/plans/select-plan/?.done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F3690.HK%2F&ncid=\_1088\_DCM-PARTNER\_NATIVE\_US\_NoTargeting\_HeaderEyebrow\_YahooFinanceUsers\_\_\_RightRail\_Header-UpgradetoPaidSubscriptionButton\_\_N\_)
 3690.HK
 Meituan
-74.650 -1.32%
+76.650 +1.66%
 \* [Summary](/quote/3690.HK/)
 \* [News](/quote/3690.HK/news/)
 \* [Research](/about/plans/select-plan/researchReports/?.done=%2Fquote%2F3690.HK%2Fresearch-reports%2F&ncid=100001122)
@@ -889,45 +889,45 @@ Meituan
 HKSE - Delayed Quote•HKD
 # Meituan (3690.HK)
 [Get top stock picks](/about/product/research/stock-picks/?.done=%2Fstock-picks%2F&ncid=100002575)
-74.650 -1.000 (-1.32%)
-As of 9:20:21 AM GMT+8. Market Open.
+76.650 +1.250 (+1.66%)
+As of 9:20:26 AM GMT+8. Market Open.
 [Get top stock picks](/about/product/research/stock-picks/?.done=%2Fstock-picks%2F&ncid=100002575)
 Chart Range Bar
 1D
 5D
-### -9.73%
+### -4.72%
 1M
-### -18.99%
+### -18.28%
 6M
-### -26.38%
+### -25.58%
 YTD
-### -27.38%
+### -25.44%
 1Y
-### -53.69%
+### -55.31%
 5Y
-### -78.04%
+### -77.26%
 All
-### 2.40%
+### 5.14%
 Key Events
 Mountain
 [Advanced Chart](/chart/3690.HK)
 Loading chart for 3690.HK
-\* Previous Close 75.650
-\* Open 74.650
-\* Bid 74.700 x --
-\* Ask 74.700 x --
-\* Day's Range 74.650 - 74.650
-\* 52 Week Range 74.650 - 189.600
-\* Volume 635,700
-\* Avg. Volume 44,775,477
-\* Market Cap (intraday) 455.878B
+\* Previous Close 75.400
+\* Open 76.650
+\* Bid 77.000 x --
+\* Ask 77.000 x --
+\* Day's Range 76.650 - 76.650
+\* 52 Week Range 75.350 - 189.600
+\* Volume 1,903,019
+\* Avg. Volume 45,030,369
+\* Market Cap (intraday) 468.091B
 \* Beta (5Y Monthly) 0.26
-\* PE Ratio (TTM) 14.30
-\* EPS (TTM) 5.220
+\* PE Ratio (TTM) 14.38
+\* EPS (TTM) 5.330
 \* Earnings Date Mar 19, 2026
 \* Forward Dividend & Yield --
 \* Ex-Dividend Date --
-\* 1y Target Est 118.04
+\* 1y Target Est 118.97
 ## Meituan OverviewInternet Retail / Consumer Cyclical
 Meituan operates as a technology driven retail company in the People's Republic of China, Hong Kong, Macao, Taiwan, and internationally. It operates through Core Local Commerce and New Initiatives segments. The company offers food delivery services; and helps consumers purchase local consumer services provided by merchants in numerous in-store categories or make reservations for hotels, and attraction and transportation ticketing. It also sells goods from B2B food distribution services and Meituan grocery; and engages in various businesses, such as Meituan Select, bike sharing and e-moped sharing, power banks, and micro-credit services. In addition, the company provides cloud computing services; merchant information technology and advisory services; online marketing services; and operates e-commerce service platform. The company was formerly known as Meituan Dianping and changed its name to Meituan in October 2020. Meituan was founded in 2003 and is headquartered in Beijing, China.
 [www.meituan.com](https://www.meituan.com)
@@ -945,27 +945,27 @@ December 31
 All News Earnings Calls Press Releases SEC Filings
 [View More](/quote/3690.HK/news/)
 ### Performance Overview: 3690.HK
-Trailing total returns as of 3/4/2026, which may include dividends or other distributions. Benchmark is [HANG SENG INDEX (^HSI)](/quote/%5EHSI/) .
+Trailing total returns as of 3/5/2026, which may include dividends or other distributions. Benchmark is [HANG SENG INDEX (^HSI)](/quote/%5EHSI/) .
 ### YTD Return
 3690.HK
-27.38%
+25.44%
 HANG SENG INDEX (^HSI)
-0.63%
+0.18%
 ### 1-Year Return
 3690.HK
-53.69%
+55.31%
 HANG SENG INDEX (^HSI)
-11.02%
+8.43%
 ### 3-Year Return
 3690.HK
-47.54%
+46.13%
 HANG SENG INDEX (^HSI)
-23.83%
+24.39%
 ### 5-Year Return
 3690.HK
-78.04%
+77.26%
 HANG SENG INDEX (^HSI)
-12.89%
+12.08%
 ### Earnings Trends: 3690.HK
 [View More](/quote/3690.HK/analysis/)
 ### Earnings Per Share
@@ -998,10 +998,10 @@ FY25
 ### Analyst Insights: 3690.HK
 [View More](/quote/3690.HK/analyst-insights/)
 ### Analyst Price Targets
-68.40
-118.04Average
-74.650Current
-153.46High
+68.94
+118.97Average
+76.650Current
+154.67High
 ### Analyst Recommendations
 \* Strong Buy
 \* Buy
@@ -1052,7 +1052,7 @@ As of 3/2/2026
 \* Net Income Avi to Common (ttm)
 -1.99B
 \* Diluted EPS (ttm)
-5.220
+5.330
 #### Balance Sheet and Cash Flow
 \* Total Cash (mrq)
 141.29B
@@ -1066,69 +1066,69 @@ As of 3/2/2026
 Select to analyze similar companies using key performance metrics; select up to 4 stocks.
 [3690.HK
 Meituan](/quote/3690.HK/)
-74.650
--1.32%
-Mkt CapHKD 455.878B
+76.650
++1.66%
+Mkt CapHKD 468.091B
 IndustryInternet Retail
 [9618.HK
 JD.com, Inc.](/quote/9618.HK/)
-99.300
--1.10%
-Mkt CapHKD 306.471B
+98.950
++0.97%
+Mkt CapHKD 305.391B
 IndustryInternet Retail
 [9988.HK
 Alibaba Group Holding Limited](/quote/9988.HK/)
-131.200
--2.67%
-Mkt CapHKD 2.506T
+130.500
++0.46%
+Mkt CapHKD 2.492T
 IndustryInternet Retail
 [PDD
 PDD Holdings Inc.](/quote/PDD/)
-100.71
--2.05%
-Mkt Cap 142.973B
+101.19
++0.48%
+Mkt Cap 143.654B
 IndustryInternet Retail
 [JD
 JD.com, Inc.](/quote/JD/)
-25.64
--2.69%
-Mkt Cap 37.829B
+25.40
+-0.94%
+Mkt Cap 37.475B
 IndustryInternet Retail
 [SE
 Sea Limited](/quote/SE/)
-87.82
--16.53%
-Mkt Cap 51.991B
+88.26
++0.50%
+Mkt Cap 52.252B
 IndustryInternet Retail
 [BABA
 Alibaba Group Holding Limited](/quote/BABA/)
-135.59
--4.89%
-Mkt Cap 323.698B
+133.27
+-1.71%
+Mkt Cap 318.159B
 IndustryInternet Retail
 [PRX.AS
 Prosus N.V.](/quote/PRX.AS/)
-40.92
--3.33%
-Mkt CapEUR 88.428B
+41.84
++2.24%
+Mkt CapEUR 90.405B
 IndustryInternet Retail
 [9991.HK
 Baozun Inc.](/quote/9991.HK/)
-6.440
--2.13%
-Mkt CapHKD 1.12B
+6.380
+-0.93%
+Mkt CapHKD 1.11B
 IndustryInternet Retail
 [BABAF
 Alibaba Group Holding Limited](/quote/BABAF/)
-16.75
--12.35%
-Mkt Cap 319.902B
+16.71
+-8.86%
+Mkt Cap 319.138B
 IndustryInternet Retail
 [DHER.DE
 Delivery Hero SE](/quote/DHER.DE/)
-17.26
--4.67%
-Mkt CapEUR 5.179B
+17.78
++3.01%
+Mkt CapEUR 5.335B
 IndustryInternet Retail
 ### Company Insights: 3690.HK
 ### Research Reports: 3690.HK
@@ -1136,20 +1136,20 @@ IndustryInternet Retail
 [View More](/research/stock-forecast/3690.HK?symbols=3690.HK)
 ### People Also Watch
 9618.HK JD.com, Inc.
-\*\*99.300\*\*
--1.10%
+\*\*98.950\*\*
++0.97%
 9988.HK Alibaba Group Holding Limited
-\*\*131.200\*\*
--2.67%
+\*\*130.500\*\*
++0.46%
 1810.HK Xiaomi Corporation
-\*\*31.460\*\*
--0.38%
+\*\*32.560\*\*
++1.75%
 0700.HK Tencent Holdings Limited
-\*\*506.000\*\*
--0.88%
+\*\*509.500\*\*
++0.69%
 1024.HK Kuaishou Technology
-\*\*59.450\*\*
--1.33%
+\*\*60.850\*\*
++2.18%
 Copyright © 2026 Yahoo. All rights reserved.
 What's trending
 [Dow Jones](https://finance.yahoo.com/quote/%5EDJI/) [S&P 500](https://finance.yahoo.com/quote/SPY/) [DAX Index](https://finance.yahoo.com/quote/%5EGDAXI/) [Nvidia](https://finance.yahoo.com/quote/NVDA/) [Tesla](https://finance.yahoo.com/quote/TSLA/) [DJT](https://finance.yahoo.com/quote/DJT/) [Tariffs](https://finance.yahoo.com/topic/tariffs/)
@@ -1163,59 +1163,59 @@ About
 [More Info](/more-info)
 Tip: Try a valid symbol or a specific company name for relevant results
 ### Trending Tickers
-\* CRWD
-CrowdStrike Holdings, Inc.
+\* AVGO
+Broadcom Inc.
 EquityNMS
-\* MOBX
-Mobix Labs, Inc.
+\* BTC-USD
+Bitcoin USD
+CryptocurrencyCCC
+\* HOOD
+Robinhood Markets, Inc.
+EquityNMS
+\* IREN
+IREN Limited
+EquityNMS
+\* RGTI
+Rigetti Computing, Inc.
 EquityNCM
-\* MRNA
-Moderna, Inc.
-EquityNMS
-\* MU
-Micron Technology, Inc.
-EquityNMS
-\* TGT
-Target Corporation
-EquityNYQ
 \* U.S. markets closed
 US Europe Asia Cryptocurrencies Rates Commodities Currencies
-+ [S&P Futures6,798.00-26.75(-0.39%)](/quote/ES%3DF/)
-+ [Dow Futures48,358.00-202.00(-0.42%)](/quote/YM%3DF/)
-+ [Nasdaq Futures24,642.50-113.25(-0.46%)](/quote/NQ%3DF/)
-+ [Russell 2000 Futures2,595.30-16.80(-0.64%)](/quote/RTY%3DF/)
-+ [VIX23.57+2.13(+9.93%)](/quote/%5EVIX/)
-+ [Gold5,157.40+33.70(+0.66%)](/quote/GC%3DF/)
++ [S&P Futures6,877.00+1.00(+0.01%)](/quote/ES%3DF/)
++ [Dow Futures48,735.00-61.00(-0.13%)](/quote/YM%3DF/)
++ [Nasdaq Futures25,136.75+8.50(+0.03%)](/quote/NQ%3DF/)
++ [Russell 2000 Futures2,634.20-3.40(-0.13%)](/quote/RTY%3DF/)
++ [VIX21.15-2.42(-10.27%)](/quote/%5EVIX/)
++ [Gold5,188.90+54.20(+1.06%)](/quote/GC%3DF/)
 \* [Trending tickers](/trending-tickers)
-+ [CRWDCrowdStrike Holdings, Inc.391.42+6.56(+1.70%)](/quote/CRWD/)
-+ [MOBXMobix Labs, Inc.1.1200+0.9430(+532.77%)](/quote/MOBX/)
-+ [MRNAModerna, Inc.49.83-3.02(-5.71%)](/quote/MRNA/)
-+ [MUMicron Technology, Inc.379.68-32.99(-7.99%)](/quote/MU/)
-+ [TGTTarget Corporation120.80+7.63(+6.74%)](/quote/TGT/)
++ [AVGOBroadcom Inc.317.53+3.69(+1.18%)](/quote/AVGO/)
++ [BTC-USDBitcoin USD72,853.32+4,209.67(+6.13%)](/quote/BTC-USD/)
++ [HOODRobinhood Markets, Inc.82.21+6.14(+8.07%)](/quote/HOOD/)
++ [IRENIREN Limited43.84+4.99(+12.84%)](/quote/IREN/)
++ [RGTIRigetti Computing, Inc.17.76+0.80(+4.72%)](/quote/RGTI/)
 \* [Portfolio](/portfolios)
 [Portfolio](/portfolios)
 Sign in to access your portfolio
 [Sign in](https://login.yahoo.com/config/login?done=https%3A%2F%2Ffinance.yahoo.com%2Fquote%2F3690.HK%2F&intl=us⟨=en-US&activity=dock-portfolio&pspid=95993639&src=finance)
 \* [Top gainers](/gainers/)
-+ [KTBKontoor Brands, Inc.78.18+13.36(+20.61%)](/quote/KTB/)
-+ [INGMIngram Micro Holding Corporation24.41+3.06(+14.33%)](/quote/INGM/)
-+ [INTAIntapp, Inc.26.14+2.70(+11.52%)](/quote/INTA/)
-+ [TDWTidewater Inc.87.67+7.80(+9.77%)](/quote/TDW/)
-+ [AVAVAeroVironment, Inc.228.30+19.98(+9.59%)](/quote/AVAV/)
++ [STVNStevanato Group S.p.A.17.50+2.77(+18.81%)](/quote/STVN/)
++ [GLXYGalaxy Digital24.34+3.66(+17.70%)](/quote/GLXY/)
++ [MRNAModerna, Inc.57.80+7.97(+15.99%)](/quote/MRNA/)
++ [SSRMSSR Mining Inc.33.26+4.33(+14.97%)](/quote/SSRM/)
++ [COINCoinbase Global, Inc.208.93+26.57(+14.57%)](/quote/COIN/)
 \* [Top losers](/losers/)
-+ [MDBMongoDB, Inc.252.73-72.28(-22.24%)](/quote/MDB/)
-+ [STNEStoneCo Ltd.13.73-3.30(-19.38%)](/quote/STNE/)
-+ [LIFLife360, Inc.43.97-9.82(-18.26%)](/quote/LIF/)
-+ [SESea Limited87.82-17.39(-16.53%)](/quote/SE/)
-+ [ALGAlamo Group Inc.184.78-33.69(-15.42%)](/quote/ALG/)
++ [IBRXImmunityBio, Inc.9.00-1.00(-10.00%)](/quote/IBRX/)
++ [EMATEvolution Metals & Technologies Corp.8.51-0.70(-7.65%)](/quote/EMAT/)
++ [FROGJFrog Ltd.39.19-3.05(-7.22%)](/quote/FROG/)
++ [BF-BBrown-Forman Corporation26.26-1.87(-6.65%)](/quote/BF-B/)
++ [AXTIAXT, Inc.39.13-2.63(-6.30%)](/quote/AXTI/)
 \* [Most active](/most-active/)
-+ [PLUGPlug Power Inc.2.2300+0.4200(+23.20%)](/quote/PLUG/)
-+ [NVDANVIDIA Corporation180.05-2.32(-1.27%)](/quote/NVDA/)
-+ [ONDSOndas Inc.10.02-0.65(-6.09%)](/quote/ONDS/)
-+ [AALAmerican Airlines Group Inc.12.46-0.06(-0.48%)](/quote/AAL/)
-+ [FFord Motor Company12.70-0.69(-5.15%)](/quote/F/)
++ [NVDANVIDIA Corporation183.04+2.99(+1.66%)](/quote/NVDA/)
++ [PLUGPlug Power Inc.2.4800+0.2500(+11.21%)](/quote/PLUG/)
++ [ONDSOndas Inc.10.51+0.49(+4.89%)](/quote/ONDS/)
++ [INTCIntel Corporation45.58+2.48(+5.75%)](/quote/INTC/)
++ [NOKNokia Oyj8.15+0.08(+0.99%)](/quote/NOK/)
 \* [Top economic events](/calendar/economic)
-\* [Earnings events](/calendar/earnings?day=2026-03-04)
+\* [Earnings events](/calendar/earnings?day=2026-03-05)
 My earnings events
 Earnings events
 Edit your Dock
