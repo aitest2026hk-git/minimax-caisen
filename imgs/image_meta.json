@@ -1,0 +1,28 @@
+[
+  {
+    "query": "dark stock chart background trading terminal",
+    "image_info": {
+      "url": "https://static.vecteezy.com/system/resources/previews/041/335/190/non_2x/financial-business-statistics-with-bar-graph-and-candlestick-chart-show-stock-market-price-on-dark-background-vector.jpg",
+      "img_format": "JPEG",
+      "mode": "RGB",
+      "file_size": 49613,
+      "width": 1470,
+      "height": 980,
+      "total_pixels": 1440600,
+      "basic_score": 0.885455295311017,
+      "file_name": "dark-stock-market-candlestick-chart-background.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 85.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image is a perfect match for the search query and prompt. it features a clean, professional candlestick chart with moving average lines on a dark, gridded background. It is ideal for use as a background for a trading terminal or financial presentation. There are no watermarks and the resolution is good for digital use.",
+      "file_name": "dark-stock-market-candlestick-chart-background.jpg",
+      "caption": "A professional dark-themed stock market candlestick chart with red and teal candles, moving average lines, and a subtle grid background, representing financial data and trading trends.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]
