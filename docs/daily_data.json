@@ -1,75 +1,68 @@
 {
-  "timestamp": "2026-03-06T10:51:25.187922",
+  "timestamp": "2026-03-06T12:13:56.143875",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
       "symbol": "^HSI",
-      "price": 25321.34,
+      "price": 25583.65,
       "prev_close": 25249.48,
       "high_52w": 28056.1,
       "low_52w": 19260.21,
-      "volume": 3480000000,
-      "source": "Yahoo Finance, CNBC, Investing.com"
+      "volume": 3023517543
     },
     "00354": {
       "name": "Chinasoft International",
       "symbol": "00354.HK",
-      "price": 3.9,
-      "prev_close": 3.82,
+      "price": 4.15,
+      "prev_close": 4.2,
       "high_52w": 6.99,
       "low_52w": 3.5,
-      "volume": 26852000,
-      "source": "Bloomberg, FT.com, CNBC"
+      "volume": 32000000
     },
     "03690": {
       "name": "Meituan",
       "symbol": "03690.HK",
-      "price": 74.1,
+      "price": 76.65,
       "prev_close": 75.4,
       "high_52w": 189.6,
       "low_52w": 75.35,
-      "volume": 45030369,
-      "source": "Investing.com, Bloomberg, Trading Economics"
+      "volume": 45030369
     },
     "02318": {
       "name": "China Ping An",
       "symbol": "02318.HK",
-      "price": 64.55,
-      "prev_close": 64.05,
+      "price": 66.8,
+      "prev_close": 67.5,
       "high_52w": 74.7,
       "low_52w": 39.6,
-      "volume": 40342120,
-      "source": "Yahoo Finance, Morningstar, Bloomberg"
+      "volume": 36000000
     },
     "00020": {
       "name": "SenseTime",
       "symbol": "00020.HK",
-      "price": 2.3,
-      "prev_close": 2.27,
+      "price": 2.28,
+      "prev_close": 2.3,
       "high_52w": 2.94,
       "low_52w": 1.24,
-      "volume": 61410000,
-      "source": "Investing.com, Yahoo Finance, Bloomberg"
+      "volume": 61410000
     },
     "00916": {
       "name": "Longyuan Power",
       "symbol": "00916.HK",
-      "price": 7.8,
-      "prev_close": 7.71,
+      "price": 7.72,
+      "prev_close": 7.65,
       "high_52w": 8.66,
       "low_52w": 5.65,
-      "volume": 38496077,
-      "source": "Bloomberg, CNBC, Morningstar"
+      "volume": 16067357
     },
     "01880": {
       "name": "China Shenhua",
       "symbol": "01880.HK",
-      "price": 45.5,
-      "prev_close": 45.28,
+      "price": 44.85,
+      "prev_close": 44.5,
       "high_52w": 45.84,
       "low_52w": 29.05,
-      "volume": 12815823,
-      "source": "Yahoo Finance, Investing.com, Bloomberg"
+      "volume": 23000000
     },
     "00728": {
       "name": "China Telecom",
@@ -78,38 +71,34 @@
       "prev_close": 4.96,
       "high_52w": 6.49,
       "low_52w": 4.86,
-      "volume": 26000000,
-      "source": "Morningstar, Investing.com, CNBC"
+      "volume": 26000000
     },
     "00700": {
       "name": "Tencent",
       "symbol": "00700.HK",
-      "price": 505.0,
-      "prev_close": 506.0,
+      "price": 510.5,
+      "prev_close": 514.0,
       "high_52w": 683.0,
       "low_52w": 419.0,
-      "volume": 32965198,
-      "source": "Yahoo Finance, CNBC, WSJ"
+      "volume": 13800000
     },
     "00836": {
       "name": "China Resources Power",
       "symbol": "00836.HK",
-      "price": 18.5,
-      "prev_close": 18.33,
+      "price": 18.75,
+      "prev_close": 18.9,
       "high_52w": 21.45,
       "low_52w": 16.9,
-      "volume": 28000000,
-      "source": "Morningstar, Yahoo Finance, Investing.com"
+      "volume": 28000000
     },
-    "00390": {
-      "name": "China Merchants Bank",
-      "symbol": "00390.HK",
-      "price": 48.0,
-      "prev_close": 47.52,
-      "high_52w": 52.0,
-      "low_52w": 35.0,
-      "volume": 18627296,
-      "source": "Yahoo Finance, Investing.com, Bloomberg"
+    "00941": {
+      "name": "China Mobile",
+      "symbol": "00941.HK",
+      "price": 78.5,
+      "prev_close": 78.8,
+      "high_52w": 90.6,
+      "low_52w": 65.0,
+      "volume": 15000000
     }
   },
   "analysis": {
@@ -118,260 +107,90 @@
       "score": 30,
       "recommendation": "Sell",
       "signals": [
-        "M-top: Near 52-week high - potential M-top formation",
         "Negative risk/reward - downside exceeds upside"
       ],
       "patterns": [
-        {
-          "pattern": "M-top",
-          "strength": "Strong",
-          "description": "Near 52-week high - potential M-top formation",
-          "action": "Risk of reversal - consider taking profit"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "resistance_test",
-          "level": "52-week high",
-          "distance": "9.7% below",
-          "action": "Monitor for breakout or rejection"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price increase",
-          "interpretation": "Bullish - volume confirms upward move",
-          "signal": "positive"
-        },
-        {
-          "factor": "Volume at Resistance",
-          "observation": "High volume near 52-week high",
-          "interpretation": "Strong breakout attempt or distribution",
-          "signal": "watch"
-        }
+        "M-top/Head & Shoulders risk - near 52w high"
       ]
     },
     "00354": {
-      "trend": "bullish",
-      "price_momentum": 2.094240837696337,
-      "distance_from_high": 44.206008583690995,
-      "distance_from_low": 11.428571428571425,
-      "score": 80,
-      "recommendation": "Buy",
+      "trend": "bearish",
+      "price_momentum": -1.1904761904761862,
+      "distance_from_high": 40.629470672389125,
+      "distance_from_low": 18.57142857142858,
+      "score": 65,
+      "recommendation": "Hold",
       "signals": [
-        "W-bottom (Moderate): Price near 52-week low - potential W-bottom formation",
-        "Volume confirms: High volume + price increase",
-        "Favorable risk/reward ratio",
-        "Deep value zone - near historical low"
-      ],
-      "patterns": [
-        {
-          "pattern": "W-bottom",
-          "strength": "Moderate",
-          "description": "Price near 52-week low - potential W-bottom formation",
-          "action": "Watch for bullish reversal"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "support_test",
-          "level": "52-week low",
-          "distance": "11.4% above",
-          "action": "Monitor for support hold or breakdown"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price increase",
-          "interpretation": "Bullish - volume confirms upward move",
-          "signal": "positive"
-        }
+        "High volume activity",
+        "Favorable risk/reward ratio"
       ]
     },
     "03690": {
-      "trend": "bearish",
-      "price_momentum": -1.7241379310344978,
-      "distance_from_high": 60.91772151898734,
-      "distance_from_low": -1.6589250165892504,
-      "score": 75,
+      "trend": "bullish",
+      "price_momentum": 1.6578249336870026,
+      "distance_from_high": 59.57278481012658,
+      "distance_from_low": 1.7252820172528356,
+      "score": 80,
       "recommendation": "Buy",
       "signals": [
-        "W-bottom (Strong): Price near 52-week low - potential W-bottom formation",
-        "Volume confirms: High volume + price decrease",
-        "Favorable risk/reward ratio",
-        "Deep value zone - near historical low"
-      ],
-      "patterns": [
-        {
-          "pattern": "W-bottom",
-          "strength": "Strong",
-          "description": "Price near 52-week low - potential W-bottom formation",
-          "action": "Watch for bullish reversal"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "support_test",
-          "level": "52-week low",
-          "distance": "-1.7% above",
-          "action": "Monitor for support hold or breakdown"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price decrease",
-          "interpretation": "Bearish - volume confirms downward move",
-          "signal": "negative"
-        },
-        {
-          "factor": "Volume at Support",
-          "observation": "High volume near 52-week low",
-          "interpretation": "Intense buying/selling at support - watch for reversal",
-          "signal": "watch"
-        }
+        "High volume activity",
+        "Near 52w low - possible W-bottom",
+        "Favorable risk/reward ratio"
       ]
     },
     "02318": {
-      "trend": "bullish",
-      "price_momentum": 0.78064012490242,
-      "distance_from_high": 13.587684069611788,
-      "distance_from_low": 63.0050505050505,
-      "score": 35,
-      "recommendation": "Sell",
+      "trend": "bearish",
+      "price_momentum": -1.0370370370370412,
+      "distance_from_high": 10.575635876840703,
+      "distance_from_low": 68.68686868686868,
+      "score": 55,
+      "recommendation": "Hold",
       "signals": [
-        "M-top (Moderate): Within 20% of 52-week high - monitor for M-top",
-        "Volume confirms: High volume + price increase",
+        "Price above 30% from 52w low - potential uptrend",
+        "Near 52w high - monitor for reversal",
+        "High volume activity",
         "Unfavorable risk/reward - downside exceeds upside"
-      ],
-      "patterns": [
-        {
-          "pattern": "M-top (Developing)",
-          "strength": "Moderate",
-          "description": "Within 20% of 52-week high - monitor for M-top",
-          "action": "Watch for breakdown signals"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "resistance_test",
-          "level": "52-week high",
-          "distance": "13.6% below",
-          "action": "Monitor for breakout or rejection"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price increase",
-          "interpretation": "Bullish - volume confirms upward move",
-          "signal": "positive"
-        }
       ]
     },
     "00020": {
-      "trend": "bullish",
-      "price_momentum": 1.3215859030836918,
-      "distance_from_high": 21.768707482993204,
-      "distance_from_low": 85.48387096774192,
-      "score": 45,
+      "trend": "bearish",
+      "price_momentum": -0.8695652173913052,
+      "distance_from_high": 22.44897959183674,
+      "distance_from_low": 83.87096774193546,
+      "score": 50,
       "recommendation": "Watch",
       "signals": [
-        "Volume confirms: High volume + price increase",
+        "Price above 30% from 52w low - potential uptrend",
+        "High volume activity",
+        "Middle range - unclear direction",
         "Unfavorable risk/reward - downside exceeds upside"
-      ],
-      "patterns": [],
-      "breakthrough": [],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price increase",
-          "interpretation": "Bullish - volume confirms upward move",
-          "signal": "positive"
-        }
       ]
     },
     "00916": {
       "trend": "bullish",
-      "price_momentum": 1.1673151750972743,
-      "distance_from_high": 9.930715935334876,
-      "distance_from_low": 38.05309734513273,
-      "score": 30,
-      "recommendation": "Sell",
+      "price_momentum": 0.9150326797385542,
+      "distance_from_high": 10.854503464203237,
+      "distance_from_low": 36.63716814159291,
+      "score": 50,
+      "recommendation": "Watch",
       "signals": [
-        "M-top (Strong): Near 52-week high - potential M-top formation",
-        "Volume confirms: High volume + price increase",
+        "Price above 30% from 52w low - potential uptrend",
+        "Near 52w high - monitor for reversal",
         "Unfavorable risk/reward - downside exceeds upside"
-      ],
-      "patterns": [
-        {
-          "pattern": "M-top",
-          "strength": "Strong",
-          "description": "Near 52-week high - potential M-top formation",
-          "action": "Risk of reversal - consider taking profit"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "resistance_test",
-          "level": "52-week high",
-          "distance": "9.9% below",
-          "action": "Monitor for breakout or rejection"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price increase",
-          "interpretation": "Bullish - volume confirms upward move",
-          "signal": "positive"
-        },
-        {
-          "factor": "Volume at Resistance",
-          "observation": "High volume near 52-week high",
-          "interpretation": "Strong breakout attempt or distribution",
-          "signal": "watch"
-        }
       ]
     },
     "01880": {
       "trend": "bullish",
-      "price_momentum": 0.4858657243816229,
-      "distance_from_high": 0.741710296684126,
-      "distance_from_low": 56.62650602409638,
-      "score": 15,
-      "recommendation": "Sell",
+      "price_momentum": 0.7865168539325874,
+      "distance_from_high": 2.1596858638743495,
+      "distance_from_low": 54.38898450946644,
+      "score": 40,
+      "recommendation": "Watch",
       "signals": [
-        "M-top (Strong): Near 52-week high - potential M-top formation",
-        "Volume warning: Low volume + price increase",
-        "Unfavorable risk/reward - downside exceeds upside",
-        "Speculative zone - near historical high"
-      ],
-      "patterns": [
-        {
-          "pattern": "M-top",
-          "strength": "Strong",
-          "description": "Near 52-week high - potential M-top formation",
-          "action": "Risk of reversal - consider taking profit"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "resistance_test",
-          "level": "52-week high",
-          "distance": "0.7% below",
-          "action": "Monitor for breakout or rejection"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Divergence",
-          "observation": "Low volume + price increase",
-          "interpretation": "Weak rally - may not sustain",
-          "signal": "caution"
-        }
+        "Price above 30% from 52w low - potential uptrend",
+        "Near 52w high - monitor for reversal",
+        "Near 52w high - possible M-top formation",
+        "Unfavorable risk/reward - downside exceeds upside"
       ]
     },
     "00728": {
@@ -379,159 +198,44 @@
       "price_momentum": 0.20161290322580216,
       "distance_from_high": 23.420647149460716,
       "distance_from_low": 2.263374485596696,
-      "score": 85,
+      "score": 75,
       "recommendation": "Buy",
       "signals": [
-        "W-bottom (Strong): Price near 52-week low - potential W-bottom formation",
-        "Volume confirms: High volume + price increase",
-        "Favorable risk/reward ratio",
-        "Deep value zone - near historical low"
-      ],
-      "patterns": [
-        {
-          "pattern": "W-bottom",
-          "strength": "Strong",
-          "description": "Price near 52-week low - potential W-bottom formation",
-          "action": "Watch for bullish reversal"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "support_test",
-          "level": "52-week low",
-          "distance": "2.3% above",
-          "action": "Monitor for support hold or breakdown"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price increase",
-          "interpretation": "Bullish - volume confirms upward move",
-          "signal": "positive"
-        },
-        {
-          "factor": "Volume at Support",
-          "observation": "High volume near 52-week low",
-          "interpretation": "Intense buying/selling at support - watch for reversal",
-          "signal": "watch"
-        }
+        "Near 52w low - possible W-bottom",
+        "Favorable risk/reward ratio"
       ]
     },
     "00700": {
       "trend": "bearish",
-      "price_momentum": -0.1976284584980237,
-      "distance_from_high": 26.061493411420205,
-      "distance_from_low": 20.52505966587112,
+      "price_momentum": -0.6809338521400778,
+      "distance_from_high": 25.25622254758419,
+      "distance_from_low": 21.837708830548927,
       "score": 50,
       "recommendation": "Watch",
-      "signals": [
-        "W-bottom (Weak): Price above 20% from low - monitor for W-bottom completion",
-        "Volume confirms: High volume + price decrease"
-      ],
-      "patterns": [
-        {
-          "pattern": "W-bottom (Developing)",
-          "strength": "Weak",
-          "description": "Price above 20% from low - monitor for W-bottom completion",
-          "action": "Wait for confirmation"
-        }
-      ],
-      "breakthrough": [],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price decrease",
-          "interpretation": "Bearish - volume confirms downward move",
-          "signal": "negative"
-        }
-      ]
+      "signals": []
     },
     "00836": {
-      "trend": "bullish",
-      "price_momentum": 0.9274413529732772,
-      "distance_from_high": 13.75291375291375,
-      "distance_from_low": 9.467455621301784,
-      "score": 45,
-      "recommendation": "Watch",
+      "trend": "bearish",
+      "price_momentum": -0.7936507936507862,
+      "distance_from_high": 12.587412587412587,
+      "distance_from_low": 10.946745562130186,
+      "score": 55,
+      "recommendation": "Hold",
       "signals": [
-        "M-top (Moderate): Within 20% of 52-week high - monitor for M-top",
-        "Volume confirms: High volume + price increase"
-      ],
-      "patterns": [
-        {
-          "pattern": "M-top (Developing)",
-          "strength": "Moderate",
-          "description": "Within 20% of 52-week high - monitor for M-top",
-          "action": "Watch for breakdown signals"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "resistance_test",
-          "level": "52-week high",
-          "distance": "13.8% below",
-          "action": "Monitor for breakout or rejection"
-        },
-        {
-          "type": "support_test",
-          "level": "52-week low",
-          "distance": "9.5% above",
-          "action": "Monitor for support hold or breakdown"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Confirmation",
-          "observation": "High volume + price increase",
-          "interpretation": "Bullish - volume confirms upward move",
-          "signal": "positive"
-        },
-        {
-          "factor": "Volume at Support",
-          "observation": "High volume near 52-week low",
-          "interpretation": "Intense buying/selling at support - watch for reversal",
-          "signal": "watch"
-        }
+        "Near 52w high - monitor for reversal"
       ]
     },
-    "00390": {
-      "trend": "bullish",
-      "price_momentum": 1.0101010101010035,
-      "distance_from_high": 7.6923076923076925,
-      "distance_from_low": 37.142857142857146,
-      "score": 20,
-      "recommendation": "Sell",
+    "00941": {
+      "trend": "bearish",
+      "price_momentum": -0.3807106598984736,
+      "distance_from_high": 13.355408388520965,
+      "distance_from_low": 20.76923076923077,
+      "score": 40,
+      "recommendation": "Watch",
       "signals": [
-        "M-top (Strong): Near 52-week high - potential M-top formation",
-        "Volume warning: Low volume + price increase",
+        "Near 52w high - monitor for reversal",
         "Unfavorable risk/reward - downside exceeds upside"
-      ],
-      "patterns": [
-        {
-          "pattern": "M-top",
-          "strength": "Strong",
-          "description": "Near 52-week high - potential M-top formation",
-          "action": "Risk of reversal - consider taking profit"
-        }
-      ],
-      "breakthrough": [
-        {
-          "type": "resistance_test",
-          "level": "52-week high",
-          "distance": "7.7% below",
-          "action": "Monitor for breakout or rejection"
-        }
-      ],
-      "volume_analysis": [
-        {
-          "factor": "Volume Divergence",
-          "observation": "Low volume + price increase",
-          "interpretation": "Weak rally - may not sustain",
-          "signal": "caution"
-        }
       ]
     }
-  },
-  "methodology": "Cai Sen - W-bottom, M-top, Breakthrough, Volume-Price (No Moving Averages)"
+  }
 }
