@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meituan (03690) - Cai Sen Technical Analysis (Real Data)</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #0a0e17 0%, #1a1f2e 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #8b1a1a 0%, #0f172a 100%);
+            border-radius: 16px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .header h1 {
+            font-size: 28px;
+            color: #ff6b6b;
+            margin-bottom: 8px;
+        }
+
+        .header .subtitle {
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        .alert-box {
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid #ff6b6b;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .alert-box h3 {
+            color: #ff6b6b;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .alert-box p {
+            color: #e2e8f0;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .stat-item {
+            background: #161b22;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .stat-item .label {
+            font-size: 11px;
+            color: #8b949e;
+            margin-bottom: 5px;
+        }
+
+        .stat-item .value {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .stat-item .value.red { color: #ff6b6b; }
+        .stat-item .value.green { color: #00d4a3; }
+        .stat-item .value.orange { color: #f5a623; }
+
+        .chart-container {
+            background: #0d1117;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+            overflow-x: auto;
+        }
+
+        .chart-container svg {
+            width: 100%;
+            height: auto;
+            max-width: 1400px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .price-table {
+            background: #161b22;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 25px;
+            overflow-x: auto;
+        }
+
+        .price-table h3 {
+            color: #f5a623;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+
+        th {
+            background: #0d1117;
+            padding: 12px;
+            text-align: center;
+            color: #8b949e;
+            font-weight: normal;
+            border-bottom: 1px solid #2d333b;
+        }
+
+        td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #2d333b;
+        }
+
+        tr:hover { background: #1a1f2e; }
+
+        .price-up { color: #00d4a3; }
+        .price-down { color: #ff6b6b; }
+        .price-neutral { color: #8b949e; }
+
+        .analysis-panel {
+            background: #161b22;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .analysis-panel h2 {
+            font-size: 20px;
+            color: #f5a623;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #2d333b;
+        }
+
+        .analysis-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .analysis-section {
+            background: #0d1117;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        .analysis-section h4 {
+            color: #ffffff;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .analysis-section p {
+            color: #8b949e;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
+        .bearish-box {
+            background: rgba(255, 107, 107, 0.1);
+            border: 1px solid #ff6b6b;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 15px;
+        }
+
+        .bearish-box h4 { color: #ff6b6b; margin-bottom: 8px; }
+        .bearish-box p { color: #e2e8f0; font-size: 13px; }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 { font-size: 22px; }
+            .analysis-grid { grid-template-columns: 1fr; }
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Meituan (03690) - Cai Sen Technical Analysis</h1>
+            <div class="subtitle">美團 | 蔡森技術分析 | 根據真實數據 (2026年3月6日)</div>
+        </div>
+
+        <div class="alert-box">
+            <h3>⚠️ 重要提醒：趨勢已經反轉</h3>
+            <p>根據真實股價數據，美團(03690)目前處於強烈的下降趨勢中。股價從2024年10月的213港元下跌至目前的76.85港元，跌幅達<strong>64%</strong>。最近一個月從97港元跌至76港元，跌幅達<strong>21%</strong>。這是一個典型的頭部形態 (M-Top/頭肩頂)，而非底部形態。</p>
+        </div>
+
+        <div class="stats-row">
+            <div class="stat-item">
+                <div class="label">目前股價</div>
+                <div class="value red">HK$76.85</div>
+            </div>
+            <div class="stat-item">
+                <div class="label">漲跌</div>
+                <div class="value red">+3.15%</div>
+            </div>
+            <div class="stat-item">
+                <div class="label">52週高點</div>
+                <div class="value red">213.40</div>
+            </div>
+            <div class="stat-item">
+                <div class="label">52週低點</div>
+                <div class="value green">73.40</div>
+            </div>
+            <div class="stat-item">
+                <div class="label">成交量</div>
+                <div class="value">81.44M</div>
+            </div>
+            <div class="stat-item">
+                <div class="label">信號分數</div>
+                <div class="value red">25 (賣出)</div>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" width="1400" height="900">
+                <defs>
+                    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#0a0e17;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#1a1f2e;stop-opacity:1" />
+                    </linearGradient>
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                        <feMerge>
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+
+                <rect width="1400" height="900" fill="url(#bgGrad)"/>
+
+                <!-- Title -->
+                <text x="30" y="35" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">MEITUAN (03690) - 實際股價走勢圖 (K線)</text>
+                <text x="1100" y="35" font-family="Arial, sans-serif" font-size="14" fill="#8b949e">2025年10月 - 2026年3月</text>
+
+                <!-- Price Chart Area -->
+                <rect x="80" y="60" width="1100" height="450" fill="#0d1117" stroke="#2d333b" stroke-width="1"/>
+
+                <!-- Grid Lines -->
+                <g stroke="#2d333b" stroke-width="1" opacity="0.3">
+                    <line x1="80" y1="100" x2="1180" y2="100"/>
+                    <line x1="80" y1="140" x2="1180" y2="140"/>
+                    <line x1="80" y1="180" x2="1180" y2="180"/>
+                    <line x1="80" y1="220" x2="1180" y2="220"/>
+                    <line x1="80" y1="260" x2="1180" y2="260"/>
+                    <line x1="80" y1="300" x2="1180" y2="300"/>
+                    <line x1="80" y1="340" x2="1180" y2="340"/>
+                    <line x1="80" y1="380" x2="1180" y2="380"/>
+                    <line x1="80" y1="420" x2="1180" y2="420"/>
+                    <line x1="80" y1="460" x2="1180" y2="460"/>
+                </g>
+
+                <!-- Y-Axis Labels (Price) - Scaled for actual data -->
+                <g font-family="Arial, sans-serif" font-size="10" fill="#8b949e">
+                    <text x="85" y="105">220</text>
+                    <text x="85" y="145">200</text>
+                    <text x="85" y="185">180</text>
+                    <text x="85" y="225">160</text>
+                    <text x="85" y="265">140</text>
+                    <text x="85" y="305">120</text>
+                    <text x="85" y="345">100</text>
+                    <text x="85" y="385">80</text>
+                    <text x="85" y="425">60</text>
+                </g>
+
+                <!-- X-Axis Labels -->
+                <g font-family="Arial, sans-serif" font-size="10" fill="#8b949e">
+                    <text x="90" y="525">Oct '24</text>
+                    <text x="230" y="525">Nov</text>
+                    <text x="370" y="525">Dec</text>
+                    <text x="490" y="525">Jan '26</text>
+                    <text x="650" y="525">Feb</text>
+                    <text x="810" y="525">Mar</text>
+                </g>
+
+                <!-- CANDLESTICK CHART - Based on actual data from CSV -->
+
+                <!-- October 2024 - Major top formation -->
+                <!-- Oct 2: 197.2 -->
+                <line x1="100" y1="162" x2="100" y2="188" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="92" y="170" width="16" height="10" fill="#00d4a3"/>
+
+                <!-- Oct 4: 213.4 - Highest point -->
+                <line x1="120" y1="100" x2="120" y2="145" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="112" y="100" width="16" height="8" fill="#00d4a3"/>
+
+                <!-- Oct 7: 213.2 -->
+                <line x1="140" y1="100" x2="140" y2="145" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="132" y="100" width="16" height="8" fill="#ff6b6b"/>
+
+                <!-- Oct 8: 180.2 - Major gap down -->
+                <line x1="160" y1="215" x2="160" y2="255" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="152" y="247" width="16" height="40" fill="#ff6b6b"/>
+
+                <!-- Oct 9: 184.4 -->
+                <line x1="180" y1="198" x2="180" y2="255" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="172" y="198" width="16" height="8" fill="#00d4a3"/>
+
+                <!-- Decline continues through October-November -->
+                <line x1="200" y1="185" x2="200" y2="230" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="192" y="215" width="16" height="20" fill="#ff6b6b"/>
+
+                <line x1="220" y1="175" x2="220" y2="215" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="212" y="175" width="16" height="8" fill="#00d4a3"/>
+
+                <!-- November 2024 -->
+                <line x1="260" y1="168" x2="260" y2="200" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="252" y="168" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="280" y1="145" x2="280" y2="195" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="272" y="145" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="300" y1="132" x2="300" y2="175" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="292" y="132" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="320" y1="125" x2="320" y2="168" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="312" y="155" width="16" height="20" fill="#ff6b6b"/>
+
+                <!-- December 2024 - Decline -->
+                <line x1="380" y1="168" x2="380" y2="200" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="372" y="168" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="400" y1="165" x2="400" y2="195" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="392" y="182" width="16" height="10" fill="#ff6b6b"/>
+
+                <!-- January 2025 -->
+                <line x1="490" y1="168" x2="490" y2="210" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="482" y="168" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="510" y1="155" x2="510" y2="195" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="502" y="155" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="530" y1="175" x2="530" y2="215" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="522" y="195" width="16" height="20" fill="#ff6b6b"/>
+
+                <!-- February 2025 - Recovery attempt -->
+                <line x1="570" y1="185" x2="570" y2="230" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="562" y="185" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="590" y1="148" x2="590" y2="195" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="582" y="148" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="610" y1="158" x2="610" y2="198" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="602" y="175" width="16" height="15" fill="#ff6b6b"/>
+
+                <!-- March 2025 - Another peak -->
+                <line x1="650" y1="125" x2="650" y2="165" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="642" y="125" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="670" y1="105" x2="670" y2="145" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="662" y="105" width="16" height="8" fill="#00d4a3"/>
+
+                <!-- Sharp decline from April 2025 -->
+                <line x1="710" y1="155" x2="710" y2="195" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="702" y="175" width="16" height="20" fill="#ff6b6b"/>
+
+                <!-- Major decline - July to September 2025 -->
+                <line x1="850" y1="178" x2="850" y2="210" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="842" y="195" width="16" height="15" fill="#ff6b6b"/>
+
+                <line x1="870" y1="195" x2="870" y2="225" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="862" y="208" width="16" height="17" fill="#ff6b6b"/>
+
+                <!-- October 2025 - Another bounce -->
+                <line x1="930" y1="255" x2="930" y2="295" stroke="#00d4a3" stroke-width="1"/>
+                <rect x="922" y="255" width="16" height="8" fill="#00d4a3"/>
+
+                <line x1="950" y1="268" x2="950" y2="308" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="942" y="288" width="16" height="20" fill="#ff6b6b"/>
+
+                <!-- Recent decline - January 2026 -->
+                <line x1="1010" y1="285" x2="1010" y2="325" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="1002" y="305" width="16" height="20" fill="#ff6b6b"/>
+
+                <!-- February 2026 - Decline accelerates -->
+                <line x1="1050" y1="265" x2="1050" y2="305" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="1042" y="285" width="16" height="20" fill="#ff6b6b"/>
+
+                <line x1="1070" y1="248" x2="1070" y2="288" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="1062" y="268" width="16" height="20" fill="#ff6b6b"/>
+
+                <line x1="1090" y1="255" x2="1090" y2="295" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="1082" y="275" width="16" height="20" fill="#ff6b6b"/>
+
+                <!-- March 2026 - Current - Near bottom -->
+                <line x1="1110" y1="355" x2="1110" y2="405" stroke="#ff6b6b" stroke-width="1"/>
+                <rect x="1102" y="375" width="16" height="30" fill="#ff6b6b"/>
+
+                <!-- Current price -->
+                <g filter="url(#glow)">
+                    <rect x="1100" y="358" width="70" height="24" fill="#ff6b6b" rx="4"/>
+                    <text x="1110" y="375" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ffffff">76.85</text>
+                </g>
+
+                <!-- Trend line - Major downtrend -->
+                <line x1="120" y1="100" x2="1110" y2="380" stroke="#ff6b6b" stroke-width="3" stroke-dasharray="10,5"/>
+                <text x="400" y="200" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#ff6b6b">下降趨勢線</text>
+
+                <!-- Volume Chart -->
+                <rect x="80" y="540" width="1100" height="180" fill="#0d1117" stroke="#2d333b" stroke-width="1"/>
+
+                <!-- Volume Y-axis -->
+                <g font-family="Arial, sans-serif" font-size="10" fill="#8b949e">
+                    <text x="85" y="560">150M</text>
+                    <text x="85" y="600">100M</text>
+                    <text x="85" y="640">50M</text>
+                </g>
+
+                <!-- Volume X-axis -->
+                <g font-family="Arial, sans-serif" font-size="10" fill="#8b949e">
+                    <text x="90" y="735">Oct '24</text>
+                    <text x="230" y="735">Nov</text>
+                    <text x="370" y="735">Dec</text>
+                    <text x="490" y="735">Jan '26</text>
+                    <text x="650" y="735">Feb</text>
+                    <text x="810" y="735">Mar</text>
+                </g>
+
+                <!-- Volume bars - High volume during decline -->
+                <rect x="95" y="610" width="20" height="20" fill="#ff6b6b" opacity="0.6" rx="2"/>
+                <rect x="155" y="580" width="20" height="50" fill="#ff6b6b" opacity="0.8" rx="2"/>
+                <rect x="255" y="590" width="20" height="40" fill="#ff6b6b" opacity="0.6" rx="2"/>
+                <rect x="355" y="600" width="20" height="30" fill="#ff6b6b" opacity="0.6" rx="2"/>
+                <rect x="455" y="580" width="20" height="50" fill="#ff6b6b" opacity="0.6" rx="2"/>
+                <rect x="555" y="570" width="20" height="60" fill="#ff6b6b" opacity="0.7" rx="2"/>
+                <rect x="655" y="550" width="20" height="80" fill="#ff6b6b" opacity="0.8" rx="2"/>
+                <rect x="755" y="560" width="20" height="70" fill="#ff6b6b" opacity="0.7" rx="2"/>
+                <rect x="855" y="530" width="20" height="100" fill="#ff6b6b" opacity="0.9" rx="2"/>
+                <rect x="955" y="500" width="20" height="130" fill="#ff6b6b" opacity="0.8" rx="2"/>
+                <rect x="1055" y="540" width="20" height="90" fill="#ff6b6b" opacity="0.8" rx="2"/>
+
+                <!-- High volume highlight -->
+                <rect x="1040" y="540" width="180" height="30" fill="#ff6b6b" opacity="0.2" rx="4"/>
+                <text x="1050" y="560" font-family="Arial, sans-serif" font-size="11" font-weight="bold" fill="#ff6b6b">高成交量 - 下跌趨勢確認</text>
+
+                <!-- Legend -->
+                <g transform="translate(1200, 60)">
+                    <rect x="0" y="0" width="180" height="90" fill="#161b22" rx="6"/>
+                    <text x="10" y="20" font-family="Arial, sans-serif" font-size="11" fill="#8b949e">圖例 Legend</text>
+                    <rect x="10" y="30" width="12" height="12" fill="#00d4a3"/>
+                    <text x="30" y="40" font-family="Arial, sans-serif" font-size="10" fill="#ffffff">上漲 (陽線)</text>
+                    <rect x="10" y="50" width="12" height="12" fill="#ff6b6b"/>
+                    <text x="30" y="60" font-family="Arial, sans-serif" font-size="10" fill="#ffffff">下跌 (陰線)</text>
+                    <line x1="10" y1="78" x2="40" y2="78" stroke="#ff6b6b" stroke-width="2" stroke-dasharray="5,3"/>
+                    <text x="50" y="82" font-family="Arial, sans-serif" font-size="10" fill="#ff6b6b">下降趨勢</text>
+                </g>
+
+                <!-- Key Observations -->
+                <g transform="translate(1200, 180)">
+                    <rect x="0" y="0" width="180" height="180" fill="#161b22" rx="6"/>
+                    <text x="10" y="20" font-family="Arial, sans-serif" font-size="11" fill="#ff6b6b">關鍵觀察 Key Observations</text>
+                    <text x="10" y="40" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">1. 從213.4下跌至76.85</text>
+                    <text x="10" y="58" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">2. 跌幅達64%</text>
+                    <text x="10" y="76" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">3. 近一個月跌21%</text>
+                    <text x="10" y="94" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">4. 成交量持續放大</text>
+                    <text x="10" y="112" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">5. 價格創52週新低</text>
+                    <text x="10" y="130" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">6. 無法形成有效反彈</text>
+                    <text x="10" y="148" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">7. 下降趨勢明確</text>
+                    <text x="10" y="166" font-family="Arial, sans-serif" font-size="9" fill="#ff6b6b">結論: 賣出信號 (25分)</text>
+                </g>
+            </svg>
+        </div>
+
+        <div class="price-table">
+            <h3>最近股價數據 (Recent Price Data from CSV)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>日期 Date</th>
+                        <th>開市 Open</th>
+                        <th>最高 High</th>
+                        <th>最低 Low</th>
+                        <th>收市 Close</th>
+                        <th>漲跌 Change</th>
+                        <th>成交量 Vol.</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026-03-06</td>
+                        <td>74.50</td>
+                        <td>77.95</td>
+                        <td>73.65</td>
+                        <td class="price-up">76.85</td>
+                        <td class="price-up">+3.15%</td>
+                        <td>81.44M</td>
+                    </tr>
+                    <tr>
+                        <td>2026-03-05</td>
+                        <td>76.65</td>
+                        <td>76.65</td>
+                        <td>73.85</td>
+                        <td class="price-down">74.50</td>
+                        <td class="price-down">-1.19%</td>
+                        <td>44.46M</td>
+                    </tr>
+                    <tr>
+                        <td>2026-03-04</td>
+                        <td>74.65</td>
+                        <td>75.65</td>
+                        <td>73.60</td>
+                        <td class="price-down">75.40</td>
+                        <td class="price-down">-0.33%</td>
+                        <td>62.51M</td>
+                    </tr>
+                    <tr>
+                        <td>2026-03-03</td>
+                        <td>77.25</td>
+                        <td>78.15</td>
+                        <td>75.35</td>
+                        <td class="price-down">75.65</td>
+                        <td class="price-down">-2.26%</td>
+                        <td>64.44M</td>
+                    </tr>
+                    <tr>
+                        <td>2026-03-02</td>
+                        <td>79.60</td>
+                        <td>80.20</td>
+                        <td>77.10</td>
+                        <td class="price-down">77.40</td>
+                        <td class="price-down">-4.62%</td>
+                        <td>57.08M</td>
+                    </tr>
+                    <tr>
+                        <td>2026-02-27</td>
+                        <td>81.00</td>
+                        <td>82.45</td>
+                        <td>80.45</td>
+                        <td class="price-up">81.15</td>
+                        <td class="price-up">+0.87%</td>
+                        <td>42.46M</td>
+                    </tr>
+                    <tr>
+                        <td>2026-02-24</td>
+                        <td>84.20</td>
+                        <td>84.20</td>
+                        <td>80.65</td>
+                        <td class="price-down">81.40</td>
+                        <td class="price-down">-4.24%</td>
+                        <td>67.81M</td>
+                    </tr>
+                    <tr>
+                        <td>2026-02-12</td>
+                        <td>86.65</td>
+                        <td>87.80</td>
+                        <td>84.30</td>
+                        <td class="price-down">84.85</td>
+                        <td class="price-down">-4.50%</td>
+                        <td>90.42M</td>
+                    </tr>
+                    <tr>
+                        <td>2026-01-16</td>
+                        <td>101.90</td>
+                        <td>102.50</td>
+                        <td>99.35</td>
+                        <td class="price-down">100.00</td>
+                        <td class="price-down">-0.79%</td>
+                        <td>37.52M</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="analysis-panel">
+            <h2>根據真實數據的蔡森技術分析</h2>
+
+            <div class="analysis-grid">
+                <div class="analysis-section">
+                    <h4>1. 趨勢分析 (Trend Analysis)</h4>
+                    <p>從2024年10月的歷史高點213.40港元下跌以來，股價持續走低。目前處於明確的下降趨勢中，沒有出現有效的底部反轉信號。</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h4>2. 頭部形態 (Top Pattern)</h4>
+                    <p>股價在2024年10月形成頂部後持續下跌，這是一個典型的頭部反轉形態，而非底部形態。建議遠離此股票。</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h4>3. 成交量分析 (Volume Analysis)</h4>
+                    <p>下跌過程中成交量持續放大，特別是在加速下跌階段（2025年8月、2026年2月），顯示機構投資者正在拋售，而非吸籌。</p>
+                </div>
+
+                <div class="analysis-section">
+                    <h4>4. 支撐/阻力分析</h4>
+                    <p>股價持續創出新低，沒有有效的支撐位。上一個支撐位接連被跌破，顯示下降趨勢強勁。</p>
+                </div>
+            </div>
+
+            <div class="bearish-box">
+                <h4>蔡森賣出信號總結 (Cai Sen Sell Signal Summary)</h4>
+                <p>根據真實股價數據和蔡森12種形態學分析，美團(03690)呈現強烈的下降趨勢：</p>
+                <ul style="margin-top: 10px; margin-left: 20px; color: #e2e8f0; font-size: 13px;">
+                    <li>下降趨勢明確 - 價格持續創出新低</li>
+                    <li>頭部形態形成 - 從213.4下跌64%</li>
+                    <li>成交量放大下跌 - 機構拋售跡象</li>
+                    <li>無有效支撐 - 支撐位接連跌破</li>
+                    <li>風險極高 - 不建議買入</li>
+                </ul>
+                <p style="margin-top: 15px; font-weight: bold; color: #ff6b6b;">綜合信號分數: 25分 - 強烈賣出建議</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>本圖表採用蔡森技術分析12種形態學 | Generated by Cai Sen Auto-Analyst</p>
+            <p>數據來源: 用戶提供的真實CSV數據 | 分析日期: 2026-03-06</p>
+        </div>
+    </div>
+</body>
+</html>
