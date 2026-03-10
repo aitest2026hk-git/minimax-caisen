@@ -1,0 +1,118 @@
+{
+  "timestamp": "2026-03-10T16:36:23.546343",
+  "stock": "00916 Longyuan Power",
+  "data_range": {
+    "start": "2019-01-07T00:00:00",
+    "end": "2026-03-10T00:00:00"
+  },
+  "analysis": {
+    "3-month": {
+      "period": "3-month",
+      "days": 90,
+      "start_date": "2025-12-10",
+      "end_date": "2026-03-10",
+      "start_price": 6.82,
+      "current_price": 7.9,
+      "period_high": 8.08,
+      "period_low": 6.55,
+      "support": 7.1,
+      "resistance": 7.83,
+      "price_change": 1.08,
+      "change_pct": 15.84,
+      "trend": "bullish",
+      "volume": {
+        "current": 20.85,
+        "average": 17.96,
+        "ratio": 1.16,
+        "trend_pct": 94.06
+      },
+      "patterns": [
+        "W-Bottom (Double Bottom)",
+        "M-Top (Double Top)",
+        "Inverse Head and Shoulders (Bullish)"
+      ],
+      "signals": [
+        "Near period high (2.2%) - Resistance zone",
+        "Volume increasing (+94%) - Accumulation possible",
+        "Moderate momentum: +15.8%",
+        "Price measurement target: 7.14",
+        "Uptrend structure - Higher highs and higher lows",
+        "Low volatility (1.2%) - Consolidation"
+      ],
+      "score": 80,
+      "recommendation": "Strong Buy"
+    },
+    "6-month": {
+      "period": "6-month",
+      "days": 180,
+      "start_date": "2025-09-11",
+      "end_date": "2026-03-10",
+      "start_price": 8.02,
+      "current_price": 7.9,
+      "period_high": 8.66,
+      "period_low": 6.55,
+      "support": 7.1,
+      "resistance": 7.83,
+      "price_change": -0.12,
+      "change_pct": -1.5,
+      "trend": "neutral",
+      "volume": {
+        "current": 20.85,
+        "average": 21.17,
+        "ratio": 0.99,
+        "trend_pct": 64.69
+      },
+      "patterns": [
+        "W-Bottom (Double Bottom)",
+        "M-Top (Double Top)",
+        "Inverse Head and Shoulders (Bullish)"
+      ],
+      "signals": [
+        "Within 10% of period high - Monitor for M-top",
+        "Volume increasing (+65%) - Accumulation possible",
+        "Range-bound: -1.5%",
+        "Price measurement target: 7.14",
+        "Uptrend structure - Higher highs and higher lows",
+        "Low volatility (1.6%) - Consolidation"
+      ],
+      "score": 75,
+      "recommendation": "Strong Buy"
+    },
+    "1-year": {
+      "period": "1-year",
+      "days": 365,
+      "start_date": "2025-03-10",
+      "end_date": "2026-03-10",
+      "start_price": 6.05,
+      "current_price": 7.9,
+      "period_high": 8.66,
+      "period_low": 5.65,
+      "support": 7.1,
+      "resistance": 7.83,
+      "price_change": 1.85,
+      "change_pct": 30.58,
+      "trend": "bullish",
+      "volume": {
+        "current": 20.85,
+        "average": 24.77,
+        "ratio": 0.84,
+        "trend_pct": 40.75
+      },
+      "patterns": [
+        "W-Bottom (Double Bottom)",
+        "M-Top (Double Top)",
+        "Head and Shoulders (Bearish)",
+        "Inverse Head and Shoulders (Bullish)"
+      ],
+      "signals": [
+        "Within 10% of period high - Monitor for M-top",
+        "Strong momentum: +30.6%",
+        "Price measurement target: 7.14",
+        "Uptrend structure - Higher highs and higher lows",
+        "Low volatility (1.8%) - Consolidation"
+      ],
+      "score": 60,
+      "recommendation": "Hold"
+    }
+  }
+}

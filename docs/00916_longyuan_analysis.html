@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>00916 Longyuan Power - Cai Sen Price-Volume Analysis</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; }
+
+        .header {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .header h1 {
+            font-size: 28px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .stock-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 15px;
+        }
+
+        .stock-info-item {
+            text-align: center;
+        }
+
+        .stock-info-item .label { font-size: 12px; color: #94a3b8; }
+        .stock-info-item .value { font-size: 18px; font-weight: bold; color: #fff; }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .summary-grid { grid-template-columns: 1fr; }
+        }
+
+        .analysis-card {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 25px;
+            border-left: 5px solid;
+        }
+
+        .analysis-card.strong_buy { border-left-color: #22c55e; }
+        .analysis-card.buy { border-left-color: #4ade80; }
+        .analysis-card.hold { border-left-color: #f59e0b; }
+        .analysis-card.watch { border-left-color: #64748b; }
+        .analysis-card.sell { border-left-color: #ef4444; }
+        .analysis-card.bullish { border-left-color: #22c55e; }
+        .analysis-card.bearish { border-left-color: #ef4444; }
+        .analysis-card.neutral { border-left-color: #f59e0b; }
+
+        .period-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .price-section {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .price-item {
+            background: rgba(255,255,255,0.05);
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .price-item .label { font-size: 11px; color: #94a3b8; }
+        .price-item .value { font-size: 16px; font-weight: bold; color: #fff; }
+
+        .recommendation {
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 16px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .recommendation.strong_buy { background: rgba(34, 197, 94, 0.3); color: #22c55e; }
+        .recommendation.buy { background: rgba(74, 222, 128, 0.3); color: #4ade80; }
+        .recommendation.hold { background: rgba(245, 158, 11, 0.3); color: #f59e0b; }
+        .recommendation.watch { background: rgba(100, 116, 139, 0.3); color: #94a3b8; }
+        .recommendation.sell { background: rgba(239, 68, 68, 0.3); color: #ef4444; }
+
+        .score-bar {
+            height: 12px;
+            background: #0f172a;
+            border-radius: 6px;
+            margin: 15px 0;
+            overflow: hidden;
+        }
+
+        .score-fill { height: 100%; border-radius: 6px; transition: width 0.5s; }
+        .score-fill.high { background: linear-gradient(90deg, #22c55e, #10b981); }
+        .score-fill.medium { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+        .score-fill.low { background: linear-gradient(90deg, #ef4444, #dc2626); }
+
+        .signals-section {
+            margin-top: 15px;
+        }
+
+        .signal-item {
+            font-size: 12px;
+            color: #cbd5e1;
+            padding: 6px 0;
+            border-bottom: 1px solid rgba(100, 116, 139, 0.2);
+        }
+
+        .signal-item:last-child { border-bottom: none; }
+
+        .volume-section {
+            background: rgba(255,255,255,0.05);
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .volume-item {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            padding: 3px 0;
+        }
+
+        .volume-item .label { color: #94a3b8; }
+        .volume-item .value { color: #fff; font-weight: bold; }
+
+        .pattern-tag {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.2);
+            color: #38bdf8;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            margin: 5px 3px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 12px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>00916 Longyuan Power (龍源電力)</h1>
+            <div class="subtitle">Cai Sen Price & Volume Analysis | 蔡森量價分析</div>
+            <div class="subtitle">Analysis Date: 2026-03-10 16:36</div>
+            <div class="stock-info">
+                <div class="stock-info-item">
+                    <div class="label">Data Range</div>
+                    <div class="value">2019-01-07 to 2026-03-10</div>
+                </div>
+                <div class="stock-info-item">
+                    <div class="label">Current Price</div>
+                    <div class="value">$7.90</div>
+                </div>
+                <div class="stock-info-item">
+                    <div class="label">Total Records</div>
+                    <div class="value">1764</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="analysis-card bullish">
+            <div class="period-title">3 Month Analysis</div>
+
+            <div class="price-section">
+                <div class="price-item">
+                    <div class="label">Start Price</div>
+                    <div class="value">$6.82</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Current Price</div>
+                    <div class="value">$7.90</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Change</div>
+                    <div class="value" style="color: #22c55e;">+15.84%</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Period Range</div>
+                    <div class="value">$6.55 - $8.08</div>
+                </div>
+            </div>
+
+            <div class="price-section">
+                <div class="price-item">
+                    <div class="label">Support</div>
+                    <div class="value" style="color: #22c55e;">$7.10</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Resistance</div>
+                    <div class="value" style="color: #ef4444;">$7.83</div>
+                </div>
+            </div>
+
+            <div class="volume-section">
+                <div class="volume-item">
+                    <span class="label">Current Volume</span>
+                    <span class="value">20.85M</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Average Volume</span>
+                    <span class="value">17.96M</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Volume Ratio</span>
+                    <span class="value">1.16x</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Volume Trend</span>
+                    <span class="value" style="color: #22c55e;">+94.1%</span>
+                </div>
+            </div>
+<div style="margin-top: 10px;"><span class="pattern-tag">W-Bottom (Double Bottom)</span><span class="pattern-tag">M-Top (Double Top)</span><span class="pattern-tag">Inverse Head and Shoulders (Bullish)</span></div>
+            <span class="recommendation strong_buy">Strong Buy</span>
+
+            <div class="score-bar">
+                <div class="score-fill high" style="width: 80%"></div>
+            </div>
+            <div style="text-align: center; color: #94a3b8; font-size: 13px;">Cai Sen Score: 80/100</div>
+
+            <div class="signals-section">
+<div class="signal-item">• Near period high (2.2%) - Resistance zone</div><div class="signal-item">• Volume increasing (+94%) - Accumulation possible</div><div class="signal-item">• Moderate momentum: +15.8%</div><div class="signal-item">• Price measurement target: 7.14</div><div class="signal-item">• Uptrend structure - Higher highs and higher lows</div><div class="signal-item">• Low volatility (1.2%) - Consolidation</div>
+            </div>
+        </div>
+
+        <div class="analysis-card neutral">
+            <div class="period-title">6 Month Analysis</div>
+
+            <div class="price-section">
+                <div class="price-item">
+                    <div class="label">Start Price</div>
+                    <div class="value">$8.02</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Current Price</div>
+                    <div class="value">$7.90</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Change</div>
+                    <div class="value" style="color: #ef4444;">-1.50%</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Period Range</div>
+                    <div class="value">$6.55 - $8.66</div>
+                </div>
+            </div>
+
+            <div class="price-section">
+                <div class="price-item">
+                    <div class="label">Support</div>
+                    <div class="value" style="color: #22c55e;">$7.10</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Resistance</div>
+                    <div class="value" style="color: #ef4444;">$7.83</div>
+                </div>
+            </div>
+
+            <div class="volume-section">
+                <div class="volume-item">
+                    <span class="label">Current Volume</span>
+                    <span class="value">20.85M</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Average Volume</span>
+                    <span class="value">21.17M</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Volume Ratio</span>
+                    <span class="value">0.99x</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Volume Trend</span>
+                    <span class="value" style="color: #22c55e;">+64.7%</span>
+                </div>
+            </div>
+<div style="margin-top: 10px;"><span class="pattern-tag">W-Bottom (Double Bottom)</span><span class="pattern-tag">M-Top (Double Top)</span><span class="pattern-tag">Inverse Head and Shoulders (Bullish)</span></div>
+            <span class="recommendation strong_buy">Strong Buy</span>
+
+            <div class="score-bar">
+                <div class="score-fill high" style="width: 75%"></div>
+            </div>
+            <div style="text-align: center; color: #94a3b8; font-size: 13px;">Cai Sen Score: 75/100</div>
+
+            <div class="signals-section">
+<div class="signal-item">• Within 10% of period high - Monitor for M-top</div><div class="signal-item">• Volume increasing (+65%) - Accumulation possible</div><div class="signal-item">• Range-bound: -1.5%</div><div class="signal-item">• Price measurement target: 7.14</div><div class="signal-item">• Uptrend structure - Higher highs and higher lows</div><div class="signal-item">• Low volatility (1.6%) - Consolidation</div>
+            </div>
+        </div>
+
+        <div class="analysis-card bullish">
+            <div class="period-title">1 Year Analysis</div>
+
+            <div class="price-section">
+                <div class="price-item">
+                    <div class="label">Start Price</div>
+                    <div class="value">$6.05</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Current Price</div>
+                    <div class="value">$7.90</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Change</div>
+                    <div class="value" style="color: #22c55e;">+30.58%</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Period Range</div>
+                    <div class="value">$5.65 - $8.66</div>
+                </div>
+            </div>
+
+            <div class="price-section">
+                <div class="price-item">
+                    <div class="label">Support</div>
+                    <div class="value" style="color: #22c55e;">$7.10</div>
+                </div>
+                <div class="price-item">
+                    <div class="label">Resistance</div>
+                    <div class="value" style="color: #ef4444;">$7.83</div>
+                </div>
+            </div>
+
+            <div class="volume-section">
+                <div class="volume-item">
+                    <span class="label">Current Volume</span>
+                    <span class="value">20.85M</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Average Volume</span>
+                    <span class="value">24.77M</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Volume Ratio</span>
+                    <span class="value">0.84x</span>
+                </div>
+                <div class="volume-item">
+                    <span class="label">Volume Trend</span>
+                    <span class="value" style="color: #22c55e;">+40.8%</span>
+                </div>
+            </div>
+<div style="margin-top: 10px;"><span class="pattern-tag">W-Bottom (Double Bottom)</span><span class="pattern-tag">M-Top (Double Top)</span><span class="pattern-tag">Head and Shoulders (Bearish)</span><span class="pattern-tag">Inverse Head and Shoulders (Bullish)</span></div>
+            <span class="recommendation hold">Hold</span>
+
+            <div class="score-bar">
+                <div class="score-fill medium" style="width: 60%"></div>
+            </div>
+            <div style="text-align: center; color: #94a3b8; font-size: 13px;">Cai Sen Score: 60/100</div>
+
+            <div class="signals-section">
+<div class="signal-item">• Within 10% of period high - Monitor for M-top</div><div class="signal-item">• Strong momentum: +30.6%</div><div class="signal-item">• Price measurement target: 7.14</div><div class="signal-item">• Uptrend structure - Higher highs and higher lows</div><div class="signal-item">• Low volatility (1.8%) - Consolidation</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>本報告採用蔡森技術分析 - 專注於價格與成交量</p>
+            <p>Cai Sen Technical Analysis - Price & Volume Focus | No Moving Averages</p>
+        </div>
+    </div>
+</body>
+</html>
