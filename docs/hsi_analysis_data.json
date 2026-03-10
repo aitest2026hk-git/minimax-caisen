@@ -1,0 +1,124 @@
+{
+  "timestamp": "2026-03-10T09:41:59.451105",
+  "data_range": {
+    "start": "1979-12-25T00:00:00",
+    "end": "2026-03-09T00:00:00"
+  },
+  "analysis": {
+    "3-month": {
+      "period": "3-month",
+      "days": 90,
+      "start_date": "2025-12-09",
+      "end_date": "2026-03-09",
+      "start_price": 25434.23,
+      "current_price": 25408.46,
+      "period_high": 28056.1,
+      "period_low": 24906.0,
+      "price_change": -25.77,
+      "change_pct": -0.1,
+      "trend": "neutral",
+      "support": 24906.0,
+      "resistance": 28056.1,
+      "ma_values": {
+        "MA20": 26432.74,
+        "MA60": 26365.82,
+        "MA120": 26301.36,
+        "MA240": 25087.81
+      },
+      "ma_status": "neutral",
+      "signals": [
+        "Near period low - possible W-bottom formation",
+        "Price below MA20 - short-term bearish",
+        "Price below MA60 - medium-term bearish",
+        "Weak momentum: -0.1%"
+      ],
+      "score": 50,
+      "recommendation": "Watch"
+    },
+    "6-month": {
+      "period": "6-month",
+      "days": 180,
+      "start_date": "2025-09-10",
+      "end_date": "2026-03-09",
+      "start_price": 26200.26,
+      "current_price": 25408.46,
+      "period_high": 28056.1,
+      "period_low": 24906.0,
+      "price_change": -791.8,
+      "change_pct": -3.02,
+      "trend": "neutral",
+      "support": 24906.0,
+      "resistance": 28056.1,
+      "ma_values": {
+        "MA20": 26432.74,
+        "MA60": 26365.82,
+        "MA120": 26301.36,
+        "MA240": 25087.81
+      },
+      "ma_status": "neutral",
+      "signals": [
+        "Near period low - possible W-bottom formation",
+        "Price below MA20 - short-term bearish",
+        "Price below MA60 - medium-term bearish"
+      ],
+      "score": 55,
+      "recommendation": "Hold"
+    },
+    "1-year": {
+      "period": "1-year",
+      "days": 365,
+      "start_date": "2025-03-09",
+      "end_date": "2026-03-09",
+      "start_price": 23783.49,
+      "current_price": 25408.46,
+      "period_high": 28056.1,
+      "period_low": 19260.21,
+      "price_change": 1624.97,
+      "change_pct": 6.83,
+      "trend": "bullish",
+      "support": 19260.21,
+      "resistance": 28056.1,
+      "ma_values": {
+        "MA20": 26432.74,
+        "MA60": 26365.82,
+        "MA120": 26301.36,
+        "MA240": 25087.81
+      },
+      "ma_status": "neutral",
+      "signals": [
+        "Near period high - possible M-top formation",
+        "Price below MA20 - short-term bearish",
+        "Price below MA60 - medium-term bearish"
+      ],
+      "score": 30,
+      "recommendation": "Sell"
+    }
+  },
+  "patterns": {
+    "3-month": [],
+    "6-month": [
+      {
+        "type": "W-Bottom",
+        "confidence": "medium",
+        "description": "Double bottom formation detected"
+      },
+      {
+        "type": "M-Top",
+        "confidence": "medium",
+        "description": "Double top formation detected"
+      }
+    ],
+    "1-year": [
+      {
+        "type": "W-Bottom",
+        "confidence": "medium",
+        "description": "Double bottom formation detected"
+      },
+      {
+        "type": "M-Top",
+        "confidence": "medium",
+        "description": "Double top formation detected"
+      }
+    ]
+  }
+}
