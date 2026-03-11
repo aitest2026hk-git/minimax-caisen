@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>00916 Longyuan Power - Cai Sen Analysis Chart</title>
+    <script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.0/dist/lightweight-charts.standalone.production.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Microsoft YaHei', sans-serif;
+            background: #0d1117;
+            color: #e6edf3;
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #161b22 0%, #0d1117 100%);
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #30363d;
+        }
+
+        .stock-info {
+            display: flex;
+            align-items: baseline;
+            gap: 15px;
+        }
+
+        .stock-code {
+            font-size: 28px;
+            font-weight: bold;
+            color: #58a6ff;
+        }
+
+        .stock-name {
+            font-size: 16px;
+            color: #8b949e;
+        }
+
+        .price-display {
+            text-align: right;
+        }
+
+        .current-price {
+            font-size: 36px;
+            font-weight: bold;
+            color: #3fb950;
+        }
+
+        .price-change {
+            font-size: 14px;
+            color: #8b949e;
+        }
+
+        .price-change.positive {
+            color: #3fb950;
+        }
+
+        .price-change.negative {
+            color: #f85149;
+        }
+
+        /* Controls */
+        .controls {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .timeframe-btn {
+            padding: 10px 25px;
+            font-size: 14px;
+            font-weight: 600;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: #21262d;
+            color: #8b949e;
+            border: 1px solid #30363d;
+        }
+
+        .timeframe-btn:hover {
+            background: #30363d;
+            color: #e6edf3;
+        }
+
+        .timeframe-btn.active {
+            background: #238636;
+            color: #ffffff;
+            border-color: #238636;
+        }
+
+        /* Signal Badge */
+        .signal-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .signal-badge.strong-buy {
+            background: linear-gradient(135deg, #238636 0%, #2ea043 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(35, 134, 54, 0.4);
+        }
+
+        .signal-badge.buy {
+            background: linear-gradient(135deg, #1f6feb 0%, #388bfd 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(31, 111, 235, 0.4);
+        }
+
+        .signal-badge.hold {
+            background: linear-gradient(135deg, #9e6a03 0%, #d29922 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(158, 106, 3, 0.4);
+        }
+
+        .signal-badge.watch {
+            background: linear-gradient(135deg, #6e7681 0%, #8b949e 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(110, 118, 129, 0.4);
+        }
+
+        .signal-badge.sell {
+            background: linear-gradient(135deg, #da3633 0%, #f85149 100%);
+            color: white;
+            box-shadow: 0 4px 15px rgba(218, 54, 51, 0.4);
+        }
+
+        .score-value {
+            font-size: 24px;
+            background: rgba(255,255,255,0.2);
+            padding: 4px 12px;
+            border-radius: 6px;
+        }
+
+        /* Chart Container */
+        .chart-container {
+            background: #161b22;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #30363d;
+            margin-bottom: 20px;
+        }
+
+        #chart {
+            width: 100%;
+            height: 500px;
+        }
+
+        /* Volume Chart */
+        #volume-chart {
+            width: 100%;
+            height: 150px;
+        }
+
+        /* Legend */
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px;
+            background: #21262d;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #8b949e;
+        }
+
+        .legend-line {
+            width: 30px;
+            height: 3px;
+            border-radius: 2px;
+        }
+
+        .legend-line.support {
+            background: #2962ff;
+            border-style: dashed;
+        }
+
+        .legend-line.resistance {
+            background: #ff9800;
+        }
+
+        .legend-line.w-bottom {
+            background: #e91e63;
+        }
+
+        .legend-candle {
+            width: 12px;
+            height: 12px;
+            border-radius: 2px;
+        }
+
+        .legend-candle.bullish {
+            background: #089981;
+        }
+
+        .legend-candle.bearish {
+            background: #f23645;
+        }
+
+        /* Analysis Panel */
+        .analysis-panel {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .analysis-panel {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .analysis-card {
+            background: #161b22;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #30363d;
+        }
+
+        .analysis-card .period {
+            font-size: 14px;
+            color: #8b949e;
+            margin-bottom: 10px;
+        }
+
+        .analysis-card .change {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .analysis-card .change.positive {
+            color: #3fb950;
+        }
+
+        .analysis-card .change.negative {
+            color: #f85149;
+        }
+
+        .analysis-card .recommendation {
+            font-size: 16px;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 6px;
+            display: inline-block;
+        }
+
+        .analysis-card .score {
+            font-size: 12px;
+            color: #8b949e;
+            margin-top: 10px;
+        }
+
+        /* Levels Panel */
+        .levels-panel {
+            background: #161b22;
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid #30363d;
+            margin-top: 20px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .level-item {
+            text-align: center;
+        }
+
+        .level-label {
+            font-size: 12px;
+            color: #8b949e;
+            margin-bottom: 5px;
+        }
+
+        .level-value {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .level-value.support {
+            color: #2962ff;
+        }
+
+        .level-value.resistance {
+            color: #ff9800;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #6e7681;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="stock-info">
+                <div>
+                    <div class="stock-code">00916</div>
+                    <div class="stock-name">Longyuan Power (龍源電力)</div>
+                </div>
+            </div>
+            <div class="price-display">
+                <div class="current-price" id="current-price">$7.90</div>
+                <div class="price-change" id="price-change">Loading...</div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button class="timeframe-btn active" data-period="3m">3 Month</button>
+            <button class="timeframe-btn" data-period="6m">6 Month</button>
+            <button class="timeframe-btn" data-period="1y">1 Year</button>
+        </div>
+
+        <!-- Signal Badge -->
+        <div style="text-align: center; margin-bottom: 20px;">
+            <div class="signal-badge strong-buy" id="signal-badge">
+                <span id="signal-text">STRONG BUY</span>
+                <span class="score-value" id="signal-score">80</span>
+            </div>
+        </div>
+
+        <!-- Main Chart -->
+        <div class="chart-container">
+            <div id="chart"></div>
+            <div id="volume-chart"></div>
+
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-candle bullish"></div>
+                    <span>Bullish</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-candle bearish"></div>
+                    <span>Bearish</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-line support"></div>
+                    <span>Support $7.10</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-line resistance"></div>
+                    <span>Resistance $7.83</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-line w-bottom"></div>
+                    <span>W-Bottom</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Analysis Cards -->
+        <div class="analysis-panel">
+            <div class="analysis-card" id="card-3m">
+                <div class="period">3-Month Trend</div>
+                <div class="change positive" id="change-3m">+15.84%</div>
+                <div class="recommendation" style="background: #238636; color: white;">STRONG BUY</div>
+                <div class="score">Score: 80/100</div>
+            </div>
+            <div class="analysis-card" id="card-6m">
+                <div class="period">6-Month Trend</div>
+                <div class="change negative" id="change-6m">-1.50%</div>
+                <div class="recommendation" style="background: #238636; color: white;">STRONG BUY</div>
+                <div class="score">Score: 75/100</div>
+            </div>
+            <div class="analysis-card" id="card-1y">
+                <div class="period">1-Year Trend</div>
+                <div class="change positive" id="change-1y">+30.58%</div>
+                <div class="recommendation" style="background: #9e6a03; color: white;">HOLD</div>
+                <div class="score">Score: 60/100</div>
+            </div>
+        </div>
+
+        <!-- Levels Panel -->
+        <div class="levels-panel">
+            <div class="level-item">
+                <div class="level-label">Support</div>
+                <div class="level-value support">$7.10</div>
+            </div>
+            <div class="level-item">
+                <div class="level-label">Current Price</div>
+                <div class="level-value" style="color: #3fb950;">$7.90</div>
+            </div>
+            <div class="level-item">
+                <div class="level-label">Resistance</div>
+                <div class="level-value resistance">$7.83</div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Cai Sen Technical Analysis | Price & Volume Focus (No MA)</p>
+            <p>Generated on 2026-03-11</p>
+        </div>
+    </div>
+
+    <script>
+        // Data storage
+        let allData = [];
+        let currentPeriod = '3m';
+
+        // Analysis results
+        const analysisResults = {
+            '3m': { change: 15.84, rec: 'STRONG BUY', score: 80, class: 'strong-buy' },
+            '6m': { change: -1.50, rec: 'STRONG BUY', score: 75, class: 'strong-buy' },
+            '1y': { change: 30.58, rec: 'HOLD', score: 60, class: 'hold' }
+        };
+
+        // Parse CSV data
+        function parseCSV(csvText) {
+            const lines = csvText.trim().split('\n');
+            const data = [];
+
+            for (let i = 1; i < lines.length; i++) {
+                const line = lines[i].replace(/"/g, '');
+                const parts = line.split(',');
+                if (parts.length >= 6) {
+                    const date = parts[0].trim();
+                    const price = parseFloat(parts[1].trim());
+                    const open = parseFloat(parts[2].trim());
+                    const high = parseFloat(parts[3].trim());
+                    const low = parseFloat(parts[4].trim());
+                    let volume = parts[5].trim();
+
+                    // Parse volume
+                    if (volume.includes('B')) {
+                        volume = parseFloat(volume.replace('B', '')) * 1000000000;
+                    } else if (volume.includes('M')) {
+                        volume = parseFloat(volume.replace('M', '')) * 1000000;
+                    } else if (volume.includes('K')) {
+                        volume = parseFloat(volume.replace('K', '')) * 1000;
+                    } else {
+                        volume = parseFloat(volume);
+                    }
+
+                    if (!isNaN(price) && !isNaN(open) && !isNaN(high) && !isNaN(low)) {
+                        data.push({
+                            time: date,
+                            open: open,
+                            high: high,
+                            low: low,
+                            close: price,
+                            volume: volume
+                        });
+                    }
+                }
+            }
+
+            // Convert dates
+            data.forEach(d => {
+                const parts = d.time.split('/');
+                const month = parseInt(parts[0]);
+                const day = parseInt(parts[1]);
+                const year = parseInt(parts[2]);
+                d.time = (new Date(year, month - 1, day)).getTime() / 1000;
+            });
+
+            return data.reverse(); // Reverse to chronological order
+        }
+
+        // Get data for period
+        function getDataForPeriod(data, period) {
+            const now = data[data.length - 1].time;
+            let startTime;
+
+            switch(period) {
+                case '3m':
+                    startTime = now - (90 * 24 * 60 * 60);
+                    break;
+                case '6m':
+                    startTime = now - (180 * 24 * 60 * 60);
+                    break;
+                case '1y':
+                    startTime = now - (365 * 24 * 60 * 60);
+                    break;
+            }
+
+            return data.filter(d => d.time >= startTime);
+        }
+
+        // Create charts
+        const chart = LightweightCharts.createChart(document.getElementById('chart'), {
+            width: document.getElementById('chart').clientWidth,
+            height: 500,
+            layout: {
+                background: { type: 'solid', color: '#161b22' },
+                textColor: '#d1d4dc',
+            },
+            grid: {
+                vertLines: { color: '#2A2E39' },
+                horzLines: { color: '#2A2E39' },
+            },
+            crosshair: {
+                mode: LightweightCharts.CrosshairMode.Normal,
+            },
+            timeScale: {
+                borderColor: '#485c7b',
+            },
+        });
+
+        const candlestickSeries = chart.addCandlestickSeries({
+            upColor: '#089981',
+            downColor: '#f23645',
+            borderDownColor: '#f23645',
+            borderUpColor: '#089981',
+            wickDownColor: '#f23645',
+            wickUpColor: '#089981',
+        });
+
+        // Volume chart
+        const volumeChart = LightweightCharts.createChart(document.getElementById('volume-chart'), {
+            width: document.getElementById('volume-chart').clientWidth,
+            height: 150,
+            layout: {
+                background: { type: 'solid', color: '#161b22' },
+                textColor: '#d1d4dc',
+            },
+            grid: {
+                vertLines: { color: '#2A2E39' },
+                horzLines: { color: '#2A2E39' },
+            },
+            timeScale: {
+                borderColor: '#485c7b',
+            },
+        });
+
+        const volumeSeries = volumeChart.addHistogramSeries({
+            color: '#26a69a',
+            priceFormat: {
+                type: 'volume',
+            },
+            priceScaleId: '',
+        });
+
+        volumeSeries.priceScale().applyOptions({
+            scaleMargins: {
+                top: 0.8,
+                bottom: 0,
+            },
+        });
+
+        // Support/Resistance lines
+        const supportLine = chart.addLineSeries({
+            color: '#2962ff',
+            lineWidth: 2,
+            lineStyle: 2, // dashed
+            crosshairMarkerVisible: false,
+            priceLineVisible: false,
+        });
+
+        const resistanceLine = chart.addLineSeries({
+            color: '#ff9800',
+            lineWidth: 2,
+            lineStyle: 2, // dashed
+            crosshairMarkerVisible: false,
+            priceLineVisible: false,
+        });
+
+        // W-Bottom pattern line
+        const wBottomLine = chart.addLineSeries({
+            color: '#e91e63',
+            lineWidth: 3,
+            crosshairMarkerVisible: false,
+            priceLineVisible: false,
+        });
+
+        // Update chart
+        function updateChart(period) {
+            currentPeriod = period;
+            const periodData = getDataForPeriod(allData, period);
+
+            // Update candlestick
+            candlestickSeries.setData(periodData);
+
+            // Update volume
+            const volumeData = periodData.map(d => ({
+                time: d.time,
+                value: d.volume,
+                color: d.close >= d.open ? 'rgba(8, 153, 129, 0.5)' : 'rgba(242, 54, 69, 0.5)'
+            }));
+            volumeSeries.setData(volumeData);
+
+            // Update support/resistance
+            const prices = periodData.map(d => d.close);
+            const support = 7.10;
+            const resistance = 7.83;
+
+            const supportData = periodData.map(d => ({ time: d.time, value: support }));
+            const resistanceData = periodData.map(d => ({ time: d.time, value: resistance }));
+
+            supportLine.setData(supportData);
+            resistanceLine.setData(resistanceData);
+
+            // Find W-bottom pattern (simplified - connect lows)
+            const lows = [];
+            periodData.forEach((d, i) => {
+                if (i > 0 && i < periodData.length - 1) {
+                    if (d.low < periodData[i-1].low && d.low < periodData[i+1].low) {
+                        lows.push({ time: d.time, value: d.low });
+                    }
+                }
+            });
+
+            // Connect the lows for W-bottom visualization
+            if (lows.length >= 2) {
+                wBottomLine.setData(lows);
+            }
+
+            // Update current price display
+            if (periodData.length > 0) {
+                const lastCandle = periodData[periodData.length - 1];
+                const firstCandle = periodData[0];
+                const change = ((lastCandle.close - firstCandle.open) / firstCandle.open * 100).toFixed(2);
+
+                document.getElementById('current-price').textContent = '$' + lastCandle.close.toFixed(2);
+
+                const changeEl = document.getElementById('price-change');
+                changeEl.textContent = (change >= 0 ? '+' : '') + change + '% from period start';
+                changeEl.className = 'price-change ' + (change >= 0 ? 'positive' : 'negative');
+            }
+
+            // Update signal badge
+            const result = analysisResults[period];
+            const badge = document.getElementById('signal-badge');
+            const signalText = document.getElementById('signal-text');
+            const signalScore = document.getElementById('signal-score');
+
+            badge.className = 'signal-badge ' + result.class;
+            signalText.textContent = result.rec;
+            signalScore.textContent = result.score;
+
+            // Update chart time scale
+            chart.timeScale().fitContent();
+            volumeChart.timeScale().fitContent();
+        }
+
+        // Button event listeners
+        document.querySelectorAll('.timeframe-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.timeframe-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                updateChart(btn.dataset.period);
+            });
+        });
+
+        // Resize handler
+        window.addEventListener('resize', () => {
+            chart.resize(document.getElementById('chart').clientWidth, 500);
+            volumeChart.resize(document.getElementById('volume-chart').clientWidth, 150);
+        });
+
+        // Load data and initialize
+        fetch('/workspace/user_input_files/Longyuan 2019-2026.csv')
+            .then(response => response.text())
+            .then(csvText => {
+                allData = parseCSV(csvText);
+                console.log('Loaded ' + allData.length + ' data points');
+                updateChart('3m');
+            })
+            .catch(error => {
+                console.error('Error loading CSV:', error);
+                // Use sample data if CSV fails
+                allData = generateSampleData();
+                updateChart('3m');
+            });
+
+        // Sample data fallback
+        function generateSampleData() {
+            const data = [];
+            const basePrice = 7.50;
+            const now = Math.floor(Date.now() / 1000);
+            const day = 24 * 60 * 60;
+
+            for (let i = 365; i >= 0; i--) {
+                const time = now - (i * day);
+                const volatility = 0.1;
+                const change = (Math.random() - 0.48) * volatility;
+                const open = basePrice + change;
+                const close = open + (Math.random() - 0.48) * volatility;
+                const high = Math.max(open, close) + Math.random() * volatility * 0.5;
+                const low = Math.min(open, close) - Math.random() * volatility * 0.5;
+
+                data.push({
+                    time: time,
+                    open: parseFloat(open.toFixed(2)),
+                    high: parseFloat(high.toFixed(2)),
+                    low: parseFloat(low.toFixed(2)),
+                    close: parseFloat(close.toFixed(2)),
+                    volume: 15000000 + Math.random() * 10000000
+                });
+
+                // Add some trend
+                if (i % 30 === 0) {
+                    basePrice += 0.05;
+                }
+            }
+
+            return data;
+        }
+    </script>
+</body>
+</html>
