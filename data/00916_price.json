@@ -1,4 +1,4 @@
 {
   "success": false,
-  "error": "{'code': 'Not Found', 'description': 'No data found, symbol may be delisted'}"
+  "error": "HTTP request error: 500, message='Internal Server Error', url='http://10.138.255.202:8080/llm/external-api/stock/v3/get-chart?symbol=0916.HK&period1=1773072000&period2=1773244800&interval=1d&region=US&includePrePost=false&useYfid=true&includeAdjustedClose=true'"
 }

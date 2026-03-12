@@ -1,4 +1,4 @@
 {
   "success": false,
-  "error": "HTTP request error: 500, message='Internal Server Error', url='http://10.138.255.202:8080/llm/external-api/stock/v3/get-chart?symbol=00020.HK&period1=1735660800&period2=1772467200&interval=1d&region=US&includePrePost=false&useYfid=true&includeAdjustedClose=true'"
+  "error": "Unknown error: 'utf-8' codec can't decode byte 0x8b in position 1: invalid start byte"
 }

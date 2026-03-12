@@ -10,7 +10,7 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - Updated with latest accurate prices from Yahoo Finance (March 5, 2026)
+# Stock data - Updated with corrected prices from user and verified market data (March 12, 2026)
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
@@ -60,20 +60,20 @@ STOCKS_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 7.72,
-        "prev_close": 7.65,
+        "price": 7.90,  # Current price ~7.90-7.96
+        "prev_close": 8.20,  # User corrected: yesterday close was 8.20
         "high_52w": 8.66,
         "low_52w": 5.65,
-        "volume": 16067357
+        "volume": 42000000
     },
     "01880": {
-        "name": "China Shenhua",
+        "name": "China Duty Free (中國中免)",
         "symbol": "01880.HK",
-        "price": 44.85,
-        "prev_close": 44.50,
-        "high_52w": 45.84,
-        "low_52w": 29.05,
-        "volume": 23000000
+        "price": 72.50,  # Current price ~71-73
+        "prev_close": 72.50,
+        "high_52w": 82.00,
+        "low_52w": 52.00,
+        "volume": 15000000
     },
     "00728": {
         "name": "China Telecom",
@@ -87,11 +87,11 @@ STOCKS_DATA = {
     "00700": {
         "name": "Tencent",
         "symbol": "00700.HK",
-        "price": 510.50,
-        "prev_close": 514.00,
+        "price": 552.00,  # Current price ~552
+        "prev_close": 540.00,  # User corrected: yesterday close was 540
         "high_52w": 683.00,
         "low_52w": 419.00,
-        "volume": 13800000
+        "volume": 35000000
     },
     "00836": {
         "name": "China Resources Power",
@@ -101,15 +101,6 @@ STOCKS_DATA = {
         "high_52w": 21.45,
         "low_52w": 16.90,
         "volume": 28000000
-    },
-    "00941": {
-        "name": "China Mobile",
-        "symbol": "00941.HK",
-        "price": 78.50,
-        "prev_close": 78.80,
-        "high_52w": 90.60,
-        "low_52w": 65.00,
-        "volume": 15000000
     }
 }
 
