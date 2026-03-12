@@ -1,0 +1,59 @@
+{
+  "analysis_date": "2026-03-12T11:48:02.554214",
+  "03690": {
+    "stock_code": "03690",
+    "current_price": 76.0,
+    "prev_close": 77.4,
+    "change_pct": -1.8087855297157693,
+    "high_52w": 183.5,
+    "low_52w": 74.5,
+    "from_high_pct": 58.58310626702997,
+    "from_low_pct": 2.013422818791946,
+    "avg_volume_52w": 54285992.03968254,
+    "current_volume": 15380000,
+    "volume_trend": "stable",
+    "w_bottom": false,
+    "m_top": false,
+    "moving_averages": {
+      "SMA_20": 80.45750000000001,
+      "SMA_50": 91.704,
+      "SMA_200": 107.766
+    },
+    "trend": "bearish",
+    "score": 75,
+    "recommendation": "Buy",
+    "signals": [
+      "距離52周低點僅 2.0% - 強支撐",
+      "風險回報比優異: 上漲空間 58.6% > 下跌風險 2.0%"
+    ]
+  },
+  "00728": {
+    "stock_code": "00728",
+    "current_price": 5.0,
+    "prev_close": 5.01,
+    "change_pct": -0.19960079840318934,
+    "high_52w": 6.4,
+    "low_52w": 4.88,
+    "from_high_pct": 21.875000000000007,
+    "from_low_pct": 2.4590163934426252,
+    "avg_volume_52w": 67223452.36904761,
+    "current_volume": 13450000,
+    "volume_trend": "stable",
+    "w_bottom": true,
+    "m_top": false,
+    "moving_averages": {
+      "SMA_20": 4.964,
+      "SMA_50": 5.1382,
+      "SMA_200": 5.5971
+    },
+    "trend": "bearish",
+    "score": 95,
+    "recommendation": "Buy",
+    "signals": [
+      "W-Bottom 形態: 價格接近低點 4.88",
+      "距離52周低點僅 2.5% - 強支撐",
+      "價格站上20日均線",
+      "風險回報比優異: 上漲空間 21.9% > 下跌風險 2.5%"
+    ]
+  }
+}
