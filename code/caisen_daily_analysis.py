@@ -33,11 +33,11 @@ STOCKS_DATA = {
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
-        "price": 75.95,
+        "price": 78.30,
         "prev_close": 76.70,
         "high_52w": 189.60,
         "low_52w": 75.35,
-        "volume": 18836697
+        "volume": 2568000000
     },
     "02318": {
         "name": "China Ping An",

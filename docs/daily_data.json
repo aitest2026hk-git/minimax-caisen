@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-03-16T15:23:32.909849",
+  "timestamp": "2026-03-16T15:27:04.316478",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
@@ -22,11 +22,11 @@
     "03690": {
       "name": "Meituan",
       "symbol": "03690.HK",
-      "price": 75.95,
+      "price": 78.3,
       "prev_close": 76.7,
       "high_52w": 189.6,
       "low_52w": 75.35,
-      "volume": 18836697
+      "volume": 2568000000
     },
     "02318": {
       "name": "China Ping An",
@@ -117,13 +117,14 @@
       ]
     },
     "03690": {
-      "trend": "bearish",
-      "price_momentum": -0.9778357235984355,
-      "distance_from_high": 59.94198312236286,
-      "distance_from_low": 0.7962840079628515,
-      "score": 75,
+      "trend": "bullish",
+      "price_momentum": 2.086049543676655,
+      "distance_from_high": 58.70253164556962,
+      "distance_from_low": 3.9150630391506347,
+      "score": 80,
       "recommendation": "Buy",
       "signals": [
+        "High volume activity",
         "Near 52w low - possible W-bottom",
         "Favorable risk/reward ratio"
       ]
