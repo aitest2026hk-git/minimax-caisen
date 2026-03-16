@@ -10,16 +10,16 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - Updated with corrected prices from user and verified market data (March 12, 2026)
+# Stock data - Updated with latest market prices from web search (March 16, 2026)
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 25583.65,
-        "prev_close": 25249.48,
+        "price": 25816.62,
+        "prev_close": 25465.60,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
-        "volume": 3023517543
+        "volume": 3000000000
     },
     "00354": {
         "name": "Chinasoft International",
@@ -33,11 +33,11 @@ STOCKS_DATA = {
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
-        "price": 76.65,
-        "prev_close": 75.40,
+        "price": 75.95,
+        "prev_close": 76.70,
         "high_52w": 189.60,
         "low_52w": 75.35,
-        "volume": 45030369
+        "volume": 18836697
     },
     "02318": {
         "name": "China Ping An",
@@ -60,8 +60,8 @@ STOCKS_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 7.90,  # Current price ~7.90-7.96
-        "prev_close": 8.20,  # User corrected: yesterday close was 8.20
+        "price": 8.39,
+        "prev_close": 8.44,
         "high_52w": 8.66,
         "low_52w": 5.65,
         "volume": 42000000
@@ -78,8 +78,8 @@ STOCKS_DATA = {
     "00728": {
         "name": "China Telecom",
         "symbol": "00728.HK",
-        "price": 4.97,
-        "prev_close": 4.96,
+        "price": 5.11,
+        "prev_close": 5.09,
         "high_52w": 6.49,
         "low_52w": 4.86,
         "volume": 26000000
