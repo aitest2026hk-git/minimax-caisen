@@ -15,11 +15,11 @@ STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 25816.62,
+        "price": 25827.00,
         "prev_close": 25465.60,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
-        "volume": 3000000000
+        "volume": 233400000000
     },
     "00354": {
         "name": "Chinasoft International",
