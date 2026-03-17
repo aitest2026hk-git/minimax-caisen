@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-03-16T15:29:41.708673",
+  "timestamp": "2026-03-17T09:00:53.927098",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
@@ -49,7 +49,7 @@
     "00916": {
       "name": "Longyuan Power",
       "symbol": "00916.HK",
-      "price": 8.39,
+      "price": 8.24,
       "prev_close": 8.44,
       "high_52w": 8.66,
       "low_52w": 5.65,
@@ -109,11 +109,13 @@
       "price_momentum": -1.1904761904761862,
       "distance_from_high": 40.629470672389125,
       "distance_from_low": 18.57142857142858,
-      "score": 65,
-      "recommendation": "Hold",
+      "score": 80,
+      "recommendation": "Buy",
       "signals": [
-        "High volume activity",
-        "Favorable risk/reward ratio"
+        "Moderate volume activity",
+        "Approaching key support level",
+        "Excellent risk/reward - upside 2x+ downside",
+        "Negative momentum"
       ]
     },
     "03690": {
@@ -121,12 +123,14 @@
       "price_momentum": 2.086049543676655,
       "distance_from_high": 58.70253164556962,
       "distance_from_low": 3.9150630391506347,
-      "score": 80,
+      "score": 125,
       "recommendation": "Buy",
       "signals": [
-        "High volume activity",
-        "Near 52w low - possible W-bottom",
-        "Favorable risk/reward ratio"
+        "Very high volume + upward - strong bullish confirmation",
+        "Near 52W low - W-bottom opportunity",
+        "Excellent risk/reward - upside 2x+ downside",
+        "W-bottom pattern - accumulation at lows",
+        "Positive momentum"
       ]
     },
     "02318": {
@@ -134,13 +138,13 @@
       "price_momentum": -1.0370370370370412,
       "distance_from_high": 10.575635876840703,
       "distance_from_low": 68.68686868686868,
-      "score": 55,
-      "recommendation": "Hold",
+      "score": 30,
+      "recommendation": "Sell",
       "signals": [
-        "Price above 30% from 52w low - potential uptrend",
-        "Near 52w high - monitor for reversal",
-        "High volume activity",
-        "Unfavorable risk/reward - downside exceeds upside"
+        "Moderate volume activity",
+        "Near 52W high - monitor for reversal",
+        "Poor risk/reward - downside significantly exceeds upside",
+        "Negative momentum"
       ]
     },
     "00020": {
@@ -148,28 +152,28 @@
       "price_momentum": -0.8695652173913052,
       "distance_from_high": 22.44897959183674,
       "distance_from_low": 83.87096774193546,
-      "score": 50,
-      "recommendation": "Watch",
+      "score": 25,
+      "recommendation": "Sell",
       "signals": [
-        "Price above 30% from 52w low - potential uptrend",
-        "High volume activity",
-        "Middle range - unclear direction",
-        "Unfavorable risk/reward - downside exceeds upside"
+        "High volume + downward - distribution possible",
+        "Poor risk/reward - downside significantly exceeds upside",
+        "Middle range - unclear direction"
       ]
     },
     "00916": {
       "trend": "bearish",
-      "price_momentum": -0.5924170616113618,
-      "distance_from_high": 3.117782909930711,
-      "distance_from_low": 48.49557522123894,
-      "score": 45,
-      "recommendation": "Watch",
+      "price_momentum": -2.3696682464454897,
+      "distance_from_high": 4.84988452655889,
+      "distance_from_low": 45.84070796460176,
+      "score": 15,
+      "recommendation": "Sell",
       "signals": [
-        "Price above 30% from 52w low - potential uptrend",
-        "Near 52w high - monitor for reversal",
-        "High volume activity",
-        "Near 52w high - possible M-top formation",
-        "Unfavorable risk/reward - downside exceeds upside"
+        "Moderate volume activity",
+        "Price above 30% from 52W low - healthy uptrend",
+        "At 52W high - exhaustion risk",
+        "Poor risk/reward - downside significantly exceeds upside",
+        "M-top pattern - exhaustion at highs",
+        "Negative momentum"
       ]
     },
     "01880": {
@@ -177,12 +181,13 @@
       "price_momentum": 0.0,
       "distance_from_high": 11.585365853658537,
       "distance_from_low": 39.42307692307692,
-      "score": 50,
-      "recommendation": "Watch",
+      "score": 35,
+      "recommendation": "Sell",
       "signals": [
-        "Price above 30% from 52w low - potential uptrend",
-        "Near 52w high - monitor for reversal",
-        "Unfavorable risk/reward - downside exceeds upside"
+        "Low volume - lack of conviction",
+        "Price above 30% from 52W low - healthy uptrend",
+        "Near 52W high - monitor for reversal",
+        "Poor risk/reward - downside significantly exceeds upside"
       ]
     },
     "00728": {
@@ -190,11 +195,12 @@
       "price_momentum": 0.3929273084479462,
       "distance_from_high": 21.263482280431433,
       "distance_from_low": 5.144032921810699,
-      "score": 75,
+      "score": 80,
       "recommendation": "Buy",
       "signals": [
-        "Near 52w low - possible W-bottom",
-        "Favorable risk/reward ratio"
+        "Low volume - lack of conviction",
+        "Near 52W low - W-bottom opportunity",
+        "Excellent risk/reward - upside 2x+ downside"
       ]
     },
     "00700": {
@@ -202,12 +208,13 @@
       "price_momentum": 2.2222222222222223,
       "distance_from_high": 19.1800878477306,
       "distance_from_low": 31.742243436754176,
-      "score": 50,
-      "recommendation": "Watch",
+      "score": 55,
+      "recommendation": "Hold",
       "signals": [
-        "Price above 30% from 52w low - potential uptrend",
-        "High volume activity",
-        "Unfavorable risk/reward - downside exceeds upside"
+        "Moderate volume activity",
+        "Price above 30% from 52W low - healthy uptrend",
+        "Poor risk/reward - downside significantly exceeds upside",
+        "Positive momentum"
       ]
     },
     "00836": {
@@ -215,10 +222,12 @@
       "price_momentum": -0.7936507936507862,
       "distance_from_high": 12.587412587412587,
       "distance_from_low": 10.946745562130186,
-      "score": 55,
-      "recommendation": "Hold",
+      "score": 50,
+      "recommendation": "Watch",
       "signals": [
-        "Near 52w high - monitor for reversal"
+        "Low volume - lack of conviction",
+        "Approaching key support level",
+        "Near 52W high - monitor for reversal"
       ]
     }
   }
