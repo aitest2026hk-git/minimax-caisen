@@ -60,7 +60,7 @@ STOCKS_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 8.39,
+        "price": 8.24,
         "prev_close": 8.44,
         "high_52w": 8.66,
         "low_52w": 5.65,
@@ -106,11 +106,19 @@ STOCKS_DATA = {
 
 
 def calculate_caisen_signals(stock_code, data):
-    """Apply Cai Sen technical analysis methodology"""
+    """Apply Cai Sen technical analysis methodology
+    Key factors (in order of importance):
+    1. Trading Volume - Critical for confirming trends
+    2. Price Position (52W high/low) - Key support/resistance
+    3. Risk/Reward Ratio - Upside vs downside potential
+    4. Pattern Recognition - M-top, W-bottom formations
+    5. Price Momentum - Daily price change
+    """
     price = data["price"]
     prev_close = data["prev_close"]
     high_52w = data["high_52w"]
     low_52w = data["low_52w"]
+    volume = data.get("volume", 0)
 
     # Calculate price change
     change = price - prev_close
@@ -120,66 +128,137 @@ def calculate_caisen_signals(stock_code, data):
     from_high_pct = ((high_52w - price) / high_52w) * 100
     from_low_pct = ((price - low_52w) / low_52w) * 100
 
-    # Cai Sen signals
-    signals = {
+    # Start with neutral score
+    score = 50
+    signals = []
+
+    # ========================================
+    # 1. TRADING VOLUME - MOST IMPORTANT
+    # ========================================
+    # Volume is critical in Cai Sen's methodology
+    # High volume confirms trend direction
+
+    if volume > 100000000:  # > 100M = very high volume
+        if change > 0:
+            signals.append("Very high volume + upward - strong bullish confirmation")
+            score += 20
+        else:
+            signals.append("Very high volume + downward - strong bearish signal")
+            score -= 15
+    elif volume > 50000000:  # > 50M = high volume
+        if change > 0:
+            signals.append("High volume + upward - bullish volume confirmation")
+            score += 15
+        else:
+            signals.append("High volume + downward - distribution possible")
+            score -= 10
+    elif volume > 30000000:  # > 30M = moderate volume
+        signals.append("Moderate volume activity")
+        score += 5
+    else:
+        signals.append("Low volume - lack of conviction")
+        score -= 5
+
+    # ========================================
+    # 2. PRICE POSITION (52W High/Low)
+    # ========================================
+    # Critical support/resistance levels
+
+    if from_low_pct < 10:  # Very close to 52W low
+        signals.append("Near 52W low - W-bottom opportunity")
+        score += 15
+    elif from_low_pct < 20:
+        signals.append("Approaching key support level")
+        score += 10
+    elif from_low_pct > 30 and from_low_pct < 50:
+        signals.append("Price above 30% from 52W low - healthy uptrend")
+        score += 10
+
+    if from_high_pct < 5:  # Very close to 52W high
+        signals.append("At 52W high - exhaustion risk")
+        score -= 15
+    elif from_high_pct < 10:
+        signals.append("Near 52W high - M-top formation risk")
+        score -= 10
+    elif from_high_pct < 15:
+        signals.append("Near 52W high - monitor for reversal")
+        score -= 5
+
+    # ========================================
+    # 3. RISK/REWARD RATIO
+    # ========================================
+    # Upside potential vs downside risk
+
+    upside = from_high_pct
+    downside = from_low_pct
+
+    if upside > downside * 2:
+        signals.append("Excellent risk/reward - upside 2x+ downside")
+        score += 20
+    elif upside > downside * 1.5:
+        signals.append("Favorable risk/reward ratio")
+        score += 10
+    elif downside > upside * 1.5:
+        signals.append("Poor risk/reward - downside significantly exceeds upside")
+        score -= 15
+    elif downside > upside:
+        signals.append("Negative risk/reward - downside exceeds upside")
+        score -= 10
+
+    # ========================================
+    # 4. PATTERN RECOGNITION
+    # ========================================
+    # M-top (double top) and W-bottom (double bottom)
+
+    if from_high_pct < 10 and from_low_pct > 40:
+        signals.append("M-top pattern - exhaustion at highs")
+        score -= 15
+    elif from_low_pct < 10 and from_high_pct > 30:
+        signals.append("W-bottom pattern - accumulation at lows")
+        score += 15
+    elif from_low_pct > 50 and from_high_pct > 20:
+        signals.append("Middle range - unclear direction")
+        score += 0
+
+    # ========================================
+    # 5. PRICE MOMENTUM
+    # ========================================
+    # Daily price change direction
+
+    if change_pct > 3:
+        signals.append("Strong momentum - >3% gain")
+        score += 10
+    elif change_pct > 1:
+        signals.append("Positive momentum")
+        score += 5
+    elif change_pct < -3:
+        signals.append("Strong negative momentum - >3% loss")
+        score -= 10
+    elif change_pct < -1:
+        signals.append("Negative momentum")
+        score -= 5
+
+    # ========================================
+    # DETERMINE RECOMMENDATION
+    # ========================================
+    if score >= 70:
+        recommendation = "Buy"
+    elif score >= 55:
+        recommendation = "Hold"
+    elif score >= 40:
+        recommendation = "Watch"
+    else:
+        recommendation = "Sell"
+
+    return {
         "trend": "bullish" if change > 0 else "bearish",
         "price_momentum": change_pct,
         "distance_from_high": from_high_pct,
         "distance_from_low": from_low_pct,
-        "score": 50,
-        "recommendation": "Hold",
-        "signals": []
+        "score": score,
+        "recommendation": recommendation,
+        "signals": signals
     }
-
-    # Golden Cross (simplified - would need MA data)
-    # For now, check if price is above typical moving average zone
-    if from_low_pct > 30:
-        signals["signals"].append("Price above 30% from 52w low - potential uptrend")
-        signals["score"] += 10
-
-    # Death Cross risk
-    if from_high_pct < 15:
-        signals["signals"].append("Near 52w high - monitor for reversal")
-        signals["score"] += 5
-
-    # Volume analysis (simplified)
-    if data.get("volume", 0) > 30000000:
-        signals["signals"].append("High volume activity")
-        signals["score"] += 5
-
-    # Pattern signals based on price position
-    if from_low_pct > 50 and from_high_pct > 20:
-        signals["signals"].append("Middle range - unclear direction")
-        signals["score"] += 0
-    elif from_high_pct < 10:
-        signals["signals"].append("Near 52w high - possible M-top formation")
-        signals["score"] -= 10
-    elif from_low_pct < 10:
-        signals["signals"].append("Near 52w low - possible W-bottom")
-        signals["score"] += 15
-
-    # Risk/Reward assessment
-    upside = from_high_pct
-    downside = from_low_pct
-
-    if upside > downside * 1.5:
-        signals["signals"].append("Favorable risk/reward ratio")
-        signals["score"] += 10
-    elif downside > upside:
-        signals["signals"].append("Unfavorable risk/reward - downside exceeds upside")
-        signals["score"] -= 15
-
-    # Determine recommendation based on score
-    if signals["score"] >= 70:
-        signals["recommendation"] = "Buy"
-    elif signals["score"] >= 55:
-        signals["recommendation"] = "Hold"
-    elif signals["score"] >= 40:
-        signals["recommendation"] = "Watch"
-    else:
-        signals["recommendation"] = "Sell"
-
-    return signals
 
 
 def analyze_hsi(data):
