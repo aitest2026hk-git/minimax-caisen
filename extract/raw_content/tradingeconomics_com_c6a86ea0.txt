@@ -1,0 +1,1130 @@
+# Source URL: https://tradingeconomics.com/hong-kong/stock-market
+# Content Length: 30876 characters
+# Extracted at: 2026-03-17 10:21:45
+#============================================================
+
+
+
+Hong Kong Stock Market Index (HK50) - Quote - Chart - Historical Data - News | Trading Economics
+
+
+
+
+
+
+
+[Calendar](/calendar)
+[News](/stream)
+[Markets](#)
+
+* [Commodities](/commodities)
+* [Indexes](/stocks)
+* [Shares](/shares)
+* [Currencies](/currencies)
+* [Crypto](/crypto)
+* [Bonds](/bonds)
+* [Earnings](/earnings)
+
+[Indicators](/indicators)
+[Countries](/countries)
+[Forecasts](#)
+
+* [Commodities](/forecast/commodity)
+* [Indexes](/forecast/stock-market)
+* [Currencies](/forecast/currency)
+* [Crypto](/forecast/crypto)
+* [Bonds](/forecast/government-bond-10y)
+* [Countries](/forecasts)
+* [Indicators](/indicators?g=forecast)
+
+
+
+
+
+
+
+
+
+##### **Members**
+
+
+
+[**DATA PLANS**  
+
+Download historical data for 20 million indicators using your browser.](/analytics/pricing.aspx?source=menu )
+[Subscription Plans](/analytics/pricing.aspx?source=menu)
+|
+[Features](/analytics/features.aspx?source=menu)
+
+
+
+[**API GATEWAY**  
+
+Direct access to our data from your apps using any programing language.](/api/)
+[Features](/api/?source=menu) |
+[Docs](https://docs.tradingeconomics.com/) |
+[Developer](https://developer.tradingeconomics.com/)
+
+
+
+[**Widgets**  
+
+Ready-to-use widgets to display real-time and historical market or economic data directly on your site.](https://widgets.tradingeconomics.com?utm_source=side-menu)
+[Learn More](https://tradingeconomics.com/api/widgets.aspx?utm_source=side-menu) |
+[Docs](https://widgets.tradingeconomics.com/getting-started?utm_source=side-menu)
+
+
+
+ [Already a user? **Login**](https://sso.tradingeconomics.com/sso/login?returnurl=https://tradingeconomics.com/hong-kong/stock-market)
+
+
+
+
+
+
+
+
+##### 
+
+
+
+[Calendar](/calendar)
+
+[News](/stream)
+
+Markets
+
+
+
+* [Commodities](/commodities)
+* [Indexes](/stocks)
+* [Shares](/shares)
+* [Currencies](/currencies)
+* [Crypto](/crypto)
+* [Bonds](/bonds)
+* [Earnings](/earnings)
+* [Holidays](/holidays)
+
+
+
+Countries
+
+
+* [United States](/united-states/indicators)
+* [United Kingdom](/united-kingdom/indicators)
+* [Euro Area](/euro-area/indicators)
+* [Australia](/australia/indicators)
+* [Canada](/canada/indicators)
+* [Japan](/japan/indicators)
+* [China](/china/indicators)
+* [Brazil](/brazil/indicators)
+* [Russia](/russia/indicators)
+* [India](/india/indicators)
+* [More Countries](/countries)
+
+
+
+Indicators
+
+
+
+* [Interest Rate](/country-list/interest-rate)
+* [Inflation Rate](/country-list/inflation-rate)
+* [Unemployment Rate](/country-list/unemployment-rate)
+* [GDP Growth](/country-list/gdp-growth-rate)
+* [GDP per Capita](/country-list/gdp-per-capita)
+* [Current Account](/country-list/current-account-to-gdp)
+* [Gold Reserves](/country-list/gold-reserves)
+* [Government Debt](/country-list/government-debt-to-gdp)
+* [Crude Oil Production](/country-list/crude-oil-production)
+* [Gasoline Prices](/country-list/gasoline-prices)
+* [Credit Rating](/country-list/rating)
+* [More Indicators](/indicators)
+
+
+
+Forecasts
+
+
+
+* [Markets & Indicators](/indicators?g=forecast)
+* [Countries](/forecasts)
+* [Countries](/forecasts)
+* [Indicators](/indicators?g=forecast)
+* [Commodities](/forecast/commodity)
+* [Indexes](/forecast/stock-market)
+* [Currencies](/forecast/currency)
+* [Crypto](/forecast/crypto)
+* [Bonds](/forecast/government-bond-10y)
+
+
+
+Solutions
+
+
+
+* [Data Subscriptions](/analytics/features.aspx)
+* [API Access](/api/)
+* [Widgets](/api/widgets.aspx?utm_source=mobile-sidemenu)
+* [Pricing](/analytics/pricing.aspx?source=nav)
+
+
+
+Apps
+
+
+
+* [App Store](https://itunes.apple.com/us/app/trading-economics/id1142178921?mt=8)
+* [Google Play](https://play.google.com/store/apps/details?id=com.tradingeconomics.calendar)
+* [Twitter](https://www.twitter.com/teconomics)
+
+
+
+About
+
+
+
+* [Customers](/api/customers.aspx)
+* [Investors](/investors.aspx)
+* [Careers](/careers.aspx)
+* [About us](/about-te.aspx)
+* [Contact](/contact.aspx)
+
+
+
+
+
+
+
+
+
+
+Hong Kong Stock Market Index (HK50)Quote - Chart - Historical Data - News
+=========================================================================
+
+
+
+
+
+
+* [Summary](#historical)
+* [Stats](#stats)
+* [Forecast](#forecast)
+* [Alerts](#alerts)
+
+
+The Hang Seng Index jumped 368 points, or 1.45%, to end at 25,834 on Monday, halting losses in the prior three sessions amid widespread gains across sectors. Sentiment strengthened after China’s activity data for the combined January–February 2026 beat forecasts, with industrial output, retail sales, and fixed investment all surprising to the upside. U.S. stock futures also traded notably higher ahead of the Fed’s policy meeting later this week. However, a third consecutive decline in mainland equities capped gains, amid speculation that a planned Trump–Xi Jinping meeting could be delayed as Washington pressed Beijing to help reopen the Strait of Hormuz. Separately, China’s statistics bureau cautioned that external pressures, geopolitical risks, and domestic structural challenges remain elevated. Among standout movers were Knowledge Atlas (14.0%), Mixue Group (6.4%), Akeso Inc. (6.0%), Xiaomi Corp. (5.3%), Orient Overseas (4.2%), and Meituan (3.0%).
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Hong Kong's main stock market index, the HK50, rose to 26222 points on March 17, 2026, gaining 1.50% from the previous session. Over the past month, the index has declined 0.72%, though it remains 5.99% higher than a year ago, according to trading on a contract for difference (CFD) that tracks this benchmark index from Hong Kong. Historically, the Hong Kong Stock Market Index (HK50) reached an all time high of 33484.08 in January of 2018. Hong Kong Stock Market Index (HK50) - data, forecasts, historical chart - was last updated on March 17 of 2026.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+### Hong Kong's main stock market index, the HK50, rose to 26222 points on March 17, 2026, gaining 1.50% from the previous session. Over the past month, the index has declined 0.72%, though it remains 5.99% higher than a year ago, according to trading on a contract for difference (CFD) that tracks this benchmark index from Hong Kong. The Hong Kong Stock Market Index (HK50) is expected to trade at 25277.52 points by the end of this quarter, according to Trading Economics global macro models and analysts expectations. Looking forward, we estimate it to trade at 21709.42 in 12 months time.
+
+
+
+
+
+
+
+
+  
+
+  
+
+| Indexes | Price |  |  | Day | Month | Year | Date |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [HK50](/hong-kong/stock-market) | 26,215.00 |  | 380.98 | 1.47% | -0.75% | 5.96% | Mar/17 |
+| [SHANGHAI](/china/stock-market) | 4,101.97 |  | 17.18 | 0.42% | -0.38% | 19.60% | Mar/17 |
+| [CSI 300](/shsz300:ind) | 4,713.31 |  | 41.75 | 0.89% | 0.12% | 17.61% | Mar/17 |
+| [SHANGHAI 50](/sse50:ind) | 2,994.35 |  | 40.26 | 1.36% | -1.54% | 9.29% | Mar/17 |
+| [CH50](/xin9:ind) | 15,132.24 |  | 211.65 | 1.42% | 2.49% | 10.86% | Mar/17 |
+
+
+
+  
+
+| Components | Price |  |  | Day | Year | MCap | Date |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Tencent Holdings](/700:hk) | 560.00 |  | 1.50 | 0.27% | 6.77% | 734.3B | Mar/17 |
+| [HSBC Holdings](/5:hk) | 126.00 |  | 1.70 | 1.37% | 41.49% | 316.28B | Mar/17 |
+| [China Construction Bank](/939:hk) | 8.08 |  | 0.03 | 0.37% | 16.09% | 243.4B | Mar/17 |
+| [China Mobile](/941:hk) | 80.65 |  | 0.55 | 0.69% | -5.12% | 227.22B | Mar/17 |
+| [Xiaomi](/xmgp:hk) | 36.44 |  | 1.24 | 3.52% | -36.79% | 116.15B | Mar/17 |
+| [AIA](/1299:hk) | 84.40 |  | 1.00 | 1.20% | 35.69% | 115.37B | Mar/17 |
+| [CNOOC](/883:hk) | 28.82 |  | -0.62 | -2.11% | 57.31% | 113.33B | Mar/17 |
+| [Meituan](/3690:hk) | 81.65 |  | 3.35 | 4.28% | -53.95% | 76.22B | Mar/17 |
+| [Hong Kong Exchanges](/388:hk) | 412.20 |  | 6.00 | 1.48% | 12.75% | 67.89B | Mar/17 |
+| [Ping An Insurance](/2318:hk) | 63.75 |  | 1.50 | 2.41% | 25.25% | 64.74B | Mar/17 |
+
+
+
+
+  
+
+  
+
+
+  
+  
+
+| Related | Last | Previous | Unit | Reference |
+| --- | --- | --- | --- | --- |
+| [Hong Kong Inflation Rate](/hong-kong/inflation-cpi) | 1.10 | 1.40 | percent | Jan 2026 |
+| [Hong Kong Interest Rate](/hong-kong/interest-rate) | 4.00 | 4.00 | percent | Feb 2026 |
+| [Hong Kong Unemployment Rate](/hong-kong/unemployment-rate) | 3.90 | 3.80 | percent | Jan 2026 |
+
+
+
+
+  
+
+
+Hong Kong Stock Market Index (HK50)
+The HK50 tracks the performance of around 50 largest companies listed in the Stock Exchange of Hong Kong. It is a free floating, capitalization-weighted index with a base value of 100 as of June 30, 1964. This index is primarily derived from over-the-counter trading and contracts for difference indexes (CFDs).
+
+|  | Actual | Previous | Highest | Lowest | Dates | Unit | Frequency |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | 26222.00 | 25834.02 | 33484.08 | -1.00 | 1964 - 2026 | points | Daily |  |
+
+
+  
+
+
+Market Data Coverage: [Hong Kong](/hong-kong/stocks)
+
+  
+
+
+News Stream
+**[Hang Seng Snaps Losing Streak on Strong China Data](/hong-kong/stock-market/news/533628)**
+The Hang Seng Index jumped 368 points, or 1.45%, to end at 25,834 on Monday, halting losses in the prior three sessions amid widespread gains across sectors. Sentiment strengthened after China’s activity data for the combined January–February 2026 beat forecasts, with industrial output, retail sales, and fixed investment all surprising to the upside. U.S. stock futures also traded notably higher ahead of the Fed’s policy meeting later this week. However, a third consecutive decline in mainland equities capped gains, amid speculation that a planned Trump–Xi Jinping meeting could be delayed as Washington pressed Beijing to help reopen the Strait of Hormuz. Separately, China’s statistics bureau cautioned that external pressures, geopolitical risks, and domestic structural challenges remain elevated. Among standout movers were Knowledge Atlas (14.0%), Mixue Group (6.4%), Akeso Inc. (6.0%), Xiaomi Corp. (5.3%), Orient Overseas (4.2%), and Meituan (3.0%).
+2026-03-16  
+
+
+**[Hong Kong Shares Kick Off Week Higher](/hong-kong/stock-market/news/533519)**
+Hong Kong stocks rose 62 points, or 0.3%, to 25,529 in early Monday trading, snapping a three-session losing streak as gains spread across most sectors. Sentiment improved alongside firmer U.S. stock futures, while reports that senior U.S. and Chinese officials met in Paris to discuss potential agreements on agriculture, critical minerals, and broader trade issues added optimism ahead of President Trump’s expected visit to Beijing later this month. Investors also welcomed Chinese activity data showing industrial output and retail sales both beating forecasts in the first two months of 2026. However, February's jobless rate climbed to a six-month high of 5.3%, pointing to lingering labor-market weakness. Gains were further capped by ongoing Middle East hostilities that have kept oil prices elevated and complicated the global inflation outlook. Notable movers included Knowledge Atlas (9.8%), Pop Mart Intl. (4.6%), Meituan (3.5%), Xiaomi Corp. (2.3%), and China Resources Land (2.0%).
+2026-03-16  
+
+
+**[Hang Seng Stumbles Into Third Weekly Decline](/hong-kong/stock-market/news/533196)**
+The Hang Seng retreated 251 points, or 1.0%, to close at 25,466 on Friday, extending losses for a third straight session as selling pressure spread across sectors. The index also logged its third consecutive weekly decline, down 1.1%. Sentiment was dampened by a notable drop in U.S. stock futures as the Middle East conflict neared the two-week mark with no resolution in sight. Tensions escalated after Tehran threatened disruption in the Strait of Hormuz, keeping crude prices elevated and fueling inflation concerns. Mainland equities also weakened as traders awaited China’s February credit lending data and key activity indicators, including retail sales, for signals on domestic momentum. Still, losses were capped by reports that U.S. Treasury Secretary Bessent will meet He Lifeng in France on March 15–16, ahead of a planned Trump–Xi summit in Beijing in late March. Major decliners included Zijin Gold Intl. (-8.0%), Minimax Group (-6.6%), Knowledge Atlas (-4.1%), and AIA Group (-3.1%).
+2026-03-13  
+
+
+
+
+
+  
+
+
+Related
+[Hang Seng Snaps Losing Streak on Strong China Data](/hong-kong/stock-market)
+[Hong Kong Manufacturing Growth at 4-Year High](/hong-kong/industrial-production)
+[Hong Kong Forex Reserves Highest Since 2022](/hong-kong/foreign-exchange-reserves)
+[Hong Kong Retail Sales Growth at 5-Month Low](/hong-kong/retail-sales-annual)
+[Hong Kong Private Sector Growth at Nearly 3-Year High](/hong-kong/manufacturing-pmi)
+[Hong Kong Imports Growth Strongest Since 2010](/hong-kong/imports-yoy)
+[Hong Kong Exports Hit New Record High](/hong-kong/exports-yoy)
+[Hong Kong Trade Deficit Swings to Deficit](/hong-kong/balance-of-trade)
+[Hong Kong Exchanges earnings above expectations at 3.43 HKD](/388:hk:eps)
+[Hong Kong Inflation Eases in January](/hong-kong/inflation-cpi)
+  
+
+
+
+
+
+Latest
+[Heating Oil Prices Rebound](/commodity/heating-oil)
+[Yen Slips Despite Verbal Interventions](/japan/currency)
+[Aussie Dollar Holds Firm Ahead of RBA Decision](/australia/currency)
+[Dollar Steadies After Sharp Drop](/united-states/currency)
+[Gasoline Resumes Rally](/commodity/gasoline)
+[South Korean Shares Rally on Cooling Oil Prices](/south-korea/stock-market)
+[Singapore NODX Grows the Least in 6 Months](/singapore/domestic-exports-of-non-oil-nodx-pctyoy)
+[Gold Hovers Near 1-Month Lows](/commodity/gold)
+[Japanese Shares Rise as Oil Retreats](/japan/stock-market)
+[Australian Shares Snap 3-Session Decline](/australia/stock-market)
+  
+
+
+
+
+
+
+
+
+  
+
+
+* [Commodity](#Commodity)
+* [Index](#Index)
+* [Stocks](#Share)
+* [Forex](#FX)
+* [Crypto](#Crypto)
+* [Bond](#Bond)
+
+|  | Actual | Chg | %Chg |
+| --- | --- | --- | --- |
+| [Crude Oil](/commodity/crude-oil) | 96.063 | 2.56 | 2.74% |
+| [Brent](/commodity/brent-crude-oil) | 103.007 | 2.80 | 2.79% |
+| [Natural gas](/commodity/natural-gas) | 3.0343 | 0.01 | 0.37% |
+| [Gasoline](/commodity/gasoline) | 3.0726 | 0.07 | 2.41% |
+| [Heating Oil](/commodity/heating-oil) | 3.9817 | 0.14 | 3.76% |
+| [Gold](/commodity/gold) | 5020.68 | 13.83 | 0.28% |
+| [Silver](/commodity/silver) | 81.205 | 0.46 | 0.56% |
+| [Copper](/commodity/copper) | 5.8015 | 0.01 | 0.19% |
+| [Soybeans](/commodity/soybeans) | 1164.30 | 9.05 | 0.78% |
+| [Wheat](/commodity/wheat) | 606.52 | 9.27 | 1.55% |
+| [Coal](/commodity/coal) | 135.00 | 2.30 | -1.68% |
+| [Steel](/commodity/steel) | 3147.00 | 3.00 | 0.10% |
+| [TTF Gas](/commodity/eu-natural-gas) | 50.89 | 0.77 | 1.54% |
+| [Lumber](/commodity/lumber) | 603.00 | 3.00 | 0.50% |
+| [Iron Ore CNY](/commodity/iron-ore-cny) | 807.00 | 2.00 | -0.25% |
+| [More](/commodities) | [Add to your site](javascript:void(0);) |
+| --- | --- |
+
+
+
+|  | Actual | Chg | %Chg |
+| --- | --- | --- | --- |
+| [EURUSD](/euro-area/currency) | 1.14921 | 0.0013 | -0.11% |
+| [GBPUSD](/united-kingdom/currency) | 1.33065 | 0.0014 | -0.10% |
+| [AUDUSD](/australia/currency) | 0.70844 | 0.0013 | 0.18% |
+| [NZDUSD](/new-zealand/currency) | 0.58527 | 0.0009 | -0.16% |
+| [USDJPY](/japan/currency) | 159.417 | 0.3360 | 0.21% |
+| [USDCNY](/china/currency) | 6.88478 | 0.0041 | -0.06% |
+| [USDCHF](/switzerland/currency) | 0.78895 | 0.0011 | 0.14% |
+| [USDCAD](/canada/currency) | 1.36834 | 0.0003 | -0.02% |
+| [USDMXN](/mexico/currency) | 17.6904 | 0.0067 | 0.04% |
+| [USDINR](/india/currency) | 92.3210 | 0.0630 | 0.07% |
+| [USDBRL](/brazil/currency) | 5.23400 | 0.0024 | 0.05% |
+| [USDRUB](/russia/currency) | 81.5100 | 1.4100 | 1.76% |
+| [USDKRW](/south-korea/currency) | 1491.87 | 2.2200 | 0.15% |
+| [DXY](/united-states/currency) | 99.928 | 0.1296 | 0.13% |
+| [USDTRY](/turkey/currency) | 44.1933 | 0.0101 | 0.02% |
+| [More](/currencies) | [Add to your site](javascript:void(0);) |
+| --- | --- |
+
+
+|  | Actual | Chg | %Chg |  |
+| --- | --- | --- | --- | --- |
+| [US500](/united-states/stock-market) | 6687.33 | 12 | -0.18% |  |
+| [US30](/indu:ind) | 46921 | 25 | -0.05% |  |
+| [US100](/us100:ind) | 24623 | 33 | -0.13% |  |
+| [JP225](/japan/stock-market) | 53963 | 212 | 0.39% |  |
+| [GB100](/united-kingdom/stock-market) | 10318 | 57 | 0.55% |  |
+| [DE40](/germany/stock-market) | 23587 | 23 | 0.10% |  |
+| [FR40](/france/stock-market) | 7936 | 24 | 0.31% |  |
+| [IT40](/italy/stock-market) | 44348 | 31 | 0.07% |  |
+| [ES35](/spain/stock-market) | 17089 | 30 | 0.18% |  |
+| [ASX200](/australia/stock-market) | 8555 | 29 | -0.33% |  |
+| [SHANGHAI](/china/stock-market) | 4102 | 17 | 0.42% |  |
+| [SENSEX](/india/stock-market) | 75503 | 939 | 1.26% |  |
+| [TSX](/canada/stock-market) | 32877 | 335 | 1.03% |  |
+| [MOEX](/russia/stock-market) | 2854 | 18 | -0.63% |  |
+| [IBOVESPA](/brazil/stock-market) | 179875 | 2,222 | 1.25% |  |
+| [More](/stocks) | [Add to your site](javascript:void(0);) |
+| --- | --- |
+
+
+|  | Actual | Chg | %Chg |
+| --- | --- | --- | --- |
+| [Apple](/aapl:us) | 252.82 | 2.70 | 1.08% |
+| [Tesla](/tsla:us) | 395.56 | 4.36 | 1.11% |
+| [Microsoft](/msft:us) | 399.95 | 4.40 | 1.11% |
+| [Amazon](/amzn:us) | 211.74 | 4.07 | 1.96% |
+| [Meta](/fb:us) | 627.45 | 13.74 | 2.24% |
+| [Nvidia](/nvda:us) | 183.22 | 2.97 | 1.65% |
+| [Visa](/v:us) | 310.11 | 2.97 | 0.97% |
+| [JPMorgan](/jpm:us) | 286.16 | 2.72 | 0.96% |
+| [Oracle](/orcl:us) | 155.97 | 0.86 | 0.55% |
+| [J&J](/jnj:us) | 243.19 | 1.67 | 0.69% |
+| [P&G](/pg:us) | 152.12 | 1.47 | 0.98% |
+| [Exxon Mobil](/xom:us) | 157.23 | 1.11 | 0.71% |
+| [Alphabet](/goog:us) | 305.57 | 3.29 | 1.09% |
+| [Goldman Sachs](/gs:us) | 794.60 | 12.39 | 1.58% |
+| [Caterpillar](/cat:us) | 699.78 | 5.79 | 0.83% |
+| [More](/stocks) | [Add to your site](javascript:void(0);) |
+| --- | --- |
+
+
+
+|  | Actual | Chg | %Chg |
+| --- | --- | --- | --- |
+| [United States](/united-states/government-bond-yield) | 4.2380 | 0.014 | 0.01% |
+| [United Kingdom](/united-kingdom/government-bond-yield) | 4.7120 | 0.059 | -0.06% |
+| [Japan](/japan/government-bond-yield) | 2.2780 | 0.002 | 0.00% |
+| [Australia](/australia/government-bond-yield) | 4.9570 | 0.001 | 0.00% |
+| [Germany](/germany/government-bond-yield) | 2.9488 | 0.028 | -0.03% |
+| [Brazil](/brazil/government-bond-yield) | 14.1100 | 0.085 | 0.09% |
+| [Russia](/russia/government-bond-yield) | 14.1700 | 0.040 | 0.04% |
+| [India](/india/government-bond-yield) | 6.7090 | 0.026 | 0.03% |
+| [Canada](/canada/government-bond-yield) | 3.4350 | 0.073 | -0.07% |
+| [Italy](/italy/government-bond-yield) | 3.7273 | 0.074 | -0.07% |
+| [France](/france/government-bond-yield) | 3.6156 | 0.054 | -0.05% |
+| [South Africa](/south-africa/government-bond-yield) | 8.9550 | 0.025 | 0.03% |
+| [China](/china/government-bond-yield) | 1.8350 | 0.004 | 0.00% |
+| [Switzerland](/switzerland/government-bond-yield) | 0.3670 | 0.026 | -0.03% |
+| [Chile](/chile/government-bond-yield) | 5.4600 | 0.040 | 0.04% |
+| [More](/bonds) | [Add to your site](javascript:void(0);) |
+| --- | --- |
+
+
+
+|  | Actual | Chg | %Chg |
+| --- | --- | --- | --- |
+| [Bitcoin](/btcusd:cur) | 75187 | 318 | 0.42% |
+| [Ether](/ethusd:cur) | 2346.85 | 5.0822 | -0.22% |
+| [Binance](/bnbusd:cur) | 681.7 | 1.6400 | 0.24% |
+| [Cardano](/adausd:cur) | 0.29077 | 0.0003 | 0.10% |
+| [Solana](/solusd:cur) | 95.1200 | 1.1383 | -1.18% |
+| [Ripple](/xrpusd:cur) | 1.57293 | 0.0293 | 1.90% |
+| [Polkadot](/dotusd:cur) | 1.62 | 0.0204 | -1.24% |
+| [Avalanche](/avxusd:cur) | 10.46 | 0.0266 | -0.25% |
+| [Polygon](/mtcusd:cur) | 0.10 | 0.0000 | 0.00% |
+| [Cosmos](/atmusd:cur) | 1.97 | 0.0080 | -0.41% |
+| [Dai](/daiusd:cur) | 0.99993 | 0.0001 | -0.01% |
+| [Litecoin](/ltcusd:cur) | 58.680 | 0.0500 | -0.09% |
+| [Uniswap](/uniusd:cur) | 4.13 | 0.0202 | -0.49% |
+| [Algorand](/algusd:cur) | 0.10 | 0.0003 | -0.29% |
+| [Bitcoin Cash](/bchusd:cur) | 477.01 | 1.8100 | -0.38% |
+| [More](/crypto) | [Add to your site](javascript:void(0);) |
+| --- | --- |
+
+
+
+
+
+Hong Kong
+
+United States
+United Kingdom
+Euro area
+China
+Afghanistan
+Albania
+Algeria
+Andorra
+Angola
+Antigua and Barbuda
+Argentina
+Armenia
+Aruba
+Australia
+Austria
+Azerbaijan
+Bahamas
+Bahrain
+Bangladesh
+Barbados
+Belarus
+Belgium
+Belize
+Benin
+Bermuda
+Bhutan
+Bolivia
+Bosnia
+Botswana
+Brazil
+Brunei
+Bulgaria
+Burkina Faso
+Burundi
+Cambodia
+Cameroon
+Canada
+Cape Verde
+Cayman Islands
+Central African Republic
+Chad
+Channel Islands
+Chile
+China
+Colombia
+Comoros
+Congo
+Costa Rica
+Cote d Ivoire
+Croatia
+Cuba
+Cyprus
+Czech Republic
+Denmark
+Djibouti
+Dominica
+Dominican Republic
+East Asia and Pacific
+East Timor
+Ecuador
+Egypt
+El Salvador
+Equatorial Guinea
+Eritrea
+Estonia
+Ethiopia
+Euro area
+European Union
+Europe and Central Asia
+Faeroe Islands
+Fiji
+Finland
+France
+French Polynesia
+Gabon
+Gambia
+Georgia
+Germany
+Ghana
+Greece
+Greenland
+Grenada
+Guam
+Guatemala
+Guinea
+Guinea Bissau
+Guyana
+Haiti
+Honduras
+Hong Kong
+Hungary
+Iceland
+India
+Indonesia
+Iran
+Iraq
+Ireland
+Isle of Man
+Israel
+Italy
+Ivory Coast
+Jamaica
+Japan
+Jordan
+Kazakhstan
+Kenya
+Kiribati
+Kosovo
+Kuwait
+Kyrgyzstan
+Laos
+Latvia
+Lebanon
+Lesotho
+Liberia
+Libya
+Liechtenstein
+Lithuania
+Luxembourg
+Macau
+Macedonia
+Madagascar
+Malawi
+Malaysia
+Maldives
+Mali
+Malta
+Marshall Islands
+Mauritania
+Mauritius
+Mayotte
+Mexico
+Micronesia
+Moldova
+Monaco
+Mongolia
+Montenegro
+Morocco
+Mozambique
+Myanmar
+Namibia
+Nepal
+Netherlands
+Netherlands Antilles
+New Caledonia
+New Zealand
+Nicaragua
+Niger
+Nigeria
+North Korea
+Norway
+Oman
+Pakistan
+Palau
+Panama
+Palestine
+Papua New Guinea
+Paraguay
+Peru
+Philippines
+Poland
+Portugal
+Puerto Rico
+Qatar
+Republic of the Congo
+Romania
+Russia
+Rwanda
+Samoa
+Sao Tome and Principe
+Saudi Arabia
+Senegal
+Serbia
+Seychelles
+Sierra Leone
+Singapore
+Slovakia
+Slovenia
+Solomon Islands
+Somalia
+South Africa
+South Asia
+South Korea
+South Sudan
+Spain
+Sri Lanka
+Sudan
+Suriname
+Swaziland
+Sweden
+Switzerland
+Syria
+Taiwan
+Tajikistan
+Tanzania
+Thailand
+Timor Leste
+Togo
+Tonga
+Trinidad and Tobago
+Tunisia
+Turkey
+Turkmenistan
+Uganda
+Ukraine
+United Arab Emirates
+United Kingdom
+United States
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Virgin Islands
+Yemen
+Zambia
+Zimbabwe
+
+
+[Calendar](/hong-kong/calendar)
+[Forecast](/hong-kong/forecast)
+[Indicators](/hong-kong/indicators)
+[News](/hong-kong/news)
+
+
+Markets
+-------
+
+[Currency](/hong-kong/currency)  
+
+[Government Bond 10Y](/hong-kong/government-bond-yield)  
+
+[Stock Market](/hong-kong/stock-market)  
+
+
+
+
+GDP
+---
+
+[Full Year GDP Growth](/hong-kong/full-year-gdp-growth)  
+
+[GDP](/hong-kong/gdp)  
+
+[GDP Constant Prices](/hong-kong/gdp-constant-prices)  
+
+[GDP from Agriculture](/hong-kong/gdp-from-agriculture)  
+
+[GDP from Construction](/hong-kong/gdp-from-construction)  
+
+[GDP from Manufacturing](/hong-kong/gdp-from-manufacturing)  
+
+[GDP from Public Administration](/hong-kong/gdp-from-public-administration)  
+
+[GDP from Services](/hong-kong/gdp-from-services)  
+
+[GDP from Transport](/hong-kong/gdp-from-transport)  
+
+[GDP from Utilities](/hong-kong/gdp-from-utilities)  
+
+[GDP Growth Rate](/hong-kong/gdp-growth)  
+
+[GDP Growth Rate YoY](/hong-kong/gdp-growth-annual)  
+
+[GDP per Capita](/hong-kong/gdp-per-capita)  
+
+[GDP per Capita PPP](/hong-kong/gdp-per-capita-ppp)  
+
+[Gross Fixed Capital Formation](/hong-kong/gross-fixed-capital-formation)  
+
+[Gross National Product](/hong-kong/gross-national-product)  
+
+
+
+
+Labour
+------
+
+[Employed Persons](/hong-kong/employed-persons)  
+
+[Job Vacancies](/hong-kong/job-vacancies)  
+
+[Labor Force Participation Rate](/hong-kong/labor-force-participation-rate)  
+
+[Minimum Wages](/hong-kong/minimum-wages)  
+
+[Population](/hong-kong/population)  
+
+[Productivity](/hong-kong/productivity)  
+
+[Retirement Age Men](/hong-kong/retirement-age-men)  
+
+[Retirement Age Women](/hong-kong/retirement-age-women)  
+
+[Unemployed Persons](/hong-kong/unemployed-persons)  
+
+[Unemployment Rate](/hong-kong/unemployment-rate)  
+
+[Wages](/hong-kong/wages)  
+
+[Wages in Manufacturing](/hong-kong/wages-in-manufacturing)  
+
+[Youth Unemployment Rate](/hong-kong/youth-unemployment-rate)  
+
+
+
+
+Prices
+------
+
+[Consumer Price Index CPI](/hong-kong/consumer-price-index-cpi)  
+
+[CPI Transportation](/hong-kong/cpi-transportation)  
+
+[Export Prices](/hong-kong/export-prices)  
+
+[Food Inflation](/hong-kong/food-inflation)  
+
+[GDP Deflator](/hong-kong/gdp-deflator)  
+
+[Import Prices](/hong-kong/import-prices)  
+
+[Inflation Rate MoM](/hong-kong/inflation-rate-mom)  
+
+[Inflation Rate YoY](/hong-kong/inflation-cpi)  
+
+[Producer Prices](/hong-kong/producer-prices)  
+
+[Producer Prices Change](/hong-kong/producer-prices-change)  
+
+
+
+
+Money
+-----
+
+[Banks Balance Sheet](/hong-kong/banks-balance-sheet)  
+
+[Foreign Exchange Reserves](/hong-kong/foreign-exchange-reserves)  
+
+[Interbank Rate](/hong-kong/interbank-rate)  
+
+[Interest Rate](/hong-kong/interest-rate)  
+
+[Loans to Private Sector](/hong-kong/loans-to-private-sector)  
+
+[Money Supply M0](/hong-kong/money-supply-m0)  
+
+[Money Supply M1](/hong-kong/money-supply-m1)  
+
+[Money Supply M2](/hong-kong/money-supply-m2)  
+
+[Money Supply M3](/hong-kong/money-supply-m3)  
+
+
+
+
+Trade
+-----
+
+[Balance of Trade](/hong-kong/balance-of-trade)  
+
+[Capital Flows](/hong-kong/capital-flows)  
+
+[Current Account](/hong-kong/current-account)  
+
+[Current Account to GDP](/hong-kong/current-account-to-gdp)  
+
+[Exports](/hong-kong/exports)  
+
+[Exports by Category](/hong-kong/exports-by-category)  
+
+[Exports by Country](/hong-kong/exports-by-country)  
+
+[Exports YoY](/hong-kong/exports-yoy)  
+
+[External Debt](/hong-kong/external-debt)  
+
+[Foreign Direct Investment](/hong-kong/foreign-direct-investment)  
+
+[Gold Reserves](/hong-kong/gold-reserves)  
+
+[Imports](/hong-kong/imports)  
+
+[Imports by Category](/hong-kong/imports-by-category)  
+
+[Imports by Country](/hong-kong/imports-by-country)  
+
+[Imports YoY](/hong-kong/imports-yoy)  
+
+[Terms of Trade](/hong-kong/terms-of-trade)  
+
+[Tourist Arrivals](/hong-kong/tourist-arrivals)  
+
+
+
+
+Government
+----------
+
+[Corruption Index](/hong-kong/corruption-index)  
+
+[Corruption Rank](/hong-kong/corruption-rank)  
+
+[Credit Rating](/hong-kong/rating)  
+
+[Fiscal Expenditure](/hong-kong/fiscal-expenditure)  
+
+[Government Budget](/hong-kong/government-budget)  
+
+[Government Budget Value](/hong-kong/government-budget-value)  
+
+[Government Debt to GDP](/hong-kong/government-debt-to-gdp)  
+
+[Government Revenues](/hong-kong/government-revenues)  
+
+[Government Spending](/hong-kong/government-spending)  
+
+[Holidays](/hong-kong/holidays)  
+
+
+
+
+Business
+--------
+
+[Bankruptcies](/hong-kong/bankruptcies)  
+
+[Business Confidence](/hong-kong/business-confidence)  
+
+[Car Registrations](/hong-kong/car-registrations)  
+
+[Changes in Inventories](/hong-kong/changes-in-inventories)  
+
+[Industrial Production YoY](/hong-kong/industrial-production)  
+
+
+
+
+Consumer
+--------
+
+[Bank Lending Rate](/hong-kong/bank-lending-rate)  
+
+[Consumer Spending](/hong-kong/consumer-spending)  
+
+[Gasoline Prices](/hong-kong/gasoline-prices)  
+
+[Households Debt to GDP](/hong-kong/households-debt-to-gdp)  
+
+[Personal Savings](/hong-kong/personal-savings)  
+
+[Retail Sales MoM](/hong-kong/retail-sales)  
+
+[Retail Sales YoY](/hong-kong/retail-sales-annual)  
+
+
+
+
+Housing
+-------
+
+[Home Ownership Rate](/hong-kong/home-ownership-rate)  
+
+[House Price Index MoM](/hong-kong/house-price-index-mom)  
+
+[Housing Index](/hong-kong/housing-index)  
+
+[Residential Property Prices](/hong-kong/residential-property-prices)  
+
+
+
+
+Taxes
+-----
+
+[Corporate Tax Rate](/hong-kong/corporate-tax-rate)  
+
+[Personal Income Tax Rate](/hong-kong/personal-income-tax-rate)  
+
+[Withholding Tax Rate](/hong-kong/withholding-tax-rate)  
+
+
+
+
+Climate
+-------
+
+[Temperature](/hong-kong/temperature)  
+
+
+
+
+
+More Indicators
+
+[National Statistics](/hong-kong/indicators)  
+
+[World Bank](/hong-kong/indicators-wb-data.html)  
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+  
+   
+
+Indicators
+[Homepage](../)  
+
+[Countries](../countries)  
+
+[Indicators](../indicators)  
+
+[Calendar](../calendar)  
+
+[Forecasts](../forecasts)  
+
+[Ratings](../country-list/rating)
+
+Solutions
+[Data Subscriptions](/analytics/features.aspx?source=footer)  
+
+[API Access](/api/?source=footer)  
+
+[Excel Add-In](/analytics/excel.aspx)  
+
+[Developer Account](https://developer.tradingeconomics.com/)  
+
+[Documentation](https://docs.tradingeconomics.com/)  
+
+[Pricing](/analytics/pricing.aspx?source=footer)  
+
+  
+
+
+About Us
+[Customers](../api/customers.aspx)  
+
+[Careers](../careers.aspx)  
+
+[Investors](../investors.aspx)  
+
+[Advertisers](../advertise.aspx)  
+
+[About us](../about-te.aspx)  
+
+[Privacy](../privacy-policy.aspx)
+
+[![]()](https://itunes.apple.com/us/app/trading-economics/id1142178921?mt=8)
+[![]()](https://play.google.com/store/apps/details?id=com.tradingeconomics.calendar)
+
+
+
+  
+
+[English](https://tradingeconomics.com)  
+
+[Español](https://es.tradingeconomics.com/hong-kong/stock-market)  
+
+[Português](https://pt.tradingeconomics.com/hong-kong/stock-market)  
+
+[Français](https://fr.tradingeconomics.com/hong-kong/stock-market)  
+
+
+[Deutsch](https://de.tradingeconomics.com/hong-kong/stock-market)  
+
+[Italiano](https://it.tradingeconomics.com/hong-kong/stock-market)  
+
+[Polski](https://pl.tradingeconomics.com/hong-kong/stock-market)  
+
+[Indonesian](https://id.tradingeconomics.com/hong-kong/stock-market)  
+
+
+[Русский](https://ru.tradingeconomics.com/hong-kong/stock-market)  
+
+[Türkçe](https://tr.tradingeconomics.com/hong-kong/stock-market)  
+
+[Farsi](https://fa.tradingeconomics.com/hong-kong/stock-market)  
+
+[العربية](https://ar.tradingeconomics.com/hong-kong/stock-market)  
+
+
+[简体中文](https://zh.tradingeconomics.com/hong-kong/stock-market)  
+
+[日本語](https://jp.tradingeconomics.com/hong-kong/stock-market)  
+
+[한국어](https://ko.tradingeconomics.com/hong-kong/stock-market)  
+
+
+
+
+  
+
+  
+
+Copyright ©2026 TRADING ECONOMICS  
+
+All Rights Reserved  
+
+
+  
+
+  
+
+
+
+
+
+
+
+﻿
+
+
+×
+
+
+

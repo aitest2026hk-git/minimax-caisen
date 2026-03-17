@@ -15,8 +15,8 @@ STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 25827.00,
-        "prev_close": 25465.60,
+        "price": 26215.00,
+        "prev_close": 25834.02,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
         "volume": 233400000000
@@ -33,11 +33,11 @@ STOCKS_DATA = {
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
-        "price": 78.30,
-        "prev_close": 76.70,
-        "high_52w": 189.60,
-        "low_52w": 75.35,
-        "volume": 2568000000
+        "price": 81.55,
+        "prev_close": 78.30,
+        "high_52w": 181.80,
+        "low_52w": 73.60,
+        "volume": 16388016
     },
     "02318": {
         "name": "China Ping An",
@@ -60,11 +60,11 @@ STOCKS_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 8.24,
-        "prev_close": 8.44,
+        "price": 8.22,
+        "prev_close": 8.24,
         "high_52w": 8.66,
         "low_52w": 5.65,
-        "volume": 42000000
+        "volume": 10160000
     },
     "01880": {
         "name": "China Duty Free (中國中免)",
@@ -78,11 +78,11 @@ STOCKS_DATA = {
     "00728": {
         "name": "China Telecom",
         "symbol": "00728.HK",
-        "price": 5.11,
-        "prev_close": 5.09,
+        "price": 5.13,
+        "prev_close": 5.10,
         "high_52w": 6.49,
         "low_52w": 4.86,
-        "volume": 26000000
+        "volume": 5178000
     },
     "00700": {
         "name": "Tencent",
