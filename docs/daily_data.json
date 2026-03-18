@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-03-17T10:22:42.423143",
+  "timestamp": "2026-03-18T09:00:26.282400",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
       "symbol": "^HSI",
-      "price": 26215.0,
+      "price": 26202.0,
       "prev_close": 25834.02,
       "high_52w": 28056.1,
       "low_52w": 19260.21,
@@ -26,7 +26,7 @@
       "prev_close": 78.3,
       "high_52w": 181.8,
       "low_52w": 73.6,
-      "volume": 16388016
+      "volume": 16933076
     },
     "02318": {
       "name": "China Ping An",
