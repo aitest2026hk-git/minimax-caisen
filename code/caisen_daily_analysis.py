@@ -10,16 +10,16 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - Updated with latest market prices from web search (March 16, 2026)
+# Stock data - From investing.com (March 18, 2026)
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 26202.00,
-        "prev_close": 25834.02,
+        "price": 26025.42,
+        "prev_close": 25868.54,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
-        "volume": 233400000000
+        "volume": 2536005146
     },
     "00354": {
         "name": "Chinasoft International",
@@ -33,9 +33,9 @@ STOCKS_DATA = {
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
-        "price": 81.55,
-        "prev_close": 78.30,
-        "high_52w": 181.80,
+        "price": 80.30,
+        "prev_close": 80.00,
+        "high_52w": 176.60,
         "low_52w": 73.60,
         "volume": 16933076
     },
@@ -60,11 +60,11 @@ STOCKS_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 8.22,
-        "prev_close": 8.24,
+        "price": 8.03,
+        "prev_close": 7.94,
         "high_52w": 8.66,
         "low_52w": 5.65,
-        "volume": 10160000
+        "volume": 29310000
     },
     "01880": {
         "name": "China Duty Free (中國中免)",
@@ -79,10 +79,10 @@ STOCKS_DATA = {
         "name": "China Telecom",
         "symbol": "00728.HK",
         "price": 5.13,
-        "prev_close": 5.10,
+        "prev_close": 5.14,
         "high_52w": 6.49,
         "low_52w": 4.86,
-        "volume": 5178000
+        "volume": 36920000
     },
     "00700": {
         "name": "Tencent",

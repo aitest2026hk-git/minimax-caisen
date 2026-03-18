@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-03-18T14:56:17.937510",
+  "timestamp": "2026-03-18T17:34:44.521278",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
       "symbol": "^HSI",
-      "price": 26202.0,
-      "prev_close": 25834.02,
+      "price": 26025.42,
+      "prev_close": 25868.54,
       "high_52w": 28056.1,
       "low_52w": 19260.21,
-      "volume": 233400000000
+      "volume": 2536005146
     },
     "00354": {
       "name": "Chinasoft International",
@@ -22,9 +22,9 @@
     "03690": {
       "name": "Meituan",
       "symbol": "03690.HK",
-      "price": 81.55,
-      "prev_close": 78.3,
-      "high_52w": 181.8,
+      "price": 80.3,
+      "prev_close": 80.0,
+      "high_52w": 176.6,
       "low_52w": 73.6,
       "volume": 16933076
     },
@@ -49,11 +49,11 @@
     "00916": {
       "name": "Longyuan Power",
       "symbol": "00916.HK",
-      "price": 8.22,
-      "prev_close": 8.24,
+      "price": 8.03,
+      "prev_close": 7.94,
       "high_52w": 8.66,
       "low_52w": 5.65,
-      "volume": 10160000
+      "volume": 29310000
     },
     "01880": {
       "name": "China Duty Free (中國中免)",
@@ -68,10 +68,10 @@
       "name": "China Telecom",
       "symbol": "00728.HK",
       "price": 5.13,
-      "prev_close": 5.1,
+      "prev_close": 5.14,
       "high_52w": 6.49,
       "low_52w": 4.86,
-      "volume": 5178000
+      "volume": 36920000
     },
     "00700": {
       "name": "Tencent",
@@ -120,16 +120,16 @@
     },
     "03690": {
       "trend": "bullish",
-      "price_momentum": 4.150702426564496,
-      "distance_from_high": 55.14301430143015,
-      "distance_from_low": 10.801630434782613,
-      "score": 85,
+      "price_momentum": 0.37499999999999645,
+      "distance_from_high": 54.53001132502832,
+      "distance_from_low": 9.103260869565222,
+      "score": 95,
       "recommendation": "Buy",
       "signals": [
         "Low volume - lack of conviction",
-        "Approaching key support level",
+        "Near 52W low - W-bottom opportunity",
         "Excellent risk/reward - upside 2x+ downside",
-        "Strong momentum - >3% gain"
+        "W-bottom pattern - accumulation at lows"
       ]
     },
     "02318": {
@@ -160,18 +160,19 @@
       ]
     },
     "00916": {
-      "trend": "bearish",
-      "price_momentum": -0.24271844660193656,
-      "distance_from_high": 5.080831408775976,
-      "distance_from_low": 45.48672566371682,
-      "score": 15,
+      "trend": "bullish",
+      "price_momentum": 1.1335012594458307,
+      "distance_from_high": 7.274826789838346,
+      "distance_from_low": 42.12389380530971,
+      "score": 20,
       "recommendation": "Sell",
       "signals": [
         "Low volume - lack of conviction",
         "Price above 30% from 52W low - healthy uptrend",
         "Near 52W high - M-top formation risk",
         "Poor risk/reward - downside significantly exceeds upside",
-        "M-top pattern - exhaustion at highs"
+        "M-top pattern - exhaustion at highs",
+        "Positive momentum"
       ]
     },
     "01880": {
@@ -189,14 +190,14 @@
       ]
     },
     "00728": {
-      "trend": "bullish",
-      "price_momentum": 0.588235294117652,
+      "trend": "bearish",
+      "price_momentum": -0.19455252918287524,
       "distance_from_high": 20.95531587057011,
       "distance_from_low": 5.5555555555555465,
-      "score": 80,
+      "score": 90,
       "recommendation": "Buy",
       "signals": [
-        "Low volume - lack of conviction",
+        "Moderate volume activity",
         "Near 52W low - W-bottom opportunity",
         "Excellent risk/reward - upside 2x+ downside"
       ]
