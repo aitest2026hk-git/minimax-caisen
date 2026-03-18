@@ -1,6 +1,6 @@
 # Source URL: https://www.cnbc.com/quotes/3690-HK
 # Content Length: 13326 characters
-# Extracted at: 2026-03-17 10:21:20
+# Extracted at: 2026-03-17 10:24:20
 #============================================================
 
 
@@ -111,7 +111,7 @@ Search quotes, news & videos
 Meituan 3690-HK:Hong Kong Stock Exchange
 ========================================
 
-EXPORT ![]()WATCHLIST+\*Data is delayed | Exchange | HKDLast | 10:06 AM CTT81.55![]()+3.25 (+4.15%)Volume16,388,01652 week range73.60 - 181.80![]()
+EXPORT ![]()WATCHLIST+\*Data is delayed | Exchange | HKDLast | 10:09 AM CTT81.55![]()+3.25 (+4.15%)Volume16,933,07652 week range73.60 - 181.80![]()
 
 * Open78.45
 * Day High81.70
@@ -203,7 +203,7 @@ SummaryNewsProfile
 Content From Our Affiliates
 ---------------------------
 
-* [Meituan Sets March 26 Board Meeting to Approve 2025 Annual Results](https://www.tipranks.com/news/company-announcements/meituan-sets-march-26-board-meeting-to-approve-2025-annual-results)17 Hours AgoTipRanks
+* [Meituan Sets March 26 Board Meeting to Approve 2025 Annual Results](https://www.tipranks.com/news/company-announcements/meituan-sets-march-26-board-meeting-to-approve-2025-annual-results)18 Hours AgoTipRanks
 * [CGS International downgrades Meituan (MPNGF) to a Hold](https://www.tipranks.com/news/blurbs/cgs-international-downgrades-meituan-mpngf-to-a-hold-blurbs-news)February 24, 2026TipRanks
 * [Meituan (MPNGF) Gets a Buy from Guohai Securities](https://www.tipranks.com/news/blurbs/meituan-mpngf-gets-a-buy-from-guohai-securities-blurbs-news)February 23, 2026TipRanks
 * [Analysts Offer Insights on Consumer Cyclical Companies: O-I Glass (OI), Amer Sports, Inc. (AS) and Meituan (OtherMPNGF)](https://www.tipranks.com/news/blurbs/analysts-offer-insights-on-consumer-cyclical-companies-o-i-glass-oi-amer-sports-inc-as-and-meituan-othermpngf-blurbs)February 16, 2026TipRanks

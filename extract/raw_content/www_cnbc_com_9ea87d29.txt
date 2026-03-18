@@ -1,6 +1,6 @@
 # Source URL: https://www.cnbc.com/quotes/728-HK
 # Content Length: 9260 characters
-# Extracted at: 2026-03-17 10:21:19
+# Extracted at: 2026-03-17 10:24:19
 #============================================================
 
 
@@ -111,7 +111,7 @@ Search quotes, news & videos
 China Telecom Corp Ltd 728-HK:Hong Kong Stock Exchange
 ======================================================
 
-EXPORT ![]()WATCHLIST+\*Data is delayed | Exchange | HKDLast | 10:05 AM CTT5.13![]()+0.03 (+0.59%)Volume5,178,00052 week range4.86 - 6.49![]()
+EXPORT ![]()WATCHLIST+\*Data is delayed | Exchange | HKDLast | 10:09 AM CTT5.13![]()+0.03 (+0.59%)Volume5,768,00052 week range4.86 - 6.49![]()
 
 * Open5.09
 * Day High5.14

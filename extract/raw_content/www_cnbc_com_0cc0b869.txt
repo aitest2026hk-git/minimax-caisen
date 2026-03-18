@@ -1,6 +1,6 @@
 # Source URL: https://www.cnbc.com/quotes/916-HK
 # Content Length: 9183 characters
-# Extracted at: 2026-03-17 10:21:19
+# Extracted at: 2026-03-17 10:24:19
 #============================================================
 
 
@@ -111,7 +111,7 @@ Search quotes, news & videos
 China Longyuan Power Group Corp Ltd 916-HK:Hong Kong Stock Exchange
 ===================================================================
 
-EXPORT ![]()WATCHLIST+\*Data is delayed | Exchange | HKDLast | 10:05 AM CTT8.22![]()-0.02 (-0.24%)Volume10,160,00052 week range5.65 - 8.66![]()
+EXPORT ![]()WATCHLIST+\*Data is delayed | Exchange | HKDLast | 10:09 AM CTT8.19![]()-0.05 (-0.61%)Volume10,373,00052 week range5.65 - 8.66![]()
 
 * Open8.24
 * Day High8.29
@@ -132,11 +132,11 @@ ALL CNBCINVESTING CLUBPRO
 Key Stats
 ---------
 
-* Market Cap68.718B
+* Market Cap68.467B
 * Shares Out8.36B
 * 10 Day Average Volume41.64M
 * Dividend0.23
-* Dividend Yield2.85%
+* Dividend Yield2.86%
 * Beta0.62
 Show Ratios / Profitability & Events
 
@@ -158,16 +158,16 @@ SummaryNewsProfile
 * 52 Week High Date10/14/25
 * 52 Week Low5.65
 * 52 Week Low Date04/09/25
-* Market Cap68.718B
+* Market Cap68.467B
 * Shares Out8.36B
 * 10 Day Average Volume41.64M
 * Dividend0.23
-* Dividend Yield2.85%
+* Dividend Yield2.86%
 * Beta0.62
 ### RATIOS/PROFITABILITY
 
 * EPS (TTM)0.70
-* P/E (TTM)11.73
+* P/E (TTM)11.68
 * Fwd P/E (NTM)-
 * EBITDA (TTM)34.812B
 * ROE (TTM)-

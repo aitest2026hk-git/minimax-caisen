@@ -15,7 +15,7 @@ STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 26215.00,
+        "price": 26202.00,
         "prev_close": 25834.02,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
@@ -37,7 +37,7 @@ STOCKS_DATA = {
         "prev_close": 78.30,
         "high_52w": 181.80,
         "low_52w": 73.60,
-        "volume": 16388016
+        "volume": 16933076
     },
     "02318": {
         "name": "China Ping An",
