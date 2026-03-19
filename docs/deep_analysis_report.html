@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cai Sen Deep Technical Analysis - 24 Months</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .header h1 {
+            font-size: 32px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .header .subtitle {
+            font-size: 16px;
+            color: #94a3b8;
+        }
+
+        .methodology-box {
+            background: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .methodology-box h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .methodology-box p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .stock-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .stock-card {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 25px;
+            border-left: 5px solid;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .stock-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .stock-card.strong-buy { border-left-color: #059669; }
+        .stock-card.buy { border-left-color: #22c55e; }
+        .stock-card.hold { border-left-color: #f59e0b; }
+        .stock-card.watch { border-left-color: #64748b; }
+        .stock-card.sell { border-left-color: #ef4444; }
+
+        .stock-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .stock-code {
+            font-size: 22px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .stock-name {
+            font-size: 13px;
+            color: #94a3b8;
+        }
+
+        .stock-price {
+            text-align: right;
+        }
+
+        .stock-price .price {
+            font-size: 28px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .recommendation-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .recommendation-badge.strong-buy { background: rgba(5, 150, 105, 0.2); color: #059669; }
+        .recommendation-badge.buy { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
+        .recommendation-badge.hold { background: rgba(245, 158, 11, 0.2); color: #f59e0b; }
+        .recommendation-badge.watch { background: rgba(100, 116, 139, 0.2); color: #94a3b8; }
+        .recommendation-badge.sell { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .metric-box {
+            background: rgba(255,255,255,0.05);
+            padding: 10px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .metric-box .value {
+            font-size: 16px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .metric-box .label {
+            font-size: 11px;
+            color: #64748b;
+        }
+
+        .trend-indicator {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin: 10px 0;
+        }
+
+        .trend-indicator .trend-name {
+            font-size: 14px;
+            color: #94a3b8;
+        }
+
+        .trend-indicator .trend-value {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .trend-indicator .trend-value.bullish { color: #22c55e; }
+        .trend-indicator .trend-value.bearish { color: #ef4444; }
+        .trend-indicator .trend-value.neutral { color: #f59e0b; }
+
+        .signals-list {
+            margin-top: 15px;
+        }
+
+        .signal-item {
+            font-size: 12px;
+            color: #94a3b8;
+            padding: 6px 0;
+            border-bottom: 1px solid rgba(100, 116, 139, 0.2);
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .signal-item:last-child { border-bottom: none; }
+        .signal-item::before { content: "•"; color: #38bdf8; }
+
+        .patterns-section {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(100, 116, 139, 0.3);
+        }
+
+        .pattern-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            margin: 3px;
+        }
+
+        .pattern-badge.bullish { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
+        .pattern-badge.bearish { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+
+        .score-bar {
+            height: 10px;
+            background: #0f172a;
+            border-radius: 5px;
+            margin: 15px 0 5px;
+            overflow: hidden;
+        }
+
+        .score-fill {
+            height: 100%;
+            border-radius: 5px;
+            transition: width 0.5s;
+        }
+
+        .score-fill.high { background: linear-gradient(90deg, #22c55e, #10b981); }
+        .score-fill.medium { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+        .score-fill.low { background: linear-gradient(90deg, #ef4444, #dc2626); }
+
+        .score-label {
+            font-size: 12px;
+            color: #64748b;
+            text-align: right;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            color: #64748b;
+            font-size: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .stock-grid { grid-template-columns: 1fr; }
+            .header h1 { font-size: 24px; }
+            .metrics-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Cai Sen Deep Technical Analysis</h1>
+            <div class="subtitle">蔡森深度技術分析 | 24 Months Historical Data | Analysis Date: 2026-03-19</div>
+        </div>
+
+        <div class="methodology-box">
+            <h3>Analysis Methodology (分析 methodology)</h3>
+            <p>
+                <strong>Cai Sen Technical Analysis</strong> combines 24-month historical data with key indicators:
+                <br>• <strong>Trend Detection:</strong> 6-month and 12-month trend analysis
+                <br>• <strong>Moving Averages:</strong> MA6 and MA12 crossover signals
+                <br>• <strong>Support/Resistance:</strong> 24-month high/low with local levels
+                <br>• <strong>Pattern Recognition:</strong> M-Top, W-Bottom, Head & Shoulders detection
+                <br>• <strong>Volume Analysis:</strong> Volume expansion/contraction trends
+                <br>• <strong>Risk/Reward:</strong> Distance from support vs resistance levels
+            </p>
+        </div>
+
+        <div class="stock-card strong-buy">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">03690</div>
+                    <div class="stock-name">Meituan</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$80.30</div>
+                </div>
+            </div>
+
+            <span class="recommendation-badge strong-buy">Strong Buy</span>
+
+            <div class="score-bar">
+                <div class="score-fill high" style="width: 85%"></div>
+            </div>
+            <div class="score-label">Score: 85%</div>
+
+            <div class="trend-indicator">
+                <span class="trend-name">6M Trend:</span>
+                <span class="trend-value bearish">Strong Downtrend (-21.3%)</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">$73.60</div>
+                    <div class="label">24M Support</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">$217.00</div>
+                    <div class="label">24M Resistance</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">9.1%</div>
+                    <div class="label">From Support</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">63.0%</div>
+                    <div class="label">From Resistance</div>
+                </div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">$94.33</div>
+                    <div class="label">MA6 (-14.9%)</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">$107.36</div>
+                    <div class="label">MA12</div>
+                </div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">12.2%</div>
+                    <div class="label">Volatility</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">Volume Contracting</div>
+                    <div class="label">Volume Trend</div>
+                </div>
+            </div>
+<div class="signals-list"><div class="signal-item">Near 24M support (9.1%) - Potential bounce</div><div class="signal-item">Price below MA6 < MA12 - Bearish alignment</div><div class="signal-item">At 9.1% from 24M low - Strong support zone</div><div class="signal-item">Excellent R/R: Upside 63.0% vs Downside 9.1%</div><div class="signal-item">Low volatility: 12.2% - Stable</div></div></div>
+        <div class="stock-card watch">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00916</div>
+                    <div class="stock-name">Longyuan Power</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$8.03</div>
+                </div>
+            </div>
+
+            <span class="recommendation-badge watch">Watch</span>
+
+            <div class="score-bar">
+                <div class="score-fill low" style="width: 35%"></div>
+            </div>
+            <div class="score-label">Score: 35%</div>
+
+            <div class="trend-indicator">
+                <span class="trend-name">6M Trend:</span>
+                <span class="trend-value bullish">Strong Uptrend (+11.5%)</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">$5.12</div>
+                    <div class="label">24M Support</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">$8.66</div>
+                    <div class="label">24M Resistance</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">56.8%</div>
+                    <div class="label">From Support</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">7.3%</div>
+                    <div class="label">From Resistance</div>
+                </div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">$7.24</div>
+                    <div class="label">MA6 (+10.9%)</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">$7.11</div>
+                    <div class="label">MA12</div>
+                </div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">10.3%</div>
+                    <div class="label">Volatility</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">Volume Contracting</div>
+                    <div class="label">Volume Trend</div>
+                </div>
+            </div>
+<div class="patterns-section"><span style="font-size: 12px; color: #64748b;">Patterns: </span><span class="pattern-badge bearish">Potential M-Top (Double Top) Formation</span><span class="pattern-badge bearish">Potential Head & Shoulders Pattern</span></div><div class="signals-list"><div class="signal-item">Strong Uptrend: 11.5% in 6 months</div><div class="signal-item">Price above MA6 > MA12 - Strong bullish alignment</div><div class="signal-item">At 7.3% from 24M high - Resistance nearby</div><div class="signal-item">Poor R/R: More downside (56.8%) than upside (7.3%)</div><div class="signal-item">Potential M-Top (Double Top) Formation - Bearish signal</div><div class="signal-item">Potential Head & Shoulders Pattern - Potential reversal</div></div></div>
+        <div class="stock-card sell">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">00728</div>
+                    <div class="stock-name">China Telecom</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$5.13</div>
+                </div>
+            </div>
+
+            <span class="recommendation-badge sell">Sell</span>
+
+            <div class="score-bar">
+                <div class="score-fill low" style="width: 25%"></div>
+            </div>
+            <div class="score-label">Score: 25%</div>
+
+            <div class="trend-indicator">
+                <span class="trend-name">6M Trend:</span>
+                <span class="trend-value bearish">Downtrend (-6.2%)</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">$4.08</div>
+                    <div class="label">24M Support</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">$6.98</div>
+                    <div class="label">24M Resistance</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">25.7%</div>
+                    <div class="label">From Support</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">26.5%</div>
+                    <div class="label">From Resistance</div>
+                </div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">$5.38</div>
+                    <div class="label">MA6 (-4.7%)</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">$5.53</div>
+                    <div class="label">MA12</div>
+                </div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">7.1%</div>
+                    <div class="label">Volatility</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">Volume Contracting</div>
+                    <div class="label">Volume Trend</div>
+                </div>
+            </div>
+<div class="patterns-section"><span style="font-size: 12px; color: #64748b;">Patterns: </span><span class="pattern-badge bearish">Potential Head & Shoulders Pattern</span></div><div class="signals-list"><div class="signal-item">Price below MA6 < MA12 - Bearish alignment</div><div class="signal-item">Potential Head & Shoulders Pattern - Potential reversal</div><div class="signal-item">Low volatility: 7.1% - Stable</div></div></div>
+        <div class="stock-card sell">
+            <div class="stock-header">
+                <div>
+                    <div class="stock-code">HSI</div>
+                    <div class="stock-name">Hang Seng Index</div>
+                </div>
+                <div class="stock-price">
+                    <div class="price">$26025.42</div>
+                </div>
+            </div>
+
+            <span class="recommendation-badge sell">Sell</span>
+
+            <div class="score-bar">
+                <div class="score-fill low" style="width: 20%"></div>
+            </div>
+            <div class="score-label">Score: 20%</div>
+
+            <div class="trend-indicator">
+                <span class="trend-name">6M Trend:</span>
+                <span class="trend-value bullish">Sideways (+0.5%)</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">$16044.45</div>
+                    <div class="label">24M Support</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">$28056.10</div>
+                    <div class="label">24M Resistance</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">62.2%</div>
+                    <div class="label">From Support</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">7.2%</div>
+                    <div class="label">From Resistance</div>
+                </div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">$26239.86</div>
+                    <div class="label">MA6 (-0.8%)</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">$25302.26</div>
+                    <div class="label">MA12</div>
+                </div>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-box">
+                    <div class="value">5.4%</div>
+                    <div class="label">Volatility</div>
+                </div>
+                <div class="metric-box">
+                    <div class="value">Volume Contracting</div>
+                    <div class="label">Volume Trend</div>
+                </div>
+            </div>
+<div class="patterns-section"><span style="font-size: 12px; color: #64748b;">Patterns: </span><span class="pattern-badge bullish">Higher High Pattern - Bullish Structure</span><span class="pattern-badge bearish">Potential Head & Shoulders Pattern</span></div><div class="signals-list"><div class="signal-item">Price below MA6 - Short-term bearish</div><div class="signal-item">At 7.2% from 24M high - Resistance nearby</div><div class="signal-item">Poor R/R: More downside (62.2%) than upside (7.2%)</div><div class="signal-item">Higher High Pattern - Bullish Structure</div><div class="signal-item">Potential Head & Shoulders Pattern - Potential reversal</div><div class="signal-item">Low volatility: 5.4% - Stable</div></div></div>
+        <div class="footer">
+            <p>本報告採用蔡森技術分析四大核心原則與十二大形態</p>
+            <p>Data Source: Yahoo Finance (24 months monthly data) | Generated: 2026-03-19 17:03</p>
+        </div>
+    </div>
+</body>
+</html>

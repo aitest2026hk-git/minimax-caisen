@@ -1,0 +1,117 @@
+{
+  "timestamp": "2026-03-19T17:03:16.211966",
+  "analysis": {
+    "03690": {
+      "trend": "Strong Downtrend",
+      "long_term_trend": "Strong Downtrend",
+      "trend_pct": -21.27450980392157,
+      "long_term_trend_pct": -38.37298541826555,
+      "ma_6": 94.325,
+      "ma_12": 107.3625,
+      "support": 73.6,
+      "resistance": 217.0,
+      "local_support": 112.4875,
+      "local_resistance": 158.72,
+      "volatility": 12.19077744234242,
+      "volume_trend": "Volume Contracting",
+      "patterns": [],
+      "score": 85,
+      "recommendation": "Strong Buy",
+      "signals": [
+        "Near 24M support (9.1%) - Potential bounce",
+        "Price below MA6 < MA12 - Bearish alignment",
+        "At 9.1% from 24M low - Strong support zone",
+        "Excellent R/R: Upside 63.0% vs Downside 9.1%",
+        "Low volatility: 12.2% - Stable"
+      ],
+      "distance_from_high": 62.99539170506912,
+      "distance_from_low": 9.103260869565222
+    },
+    "00916": {
+      "trend": "Strong Uptrend",
+      "long_term_trend": "Strong Uptrend",
+      "trend_pct": 11.527777777777766,
+      "long_term_trend_pct": 30.78175895765472,
+      "ma_6": 7.238333333333333,
+      "ma_12": 7.105833333333333,
+      "support": 5.12,
+      "resistance": 8.66,
+      "local_support": 5.928333333333334,
+      "local_resistance": 7.840000000000001,
+      "volatility": 10.268890634728079,
+      "volume_trend": "Volume Contracting",
+      "patterns": [
+        "Potential M-Top (Double Top) Formation",
+        "Potential Head & Shoulders Pattern"
+      ],
+      "score": 35,
+      "recommendation": "Watch",
+      "signals": [
+        "Strong Uptrend: 11.5% in 6 months",
+        "Price above MA6 > MA12 - Strong bullish alignment",
+        "At 7.3% from 24M high - Resistance nearby",
+        "Poor R/R: More downside (56.8%) than upside (7.3%)",
+        "Potential M-Top (Double Top) Formation - Bearish signal",
+        "Potential Head & Shoulders Pattern - Potential reversal"
+      ],
+      "distance_from_high": 7.274826789838346,
+      "distance_from_low": 56.835937499999986
+    },
+    "00728": {
+      "trend": "Downtrend",
+      "long_term_trend": "Downtrend",
+      "trend_pct": -6.215722120658133,
+      "long_term_trend_pct": -3.9325842696629207,
+      "ma_6": 5.383333333333333,
+      "ma_12": 5.53,
+      "support": 4.08,
+      "resistance": 6.98,
+      "local_support": 4.855,
+      "local_resistance": 5.933333333333334,
+      "volatility": 7.102601758465403,
+      "volume_trend": "Volume Contracting",
+      "patterns": [
+        "Potential Head & Shoulders Pattern"
+      ],
+      "score": 25,
+      "recommendation": "Sell",
+      "signals": [
+        "Price below MA6 < MA12 - Bearish alignment",
+        "Potential Head & Shoulders Pattern - Potential reversal",
+        "Low volatility: 7.1% - Stable"
+      ],
+      "distance_from_high": 26.50429799426935,
+      "distance_from_low": 25.735294117647058
+    },
+    "HSI": {
+      "trend": "Sideways",
+      "long_term_trend": "Strong Uptrend",
+      "trend_pct": 0.4584537174817925,
+      "long_term_trend_pct": 17.65874406234162,
+      "ma_6": 26239.858333333334,
+      "ma_12": 25302.26,
+      "support": 16044.45,
+      "resistance": 28056.1,
+      "local_support": 19702.816,
+      "local_resistance": 24652.038,
+      "volatility": 5.4109364736084,
+      "volume_trend": "Volume Contracting",
+      "patterns": [
+        "Higher High Pattern - Bullish Structure",
+        "Potential Head & Shoulders Pattern"
+      ],
+      "score": 20,
+      "recommendation": "Sell",
+      "signals": [
+        "Price below MA6 - Short-term bearish",
+        "At 7.2% from 24M high - Resistance nearby",
+        "Poor R/R: More downside (62.2%) than upside (7.2%)",
+        "Higher High Pattern - Bullish Structure",
+        "Potential Head & Shoulders Pattern - Potential reversal",
+        "Low volatility: 5.4% - Stable"
+      ],
+      "distance_from_high": 7.237926867953851,
+      "distance_from_low": 62.208240232603785
+    }
+  }
+}
