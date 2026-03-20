@@ -55,12 +55,12 @@ STOCKS_DATA = {
     "00020": {
         "name": "SenseTime",
         "symbol": "00020.HK",
-        "price": 2.15,
-        "prev_close": 2.20,
+        "price": 2.01,
+        "prev_close": 2.03,
         "high_52w": 2.94,
         "low_52w": 1.24,
-        "volume": 45000000,
-        "data_source": "Yahoo Finance"
+        "volume": 146854055,
+        "data_source": "CNBC"
     },
     "00916": {
         "name": "Longyuan Power",
@@ -75,12 +75,12 @@ STOCKS_DATA = {
     "01880": {
         "name": "China Duty Free",
         "symbol": "01880.HK",
-        "price": 68.50,
-        "prev_close": 69.00,
-        "high_52w": 82.00,
+        "price": 70.00,
+        "prev_close": 71.30,
+        "high_52w": 107.00,
         "low_52w": 52.00,
-        "volume": 12000000,
-        "data_source": "Yahoo Finance"
+        "volume": 116380000,
+        "data_source": "CNBC/AASTOCKS"
     },
     "00728": {
         "name": "China Telecom",

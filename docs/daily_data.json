@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-03-20T12:17:22.844889",
+  "timestamp": "2026-03-20T12:52:49.413903",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
@@ -44,12 +44,12 @@
     "00020": {
       "name": "SenseTime",
       "symbol": "00020.HK",
-      "price": 2.15,
-      "prev_close": 2.2,
+      "price": 2.01,
+      "prev_close": 2.03,
       "high_52w": 2.94,
       "low_52w": 1.24,
-      "volume": 45000000,
-      "data_source": "Yahoo Finance"
+      "volume": 146854055,
+      "data_source": "CNBC"
     },
     "00916": {
       "name": "Longyuan Power",
@@ -64,12 +64,12 @@
     "01880": {
       "name": "China Duty Free",
       "symbol": "01880.HK",
-      "price": 68.5,
-      "prev_close": 69.0,
-      "high_52w": 82.0,
+      "price": 70.0,
+      "prev_close": 71.3,
+      "high_52w": 107.0,
       "low_52w": 52.0,
-      "volume": 12000000,
-      "data_source": "Yahoo Finance"
+      "volume": 116380000,
+      "data_source": "CNBC/AASTOCKS"
     },
     "00728": {
       "name": "China Telecom",
@@ -158,16 +158,15 @@
     },
     "00020": {
       "trend": "bearish",
-      "price_momentum": -2.2727272727272845,
-      "distance_from_high": 26.87074829931973,
-      "distance_from_low": 73.38709677419354,
-      "score": 35,
+      "price_momentum": -0.9852216748768483,
+      "distance_from_high": 31.6326530612245,
+      "distance_from_low": 62.09677419354838,
+      "score": 20,
       "recommendation": "Sell",
       "signals": [
-        "Moderate volume activity",
+        "Very high volume + downward - strong bearish signal",
         "Poor risk/reward - downside significantly exceeds upside",
-        "Middle range - unclear direction",
-        "Negative momentum"
+        "Middle range - unclear direction"
       ]
     },
     "00916": {
@@ -186,15 +185,16 @@
     },
     "01880": {
       "trend": "bearish",
-      "price_momentum": -0.7246376811594203,
-      "distance_from_high": 16.463414634146343,
-      "distance_from_low": 31.73076923076923,
-      "score": 40,
-      "recommendation": "Watch",
+      "price_momentum": -1.8232819074333761,
+      "distance_from_high": 34.57943925233645,
+      "distance_from_low": 34.61538461538461,
+      "score": 30,
+      "recommendation": "Sell",
       "signals": [
-        "Low volume - lack of conviction",
+        "Very high volume + downward - strong bearish signal",
         "Price above 30% from 52W low - healthy uptrend",
-        "Poor risk/reward - downside significantly exceeds upside"
+        "Negative risk/reward - downside exceeds upside",
+        "Negative momentum"
       ]
     },
     "00728": {
