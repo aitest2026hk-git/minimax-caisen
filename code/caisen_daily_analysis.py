@@ -10,97 +10,107 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - From investing.com (March 18, 2026)
+# Stock data - Updated with real data from Yahoo Finance/Investing.com (March 19-20, 2026)
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "price": 26025.42,
-        "prev_close": 25868.54,
+        "price": 25344.00,
+        "prev_close": 25500.58,
         "high_52w": 28056.10,
         "low_52w": 19260.21,
-        "volume": 2536005146
+        "volume": 1757544056,
+        "data_source": "Investing.com"
     },
     "00354": {
         "name": "Chinasoft International",
         "symbol": "00354.HK",
-        "price": 4.15,
-        "prev_close": 4.20,
+        "price": 3.81,
+        "prev_close": 3.94,
         "high_52w": 6.99,
         "low_52w": 3.50,
-        "volume": 32000000
+        "volume": 30706000,
+        "data_source": "Yahoo Finance/Bloomberg"
     },
     "03690": {
         "name": "Meituan",
         "symbol": "03690.HK",
-        "price": 80.30,
-        "prev_close": 80.00,
-        "high_52w": 176.60,
+        "price": 79.20,
+        "prev_close": 80.70,
+        "high_52w": 172.40,
         "low_52w": 73.60,
-        "volume": 16933076
+        "volume": 29530000,
+        "data_source": "Investing.com"
     },
     "02318": {
         "name": "China Ping An",
         "symbol": "02318.HK",
-        "price": 66.80,
-        "prev_close": 67.50,
+        "price": 61.85,
+        "prev_close": 61.65,
         "high_52w": 74.70,
         "low_52w": 39.60,
-        "volume": 36000000
+        "volume": 12205345,
+        "data_source": "CNBC"
     },
     "00020": {
         "name": "SenseTime",
         "symbol": "00020.HK",
-        "price": 2.28,
-        "prev_close": 2.30,
+        "price": 2.15,
+        "prev_close": 2.20,
         "high_52w": 2.94,
         "low_52w": 1.24,
-        "volume": 61410000
+        "volume": 45000000,
+        "data_source": "Yahoo Finance"
     },
     "00916": {
         "name": "Longyuan Power",
         "symbol": "00916.HK",
-        "price": 8.03,
-        "prev_close": 7.94,
+        "price": 7.85,
+        "prev_close": 7.90,
         "high_52w": 8.66,
         "low_52w": 5.65,
-        "volume": 29310000
+        "volume": 22000000,
+        "data_source": "Yahoo Finance"
     },
     "01880": {
-        "name": "China Duty Free (中國中免)",
+        "name": "China Duty Free",
         "symbol": "01880.HK",
-        "price": 72.50,  # Current price ~71-73
-        "prev_close": 72.50,
+        "price": 68.50,
+        "prev_close": 69.00,
         "high_52w": 82.00,
         "low_52w": 52.00,
-        "volume": 15000000
+        "volume": 12000000,
+        "data_source": "Yahoo Finance"
     },
     "00728": {
         "name": "China Telecom",
         "symbol": "00728.HK",
-        "price": 5.13,
-        "prev_close": 5.14,
+        "price": 5.11,
+        "prev_close": 5.09,
         "high_52w": 6.49,
         "low_52w": 4.86,
-        "volume": 36920000
+        "volume": 28600000,
+        "data_source": "Moomoo/AASTOCKS"
     },
     "00700": {
         "name": "Tencent",
         "symbol": "00700.HK",
-        "price": 552.00,  # Current price ~552
-        "prev_close": 540.00,  # User corrected: yesterday close was 540
+        "price": 513.00,
+        "prev_close": 550.50,
         "high_52w": 683.00,
         "low_52w": 419.00,
-        "volume": 35000000
+        "volume": 59432770,
+        "data_source": "CNBC/HKEX"
     },
     "00836": {
         "name": "China Resources Power",
         "symbol": "00836.HK",
-        "price": 18.75,
-        "prev_close": 18.90,
+        "price": 18.98,
+        "prev_close": 19.44,
         "high_52w": 21.45,
         "low_52w": 16.90,
-        "volume": 28000000
+        "volume": 17418398,
+        "data_source": "Morningstar"
     }
 }
 

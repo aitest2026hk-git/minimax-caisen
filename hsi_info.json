@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "^HSI",
+    "market_cap": 0.0,
+    "pe_ratio": 0.0,
+    "forward_pe": 0.0,
+    "dividend_yield": 0.0,
+    "beta": 0.0,
+    "fifty_two_week": {
+      "low": 19260.21,
+      "high": 28056.1
+    },
+    "moving_averages": {
+      "fifty_day": 26521.902,
+      "two_hundred_day": 25675.092
+    },
+    "volume": {
+      "current": 0,
+      "average": 3144373684
+    }
+  }
+}
