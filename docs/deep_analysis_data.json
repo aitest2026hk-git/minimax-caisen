@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-03-19T17:03:16.211966",
+  "timestamp": "2026-03-19T17:16:06.706825",
   "analysis": {
     "03690": {
       "trend": "Strong Downtrend",
@@ -18,14 +18,14 @@
       "score": 85,
       "recommendation": "Strong Buy",
       "signals": [
-        "Near 24M support (9.1%) - Potential bounce",
+        "Near 24M support (9.6%) - Potential bounce",
         "Price below MA6 < MA12 - Bearish alignment",
-        "At 9.1% from 24M low - Strong support zone",
-        "Excellent R/R: Upside 63.0% vs Downside 9.1%",
+        "At 9.6% from 24M low - Strong support zone",
+        "Excellent R/R: Upside 62.8% vs Downside 9.6%",
         "Low volatility: 12.2% - Stable"
       ],
-      "distance_from_high": 62.99539170506912,
-      "distance_from_low": 9.103260869565222
+      "distance_from_high": 62.81105990783411,
+      "distance_from_low": 9.646739130434796
     },
     "00916": {
       "trend": "Strong Uptrend",
@@ -49,13 +49,13 @@
       "signals": [
         "Strong Uptrend: 11.5% in 6 months",
         "Price above MA6 > MA12 - Strong bullish alignment",
-        "At 7.3% from 24M high - Resistance nearby",
-        "Poor R/R: More downside (56.8%) than upside (7.3%)",
+        "At 8.3% from 24M high - Resistance nearby",
+        "Poor R/R: More downside (55.1%) than upside (8.3%)",
         "Potential M-Top (Double Top) Formation - Bearish signal",
         "Potential Head & Shoulders Pattern - Potential reversal"
       ],
-      "distance_from_high": 7.274826789838346,
-      "distance_from_low": 56.835937499999986
+      "distance_from_high": 8.314087759815239,
+      "distance_from_low": 55.078125
     },
     "00728": {
       "trend": "Downtrend",
@@ -80,8 +80,8 @@
         "Potential Head & Shoulders Pattern - Potential reversal",
         "Low volatility: 7.1% - Stable"
       ],
-      "distance_from_high": 26.50429799426935,
-      "distance_from_low": 25.735294117647058
+      "distance_from_high": 26.36103151862465,
+      "distance_from_low": 25.980392156862735
     },
     "HSI": {
       "trend": "Sideways",
@@ -104,14 +104,14 @@
       "recommendation": "Sell",
       "signals": [
         "Price below MA6 - Short-term bearish",
-        "At 7.2% from 24M high - Resistance nearby",
-        "Poor R/R: More downside (62.2%) than upside (7.2%)",
+        "At 9.1% from 24M high - Resistance nearby",
+        "Poor R/R: More downside (58.9%) than upside (9.1%)",
         "Higher High Pattern - Bullish Structure",
         "Potential Head & Shoulders Pattern - Potential reversal",
         "Low volatility: 5.4% - Stable"
       ],
-      "distance_from_high": 7.237926867953851,
-      "distance_from_low": 62.208240232603785
+      "distance_from_high": 9.108607397321784,
+      "distance_from_low": 58.937077930374684
     }
   }
 }

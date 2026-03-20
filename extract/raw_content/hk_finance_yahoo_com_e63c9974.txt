@@ -1,0 +1,582 @@
+# Source URL: https://hk.finance.yahoo.com/quote/%5EHSI/
+# Content Length: 22289 characters
+# Extracted at: 2026-03-19 17:14:51
+#============================================================
+
+恒生指數 (^HSI) 圖表、數據和新聞 - Yahoo 財經
+抱歉，發生錯誤
+[跳至導覽](#navigation-container) [跳過主要內容](#nimbus-app) [跳至右欄](#right-rail)
+### [新聞](https://hk.news.yahoo.com/)
+\* [港聞](https://hk.news.yahoo.com/hong-kong/)
+\* [財經](https://hk.news.yahoo.com/business/)
+\* [娛樂圈](https://hk.news.yahoo.com/celebrity/)
+\* [電影](https://hk.news.yahoo.com/movies/)
+\* [體育](https://hk.news.yahoo.com/sports/)
+\* [國際](https://hk.news.yahoo.com/world/)
+\* [新聞專題](https://hk.news.yahoo.com/topic/)
+\* [Style](https://hk.news.yahoo.com/style/)
+\* [飲食](https://hk.news.yahoo.com/food/)
+\* [旅遊](https://hk.news.yahoo.com/travel/)
+\* [Tech](https://hk.news.yahoo.com/tech/)
+\* [著數](https://hk.news.yahoo.com/jetso/)
+\* [購物](https://hk.news.yahoo.com/topic/hkshopping/)
+### [財經](https://hk.finance.yahoo.com/)
+\* [投資組合](https://hk.finance.yahoo.com/portfolios/)
+\* [新聞](https://hk.finance.yahoo.com/topic/latest-news/)
++ [最新新聞](https://hk.finance.yahoo.com/topic/latest-news/)
++ [Yahoo財經](https://hk.finance.yahoo.com/topic/yahoo-finance-originals/)
++ [Yahoo Money Talk](https://hk.finance.yahoo.com/topic/yahoo-money-talk/)
++ [Tech](https://hk.finance.yahoo.com/topic/tech/)
++ [AI大時代](https://hk.finance.yahoo.com/topic/AI%E5%A4%A7%E6%99%82%E4%BB%A3/)
+\* [外幣](https://hk.finance.yahoo.com/markets/currencies/)
++ [外幣報價](https://hk.finance.yahoo.com/markets/currencies/)
++ [外幣兌換攻略](https://hk.finance.yahoo.com/topic/%E5%A4%96%E5%B9%A3%E5%85%8C%E6%8F%9B%E6%94%BB%E7%95%A5/)
++ [日圓兌港元](https://hk.finance.yahoo.com/quote/JPYHKD%3DX?p=JPYHKD%3DX)
++ [英鎊兌港元](https://hk.finance.yahoo.com/quote/GBPHKD%3DX?p=GBPHKD%3DX)
++ [澳元兌港元](https://hk.finance.yahoo.com/quote/AUDHKD%3DX/)
++ [美元兌港元](https://hk.finance.yahoo.com/quote/HKD%3DX?p=HKD%3DX)
++ [港元兌人民幣](https://hk.finance.yahoo.com/quote/HKDCNY%3DX?p=HKDCNY%3DX)
++ [港元兌台幣](https://hk.finance.yahoo.com/quote/HKDTWD%3DX/)
++ [加元兌港元](https://hk.finance.yahoo.com/quote/CADHKD%3DX/)
++ [歐元兌港元](https://hk.finance.yahoo.com/quote/EURHKD%3DX?p=EURHKD%3DX)
++ [貨幣轉換器](https://hk.finance.yahoo.com/currency-converter/)
+\* [港股](https://hk.finance.yahoo.com/topic/local/)
++ [港股首頁](https://hk.finance.yahoo.com/topic/local/)
++ [恒指](https://hk.finance.yahoo.com/quote/%5EHSI/)
++ [恒生科技指數](https://hk.finance.yahoo.com/quote/HSTECH.HK/)
++ [最活躍股票排行](https://hk.finance.yahoo.com/markets/stocks/most-active/)
++ [最大升幅股票排行](https://hk.finance.yahoo.com/markets/stocks/gainers/)
++ [最大跌幅股票排行](https://hk.finance.yahoo.com/markets/stocks/losers/)
+\* [美股](https://hk.finance.yahoo.com/topic/global/)
++ [美股首頁](https://hk.finance.yahoo.com/topic/global/)
++ [美股日誌](https://hk.finance.yahoo.com/topic/yahoo-finance-originals-us-stock)
++ [道指](https://hk.finance.yahoo.com/quote/%5EDJI/)
++ [標普500](https://hk.finance.yahoo.com/quote/%5EGSPC/)
++ [納指](https://hk.finance.yahoo.com/quote/%5EIXIC/)
+\* [金價](https://hk.finance.yahoo.com/quote/GC%3DF/)
++ [金價](https://hk.finance.yahoo.com/quote/GC%3DF/)
++ [金價新聞](https://hk.finance.yahoo.com/topic/%E9%87%91%E5%83%B9%E8%B5%B0%E5%8B%A2/)
++ [銀價](https://hk.finance.yahoo.com/quote/SI%3DF/)
++ [銅價](https://hk.finance.yahoo.com/quote/HG%3DF/)
+\* [油價](https://hk.finance.yahoo.com/quote/CL%3DF/)
++ [紐約期油價格](https://hk.finance.yahoo.com/quote/CL%3DF/)
++ [布蘭特原油價格](https://hk.finance.yahoo.com/quote/BZ%3DF/)
++ [油價新聞](https://hk.finance.yahoo.com/topic/%E6%B2%B9%E5%83%B9%E6%96%B0%E8%81%9E/)
++ [天然氣價格](https://hk.finance.yahoo.com/quote/NG%3DF/)
+\* [行情](https://hk.finance.yahoo.com/markets/)
++ [行情總覽](https://hk.finance.yahoo.com/markets/)
++ [國際指數](https://hk.finance.yahoo.com/markets/world-indices/)
++ [期貨](https://hk.finance.yahoo.com/markets/commodities/)
++ [加密貨幣](https://hk.finance.yahoo.com/markets/crypto/all/)
++ [基金](https://hk.finance.yahoo.com/markets/mutualfunds/top/)
++ [篩選工具](https://hk.finance.yahoo.com/research-hub/screener)
+\* [財經日曆](https://hk.finance.yahoo.com/calendar/)
+\* [地產](https://hk.finance.yahoo.com/properties/)
++ [地產首頁](https://hk.finance.yahoo.com/properties/)
++ [Yahoo地產](https://hk.finance.yahoo.com/topic/yahoo-properties-originals)
++ [Video](https://hk.finance.yahoo.com/topic/properties-video)
++ [居屋/綠置居](https://hk.finance.yahoo.com/topic/%E5%B1%85%E5%B1%8B-%E7%B6%A0%E7%BD%AE%E5%B1%85/)
+\* [理財](https://hk.finance.yahoo.com/personal-finance/)
++ [理財首頁](https://hk.finance.yahoo.com/personal-finance/)
++ [稅貸](https://hk.finance.yahoo.com/topic/稅貸/)
++ [加密貨幣](https://hk.finance.yahoo.com/topic/cryptocurrency/)
++ [定期存款](https://hk.finance.yahoo.com/topic/Time-Deposit/)
++ [退休攻略](https://hk.finance.yahoo.com/topic/retirement/)
+\* [專欄](https://hk.finance.yahoo.com/topic/contributors/)
++ [曾淵滄](https://hk.finance.yahoo.com/author/%E6%9B%BE%E6%B7%B5%E6%BB%84/)
++ [渾水](https://hk.finance.yahoo.com/author/muddydirtywater/)
++ [高明](https://hk.finance.yahoo.com/author/bigricetea/)
++ [何啟聰](https://hk.finance.yahoo.com/author/ivanhkc/)
++ [Louise Wong](https://hk.finance.yahoo.com/author/louisewong/)
++ [唐牛](https://hk.finance.yahoo.com/author/tongcow88/)
++ [青冰](https://hk.finance.yahoo.com/author/%E9%9D%92%E5%86%B0/)
++ [胡國威](https://hk.finance.yahoo.com/author/%E8%83%A1%E5%9C%8B%E5%A8%81/)
++ [李聲揚](https://hk.finance.yahoo.com/author/ivanliresearch/)
++ [泡泡龍](https://hk.finance.yahoo.com/author/bubbledragon/)
++ [言平](https://hk.finance.yahoo.com/author/yinping/)
++ [黃合秀](https://hk.finance.yahoo.com/author/season/)
++ [小勇哥](https://hk.finance.yahoo.com/author/siuyung/)
++ [邱古奇](https://hk.finance.yahoo.com/author/yaukookei/)
++ [割柑人](https://hk.finance.yahoo.com/author/hkstockpicker/)
++ [Benny Yam](https://hk.finance.yahoo.com/author/benny-yam/)
+\* [財經大人物](https://hk.finance.yahoo.com/topic/Leaders-Decode/)
++ [Rethink HK 2025](https://hk.finance.yahoo.com/topic/ReThinkHK2025/)
+\* [媒體總覽](https://hk.finance.yahoo.com/topic/finance-cps/)
++ [Yahoo財經](https://hk.finance.yahoo.com/topic/finance-originals)
++ [AASTOCKS](https://hk.finance.yahoo.com/topic/aastocks)
++ [Bloomberg](https://hk.finance.yahoo.com/topic/bloomberg)
++ [信報財經新聞](https://hk.finance.yahoo.com/topic/hkej)
++ [BossMind](https://hk.finance.yahoo.com/topic/BossMind)
++ [now.com 財經](https://hk.finance.yahoo.com/topic/now-finance)
++ [Fortune Insight](https://hk.finance.yahoo.com/topic/FortuneInsight)
++ [28Hse.com](https://hk.finance.yahoo.com/topic/28Hse)
++ [AM730](https://hk.finance.yahoo.com/topic/AM730)
++ [Infocast](https://hk.finance.yahoo.com/topic/infocast)
++ [鉅亨網](https://hk.finance.yahoo.com/topic/cnyes)
++ [詠竹坊](https://hk.finance.yahoo.com/topic/%E8%A9%A0%E7%AB%B9%E5%9D%8A)
++ [Money Club](https://hk.finance.yahoo.com/topic/hkmoneyclub/)
++ [investing.com HK](https://hk.finance.yahoo.com/topic/investing.com-HK/)
+\* [新股IPO](https://hk.finance.yahoo.com/topic/%E6%96%B0%E8%82%A1IPO/)
+\* [全球關稅戰](https://hk.finance.yahoo.com/topic/%E5%85%A8%E7%90%83%E9%97%9C%E7%A8%85%E6%88%B0/)
+### [體育](https://hk.sports.yahoo.com/)
+\* [足球](https://hk.sports.yahoo.com/soccer/)
+\* [NBA](https://hk.sports.yahoo.com/nba/)
+\* [網球](https://hk.sports.yahoo.com/tennis/)
+\* [本地體壇](https://hk.sports.yahoo.com/local/)
+### [TV](https://hk.tv.yahoo.com/)
+\* [Yahoo自家製](https://hk.tv.yahoo.com/selfproduction)
+\* [新聞](https://hk.tv.yahoo.com/hknewsvideo)
+\* [財經](https://hk.tv.yahoo.com/hk-finance-news)
+\* [娛樂](https://hk.tv.yahoo.com/%E6%9C%80%E6%96%B0%E5%A8%9B%E6%A8%82%E9%9B%BB%E5%BD%B1%E9%80%9F%E9%81%9E)
+\* [生活](https://hk.tv.yahoo.com/hk-style)
+\* [美食](https://hk.tv.yahoo.com/foodhk)
+\* [旅遊](https://hk.tv.yahoo.com/yahootravelhk)
+### 其他
+\* [天氣](https://hk.news.yahoo.com/weather/)
+\* [Yahoo國際](https://www.yahoo.com/everything/world/)
+\* [App下載](https://hk.mobile.yahoo.com/)
+© 2026 All rights reserved.
+# 雅虎香港財經
+[雅虎香港財經](https://hk.finance.yahoo.com/)
+搜尋查詢
+Tip: Try a valid symbol or a specific company name for relevant results
+### Trending Tickers
+\* 0
+0700.HK
+513.000
+(-6.81%)
+\* G
+GC=F
+4718.80
+(-3.62%)
+\* M
+MU
+461.73
+(+0.01%)
+\* J
+JPYHKD=X
+0.0492
+(+0.43%)
+\* 1
+1810.HK
+36.320
+(+3.36%)
+\* [首頁](https://hk.yahoo.com/)
+\* [新聞](https://hk.news.yahoo.com/)
+\* [財經](https://hk.finance.yahoo.com/)
+\* 更多
++ [新聞](https://hk.news.yahoo.com/)
+- [港聞](https://hk.news.yahoo.com/hong-kong/)
+- [財經](https://hk.news.yahoo.com/business/)
+- [娛樂圈](https://hk.news.yahoo.com/celebrity/)
+- [電影](https://hk.news.yahoo.com/movies/)
+- [體育](https://hk.news.yahoo.com/sports/)
+- [國際](https://hk.news.yahoo.com/world/)
+- [新聞專題](https://hk.news.yahoo.com/topic/)
+- [Style](https://hk.news.yahoo.com/style/)
+- [飲食](https://hk.news.yahoo.com/food/)
+- [旅遊](https://hk.news.yahoo.com/travel/)
+- [Tech](https://hk.news.yahoo.com/tech/)
+- [著數](https://hk.news.yahoo.com/jetso/)
+- [購物](https://hk.news.yahoo.com/topic/hkshopping/)
++ [財經](https://hk.finance.yahoo.com/)
+- [投資組合](https://hk.finance.yahoo.com/portfolios)
+- [新聞](https://hk.finance.yahoo.com/topic/latest-news/)
+- [外幣](https://hk.finance.yahoo.com/markets/currencies/)
+- [港股](https://hk.finance.yahoo.com/topic/local/)
+- [美股](https://hk.finance.yahoo.com/topic/global/)
+- [行情](https://hk.finance.yahoo.com/markets/)
+- [財經日曆](https://hk.finance.yahoo.com/calendar/)
+- [地產](https://hk.finance.yahoo.com/topic/properties/)
+- [理財](https://hk.finance.yahoo.com/topic/personal-finance/)
+- [專欄](https://hk.finance.yahoo.com/topic/contributors/)
+- [財經大人物](https://hk.finance.yahoo.com/topic/Leaders-Decode/)
+- [媒體總覽](https://hk.finance.yahoo.com/topic/finance-cps/)
++ [體育](https://hk.sports.yahoo.com/)
+- [足球](https://hk.sports.yahoo.com/soccer/)
+- [NBA](https://hk.sports.yahoo.com/nba/)
+- [網球](https://hk.sports.yahoo.com/tennis/)
+- [本地體壇](https://hk.sports.yahoo.com/local/)
++ [TV](https://hk.tv.yahoo.com/)
+- [Yahoo自家製](https://hk.tv.yahoo.com/selfproduction)
+- [新聞](https://hk.tv.yahoo.com/hknewsvideo)
+- [財經](https://hk.tv.yahoo.com/hk-finance-news)
+- [娛樂](https://hk.tv.yahoo.com/%E6%9C%80%E6%96%B0%E5%A8%9B%E6%A8%82%E9%9B%BB%E5%BD%B1%E9%80%9F%E9%81%9E)
+- [生活](https://hk.tv.yahoo.com/hk-style)
+- [美食](https://hk.tv.yahoo.com/foodhk)
+- [旅遊](https://hk.tv.yahoo.com/yahootravelhk)
++ 其他
+- [天氣](https://hk.news.yahoo.com/weather/)
+- [Yahoo國際](https://www.yahoo.com/everything/world/)
+- [App下載](https://hk.mobile.yahoo.com/)
++ - [版本](https://www.yahoo.com/everything/world/)
+\* [USEnglish](https://www.yahoo.com/?p=dnr)
+\* [US y LATAMEspañol](https://espanol.yahoo.com/?p=dnr)
+\* [AustraliaEnglish](https://au.yahoo.com/?p=dnr)
+\* [CanadaEnglish](https://ca.yahoo.com/?p=dnr)
+\* [CanadaFrançais](https://qc.yahoo.com/?p=dnr)
+\* [DeutschlandDeutsch](https://de.yahoo.com/?p=dnr)
+\* [FranceFrançais](https://fr.yahoo.com/?p=dnr)
+\* [香港繁中](https://hk.yahoo.com/?p=dnr)
+\* [MalaysiaEnglish](https://malaysia.yahoo.com/?p=dnr)
+\* [New ZealandEnglish](https://nz.yahoo.com/?p=dnr)
+\* [SingaporeEnglish](https://sg.yahoo.com/?p=dnr)
+\* [台灣繁中](https://tw.yahoo.com/?p=dnr)
+\* [UKEnglish](https://uk.yahoo.com/?p=dnr)
+[Mail](https://hk.mail.yahoo.com/)
+[登入](https://login.yahoo.com/?.lang=zh-Hant-HK&src=finance&.done=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F%255EHSI%2F&pspid=1186300001&activity=ybar-signin)
+1. [投資組合](https://hk.finance.yahoo.com/portfolios/)
+2. [新聞](https://hk.finance.yahoo.com/topic/latest-news/)
+1. [最新新聞](https://hk.finance.yahoo.com/topic/latest-news/)
+2. [Yahoo財經](https://hk.finance.yahoo.com/topic/yahoo-finance-originals/)
+3. [Yahoo Money Talk](https://hk.finance.yahoo.com/topic/yahoo-money-talk/)
+4. [Tech](https://hk.finance.yahoo.com/topic/tech/)
+5. [AI大時代](https://hk.finance.yahoo.com/topic/AI%E5%A4%A7%E6%99%82%E4%BB%A3/)
+3. [外幣](https://hk.finance.yahoo.com/markets/currencies/)
+1. [外幣報價](https://hk.finance.yahoo.com/markets/currencies/)
+2. [外幣兌換攻略](https://hk.finance.yahoo.com/topic/%E5%A4%96%E5%B9%A3%E5%85%8C%E6%8F%9B%E6%94%BB%E7%95%A5/)
+3. [日圓兌港元](https://hk.finance.yahoo.com/quote/JPYHKD%3DX?p=JPYHKD%3DX)
+4. [英鎊兌港元](https://hk.finance.yahoo.com/quote/GBPHKD%3DX?p=GBPHKD%3DX)
+5. [澳元兌港元](https://hk.finance.yahoo.com/quote/AUDHKD%3DX/)
+6. [美元兌港元](https://hk.finance.yahoo.com/quote/HKD%3DX?p=HKD%3DX)
+7. [港元兌人民幣](https://hk.finance.yahoo.com/quote/HKDCNY%3DX?p=HKDCNY%3DX)
+8. [港元兌台幣](https://hk.finance.yahoo.com/quote/HKDTWD%3DX/)
+9. [加元兌港元](https://hk.finance.yahoo.com/quote/CADHKD%3DX/)
+10. [歐元兌港元](https://hk.finance.yahoo.com/quote/EURHKD%3DX?p=EURHKD%3DX)
+11. [貨幣轉換器](https://hk.finance.yahoo.com/currency-converter/)
+4. [港股](https://hk.finance.yahoo.com/topic/local/)
+1. [港股首頁](https://hk.finance.yahoo.com/topic/local/)
+2. [恒指](https://hk.finance.yahoo.com/quote/%5EHSI/)
+3. [恒生科技指數](https://hk.finance.yahoo.com/quote/HSTECH.HK/)
+4. [最活躍股票排行](https://hk.finance.yahoo.com/markets/stocks/most-active/)
+5. [最大升幅股票排行](https://hk.finance.yahoo.com/markets/stocks/gainers/)
+6. [最大跌幅股票排行](https://hk.finance.yahoo.com/markets/stocks/losers/)
+5. [美股](https://hk.finance.yahoo.com/topic/global/)
+1. [美股首頁](https://hk.finance.yahoo.com/topic/global/)
+2. [美股日誌](https://hk.finance.yahoo.com/topic/yahoo-finance-originals-us-stock)
+3. [道指](https://hk.finance.yahoo.com/quote/%5EDJI/)
+4. [標普500](https://hk.finance.yahoo.com/quote/%5EGSPC/)
+5. [納指](https://hk.finance.yahoo.com/quote/%5EIXIC/)
+6. [金價](https://hk.finance.yahoo.com/quote/GC%3DF/)
+1. [金價](https://hk.finance.yahoo.com/quote/GC%3DF/)
+2. [金價新聞](https://hk.finance.yahoo.com/topic/%E9%87%91%E5%83%B9%E8%B5%B0%E5%8B%A2/)
+3. [銀價](https://hk.finance.yahoo.com/quote/SI%3DF/)
+4. [銅價](https://hk.finance.yahoo.com/quote/HG%3DF/)
+7. [油價](https://hk.finance.yahoo.com/quote/CL%3DF/)
+1. [紐約期油價格](https://hk.finance.yahoo.com/quote/CL%3DF/)
+2. [布蘭特原油價格](https://hk.finance.yahoo.com/quote/BZ%3DF/)
+3. [油價新聞](https://hk.finance.yahoo.com/topic/%E6%B2%B9%E5%83%B9%E6%96%B0%E8%81%9E/)
+4. [天然氣價格](https://hk.finance.yahoo.com/quote/NG%3DF/)
+8. [行情](https://hk.finance.yahoo.com/markets/)
+1. [行情總覽](https://hk.finance.yahoo.com/markets/)
+2. [國際指數](https://hk.finance.yahoo.com/markets/world-indices/)
+3. [期貨](https://hk.finance.yahoo.com/markets/commodities/)
+4. [加密貨幣](https://hk.finance.yahoo.com/markets/crypto/all/)
+5. [基金](https://hk.finance.yahoo.com/markets/mutualfunds/top/)
+6. [篩選工具](https://hk.finance.yahoo.com/research-hub/screener)
+9. [財經日曆](https://hk.finance.yahoo.com/calendar/)
+10. [地產](https://hk.finance.yahoo.com/properties/)
+1. [地產首頁](https://hk.finance.yahoo.com/properties/)
+2. [Yahoo地產](https://hk.finance.yahoo.com/topic/yahoo-properties-originals)
+3. [Video](https://hk.finance.yahoo.com/topic/properties-video)
+4. [居屋/綠置居](https://hk.finance.yahoo.com/topic/%E5%B1%85%E5%B1%8B-%E7%B6%A0%E7%BD%AE%E5%B1%85/)
+11. [理財](https://hk.finance.yahoo.com/personal-finance/)
+1. [理財首頁](https://hk.finance.yahoo.com/personal-finance/)
+2. [稅貸](https://hk.finance.yahoo.com/topic/稅貸/)
+3. [加密貨幣](https://hk.finance.yahoo.com/topic/cryptocurrency/)
+4. [定期存款](https://hk.finance.yahoo.com/topic/Time-Deposit/)
+5. [退休攻略](https://hk.finance.yahoo.com/topic/retirement/)
+12. [專欄](https://hk.finance.yahoo.com/topic/contributors/)
+1. [曾淵滄](https://hk.finance.yahoo.com/author/%E6%9B%BE%E6%B7%B5%E6%BB%84/)
+2. [渾水](https://hk.finance.yahoo.com/author/muddydirtywater/)
+3. [高明](https://hk.finance.yahoo.com/author/bigricetea/)
+4. [何啟聰](https://hk.finance.yahoo.com/author/ivanhkc/)
+5. [Louise Wong](https://hk.finance.yahoo.com/author/louisewong/)
+6. [唐牛](https://hk.finance.yahoo.com/author/tongcow88/)
+7. [青冰](https://hk.finance.yahoo.com/author/%E9%9D%92%E5%86%B0/)
+8. [胡國威](https://hk.finance.yahoo.com/author/%E8%83%A1%E5%9C%8B%E5%A8%81/)
+9. [李聲揚](https://hk.finance.yahoo.com/author/ivanliresearch/)
+10. [泡泡龍](https://hk.finance.yahoo.com/author/bubbledragon/)
+11. [言平](https://hk.finance.yahoo.com/author/yinping/)
+12. [黃合秀](https://hk.finance.yahoo.com/author/season/)
+13. [小勇哥](https://hk.finance.yahoo.com/author/siuyung/)
+14. [邱古奇](https://hk.finance.yahoo.com/author/yaukookei/)
+15. [割柑人](https://hk.finance.yahoo.com/author/hkstockpicker/)
+16. [Benny Yam](https://hk.finance.yahoo.com/author/benny-yam/)
+13. [財經大人物](https://hk.finance.yahoo.com/topic/Leaders-Decode/)
+1. [Rethink HK 2025](https://hk.finance.yahoo.com/topic/ReThinkHK2025/)
+14. [媒體總覽](https://hk.finance.yahoo.com/topic/finance-cps/)
+1. [Yahoo財經](https://hk.finance.yahoo.com/topic/finance-originals)
+2. [AASTOCKS](https://hk.finance.yahoo.com/topic/aastocks)
+3. [Bloomberg](https://hk.finance.yahoo.com/topic/bloomberg)
+4. [信報財經新聞](https://hk.finance.yahoo.com/topic/hkej)
+5. [BossMind](https://hk.finance.yahoo.com/topic/BossMind)
+6. [now.com 財經](https://hk.finance.yahoo.com/topic/now-finance)
+7. [Fortune Insight](https://hk.finance.yahoo.com/topic/FortuneInsight)
+8. [28Hse.com](https://hk.finance.yahoo.com/topic/28Hse)
+9. [AM730](https://hk.finance.yahoo.com/topic/AM730)
+10. [Infocast](https://hk.finance.yahoo.com/topic/infocast)
+11. [鉅亨網](https://hk.finance.yahoo.com/topic/cnyes)
+12. [詠竹坊](https://hk.finance.yahoo.com/topic/%E8%A9%A0%E7%AB%B9%E5%9D%8A)
+13. [Money Club](https://hk.finance.yahoo.com/topic/hkmoneyclub/)
+14. [investing.com HK](https://hk.finance.yahoo.com/topic/investing.com-HK/)
+15. [新股IPO](https://hk.finance.yahoo.com/topic/%E6%96%B0%E8%82%A1IPO/)
+16. [全球關稅戰](https://hk.finance.yahoo.com/topic/%E5%85%A8%E7%90%83%E9%97%9C%E7%A8%85%E6%88%B0/)
+...
+### 香港股市已收市
+香港
+香港
+美國市場
+亞洲市場
+歐洲市場
+貨幣
+商品
+加密電子貨幣
+息率
+香港股市已收市
+[恒指](/quote/%5EHSI/)
+25,500.58
+-524.84-2.02%
+[上證綜指](/quote/000001.SS/)
+4,006.55
+-56.43-1.39%
+[標普 500](/quote/%5EGSPC/)
+6,624.70
+-91.39-1.36%
+[日圓](/quote/JPYHKD%3DX/)
+0.0492
++0.0002+0.40%
+[英鎊](/quote/GBPHKD%3DX/)
+10.3915
+-0.0066-0.06%
+[人民幣](/quote/HKDCNY%3DX/)
+0.8803
++0.0040+0.46%
+廣告
+^HSI
+恒生指數
+25,500.58 -2.02%
+\* [摘要](/quote/%5EHSI/)
+\* [新聞](/quote/%5EHSI/news/)
+\* [圖表](/quote/%5EHSI/chart/)
+\* [歷史數據](/quote/%5EHSI/history/)
+\* [期權](/quote/%5EHSI/options/)
+\* [成份股](/quote/%5EHSI/components/)
+HKSE - Delayed Quote•HKD
+# 恒生指數 (^HSI)
+25,500.58 -524.84 (-2.02%)
+收市：下午4:08:36 [GMT+8]
+Chart Range Bar
+1 天
+5 天
+### -0.84%
+1 個月
+### -4.51%
+6 個月
+### -3.93%
+年初至今
+### -0.51%
+1 年
+### 2.94%
+5 年
+### -12.04%
+全部
+### 892.90%
+主要活動
+Mountain
+[進階圖表](/chart/%5EHSI)
+正在載入 ^HSI 圖表
+\* 前收市價 26,025.42
+\* 開市 25,550.56
+\* 成交量 0
+\* 今日波幅 25,449.06 - 25,737.83
+\* 52 週波幅 19,260.21 - 28,056.10
+\* 平均成交量 3,144,373,684
+### 其他人也注意
+^N225 日經平均指數
+\*\*53,372.53\*\*
+-3.38%
+^GDAXI 德國DAX指數
+\*\*22,959.82\*\*
+-2.31%
+^FCHI 法國CAC指數
+\*\*7,834.26\*\*
+-1.70%
+^NYA 紐約證交所綜合指數
+\*\*21,996.60\*\*
+-1.43%
+^DJI 道瓊斯工業平均指數
+\*\*46,225.15\*\*
+-1.63%
+### 最新新聞: ^HSI
+[更多內容](/quote/%5EHSI/news/)
+[更多內容](/quote/%5EHSI/news/)
+### 熱門指數
+^HSCE 國企指數
+\*\*8,695.88\*\*
+-1.58%
+000001.SS 上證綜合指數
+\*\*4,006.55\*\*
+-1.39%
+399001.SZ 深證成份指數
+\*\*13,901.57\*\*
+-2.02%
+000300.SS 滬深300指數
+\*\*4,583.25\*\*
+-1.61%
+^N225 日經平均指數
+\*\*53,372.53\*\*
+-3.38%
+^DJI 道瓊斯工業平均指數
+\*\*46,225.15\*\*
+-1.63%
+^GSPC 標普500指數
+\*\*6,624.70\*\*
+-1.36%
+^IXIC 納斯達克指數
+\*\*22,152.42\*\*
+-1.46%
+^VIX CBOE Volatility Index
+\*\*25.99\*\*
++3.59%
+^RUT 羅素2000指數
+\*\*2,478.64\*\*
+-1.64%
+^FTSE 英國FTSE100指數
+\*\*10,122.74\*\*
+-1.77%
+^GDAXI 德國DAX指數
+\*\*22,959.82\*\*
+-2.31%
+^FCHI 法國CAC指數
+\*\*7,834.26\*\*
+-1.70%
+^STOXX50E EURO STOXX 50 I
+\*\*5,619.55\*\*
+-2.05%
+^HSCC 紅籌指數
+\*\*4,240.32\*\*
+-1.43%
+^HSNF 金融分類指數
+\*\*49,884.80\*\*
+-1.62%
+^HSNP 地產分類指數
+\*\*20,248.53\*\*
+-3.21%
+^HSNC 工商分類指數
+\*\*13,423.84\*\*
+-2.21%
+^HSNU 公用分類指數
+\*\*40,602.40\*\*
+-0.28%
+GEINX.HK 創業板指數
+\*\*19.81\*\*
+-2.56%
+^HSIL 恆指波幅指數
+\*\*24.41\*\*
++6.83%
+000002.SS 上證A股指數
+\*\*4,201.11\*\*
+-1.39%
+000003.SS 上證B股指數
+\*\*263.62\*\*
+-0.47%
+399002.SZ 深證成份A股指數
+\*\*18,673.24\*\*
+-2.02%
+399003.SZ 深證成份B股指數
+\*\*8,000.45\*\*
+-1.04%
+^KS11 南韓綜合指數
+\*\*5,763.22\*\*
+-2.73%
+^TWII 加權指數
+\*\*33,689.68\*\*
+-1.92%
+^STI 新加坡海峽時報指數
+\*\*4,962.70\*\*
+-0.79%
+^AORD 澳洲普通股指數
+\*\*8,690.70\*\*
+-1.77%
+^AXJO S&P/ASX 200
+\*\*8,497.80\*\*
+-1.65%
+^NZ50 紐西蘭50指數
+\*\*13,051.61\*\*
+-1.98%
+^BSESN 印度孟買指數
+\*\*74,525.97\*\*
+-2.84%
+^JKSE 印尼雅加達綜合指數
+\*\*7,106.84\*\*
++1.20%
+^KLSE 馬來西亞吉隆坡綜合指數
+\*\*1,720.71\*\*
+-0.53%
+IMOEX.ME MOEX Russia Index
+\*\*2,222.51\*\*
+-0.19%
+^BVSP 巴西Bovespa指數
+\*\*179,639.90\*\*
+-0.43%
+版權 © 2026 Yahoo。保留一切權利。
+關於
+[資料免責聲明](https://help.yahoo.com/kb/finance-for-web/SLN2310.html?locale=zh\_HK) [服務中心](https://hk.help.yahoo.com/kb/finance-for-web) [廣告說明](https://legal.yahoo.com/e2/zh-hant/yahoo/privacy/adinfo/index.html)
+[條款](https://guce.yahoo.com/terms?locale=zh-Hant-HK) 及 [私隱政策](https://guce.yahoo.com/privacy-policy?locale=zh-Hant-HK)
+[CA 私隱通知](https://guce.yahoo.com/ca-notice?locale=zh-Hant-HK)
+[你的私隱選擇 ![](https://s.yimg.com/dv/static/siteApp/img/privacy-choice-control.png)](https://guce.yahoo.com/state-controls?locale=zh-Hant-HK&state=CA)
+Tip: Try a valid symbol or a specific company name for relevant results
+### Trending Tickers
+\* 0700.HK
+騰訊控股
+股票HKG
+\* GC=F
+Gold Apr 26
+期貨CMX
+\* MU
+Micron Technology, Inc.
+股票NMS
+\* JPYHKD=X
+日圓/港元
+貨幣CCY
+\* 1810.HK
+小米集團－Ｗ
+股票HKG
+\* [熱門股票代號](/trending-tickers)
++ [0700.HK騰訊控股513.000-37.500(-6.81%)](/quote/0700.HK/)
++ [GC=FGold Apr 264,718.80-177.40(-3.62%)](/quote/GC%3DF/)
++ [MUMicron Technology, Inc.461.73+0.04(+0.01%)](/quote/MU/)
++ [JPYHKD=X日圓/港元0.0492+0.0002(+0.43%)](/quote/JPYHKD%3DX/)
++ [1810.HK小米集團－Ｗ36.320+1.180(+3.36%)](/quote/1810.HK/)
+\* [投資組合](/portfolios)
+[投資組合](/portfolios)
+登入存取你的投資組合
+[登入](https://login.yahoo.com/config/login?done=https%3A%2F%2Fhk.finance.yahoo.com%2Fquote%2F%255EHSI%2F&intl=hk⟨=zh-Hant-HK&activity=dock-portfolio&pspid=1186300001&src=finance)
+\* [最大升幅](/gainers/)
++ [1875.HK東曜藥業－Ｂ5.230+0.740(+16.48%)](/quote/1875.HK/)
++ [2575.HK軒竹生物－Ｂ49.840+6.920(+16.12%)](/quote/2575.HK/)
++ [3378.HK翰思艾泰－Ｂ24.160+2.840(+13.32%)](/quote/3378.HK/)
++ [0568.HK山東墨龍11.810+1.350(+12.91%)](/quote/0568.HK/)
++ [2661.HK輕鬆健康139.600+14.900(+11.95%)](/quote/2661.HK/)
+\* [最大跌幅](/losers/)
++ [3939.HK萬國黃金集團11.640-2.840(-19.61%)](/quote/3939.HK/)
++ [2650.HK摯達科技（新）30.540-5.280(-14.74%)](/quote/2650.HK/)
++ [3330.HK靈寶黃金23.520-3.980(-14.47%)](/quote/3330.HK/)
++ [0100.HKMINIMAX-W1,066.000-172.000(-13.89%)](/quote/0100.HK/)
++ [1384.HK滴普科技38.460-5.820(-13.14%)](/quote/1384.HK/)
+\* [最活躍](/most-active/)
++ [2473.HK喜相逢集團1.440+0.010(+0.70%)](/quote/2473.HK/)
++ [3800.HK協鑫科技1.000-0.060(-5.66%)](/quote/3800.HK/)
++ [1810.HK小米集團－Ｗ36.320+1.180(+3.36%)](/quote/1810.HK/)
++ [0020.HK商湯－Ｗ2.030-0.060(-2.87%)](/quote/0020.HK/)
++ [0568.HK山東墨龍11.810+1.350(+12.91%)](/quote/0568.HK/)
+\* [主要經濟數據](/calendar/economic)
+\* [業績公佈](/calendar/earnings?day=2026-03-19)
+我的業績公佈
+業績公佈
+編輯工具管理列
+[條款](https://guce.yahoo.com/terms?locale=zh-Hant-HK) 及 [私隱政策](https://guce.yahoo.com/privacy-policy?locale=zh-Hant-HK)
+[CA 私隱通知](https://guce.yahoo.com/ca-notice?locale=zh-Hant-HK)
+[你的私隱選擇 ![](https://s.yimg.com/dv/static/siteApp/img/privacy-choice-control.png)](https://guce.yahoo.com/state-controls?locale=zh-Hant-HK&state=CA)
+[廣告條款](https://legal.yahoo.com/e2/zh-hant/yahoo/privacy/adinfo/index.html)

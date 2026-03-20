@@ -14,7 +14,10 @@ HISTORICAL_DATA = {
     "03690": {
         "name": "Meituan",
         "symbol": "3690.HK",
-        "current": 80.30,
+        "current": 80.70,  # Yahoo Finance real-time price (2026-03-19)
+        "prev_close": 80.30,
+        "high_52w": 175.90,
+        "low_52w": 73.60,
         "data": [
             {"date": "2024-04-01", "open": 99.80, "high": 117.50, "low": 92.40, "close": 109.50, "volume": 747823547},
             {"date": "2024-05-01", "open": 111.50, "high": 129.20, "low": 104.20, "close": 105.10, "volume": 764432463},
@@ -45,7 +48,10 @@ HISTORICAL_DATA = {
     "00916": {
         "name": "Longyuan Power",
         "symbol": "0916.HK",
-        "current": 8.03,
+        "current": 7.94,  # Yahoo Finance real-time price (2026-03-19)
+        "prev_close": 8.03,
+        "high_52w": 8.66,
+        "low_52w": 5.65,
         "data": [
             {"date": "2024-04-01", "open": 5.49, "high": 6.03, "low": 5.31, "close": 5.51, "volume": 606545921},
             {"date": "2024-05-01", "open": 5.51, "high": 7.66, "low": 5.41, "close": 7.13, "volume": 1268372673},
@@ -76,7 +82,10 @@ HISTORICAL_DATA = {
     "00728": {
         "name": "China Telecom",
         "symbol": "0728.HK",
-        "current": 5.13,
+        "current": 5.14,  # Yahoo Finance real-time price (2026-03-19)
+        "prev_close": 5.13,
+        "high_52w": 6.49,
+        "low_52w": 4.86,
         "data": [
             {"date": "2024-04-01", "open": 4.21, "high": 4.56, "low": 4.09, "close": 4.32, "volume": 1338544236},
             {"date": "2024-05-01", "open": 4.30, "high": 4.55, "low": 4.16, "close": 4.48, "volume": 1420957598},
@@ -107,7 +116,10 @@ HISTORICAL_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
         "symbol": "^HSI",
-        "current": 26025.42,
+        "current": 25500.58,  # Yahoo Finance real-time price (2026-03-19)
+        "prev_close": 26025.42,
+        "high_52w": 28056.10,
+        "low_52w": 19260.21,
         "data": [
             {"date": "2024-04-01", "open": 16811.74, "high": 18031.16, "low": 16044.45, "close": 17763.03, "volume": 60561400000},
             {"date": "2024-05-01", "open": 17760.68, "high": 19706.12, "low": 17740.62, "close": 18079.61, "volume": 74518400000},
@@ -280,6 +292,10 @@ def deep_caisen_analysis(stock_code, stock_info):
     data = stock_info["data"]
     current = stock_info["current"]
 
+    # Get 52W high/low from real-time data
+    high_52w = stock_info.get("high_52w", max(d["high"] for d in data))
+    low_52w = stock_info.get("low_52w", min(d["low"] for d in data))
+
     # Calculate basic metrics
     closes = [d["close"] for d in data]
     volumes = [d["volume"] for d in data]
@@ -292,8 +308,13 @@ def deep_caisen_analysis(stock_code, stock_info):
     ma_6 = calculate_sma(closes, 6)
     ma_12 = calculate_sma(closes, 12)
 
-    # Support/Resistance
-    sr_levels = find_support_resistance(data)
+    # Support/Resistance from 52W data
+    sr_levels = {
+        "24m_high": high_52w,
+        "24m_low": low_52w,
+        "local_resistance": high_52w,
+        "local_support": low_52w
+    }
 
     # Pattern recognition
     patterns = detect_patterns(data)
@@ -314,18 +335,18 @@ def deep_caisen_analysis(stock_code, stock_info):
         signals.append(f"{trend}: {trend_pct:.1f}% in 6 months")
     elif trend == "Strong Downtrend":
         # Check if near support
-        from_support = ((current - sr_levels["24m_low"]) / sr_levels["24m_low"]) * 100
+        from_support = ((current - low_52w) / low_52w) * 100
         if from_support < 15:
             score += 15
-            signals.append(f"Near 24M support ({from_support:.1f}%) - Potential bounce")
+            signals.append(f"Near 52W support ({from_support:.1f}%) - Potential bounce")
         else:
             score -= 15
             signals.append(f"{trend}: {trend_pct:.1f}% - Weak momentum")
     elif trend == "Downtrend":
-        from_support = ((current - sr_levels["24m_low"]) / sr_levels["24m_low"]) * 100
+        from_support = ((current - low_52w) / low_52w) * 100
         if from_support < 10:
             score += 10
-            signals.append(f"Near 24M support level")
+            signals.append(f"Near 52W support level")
 
     # === MOVING AVERAGE ANALYSIS ===
     if ma_6 and ma_12:
