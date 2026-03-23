@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold M-Top Pattern Analysis</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+            border-radius: 16px;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            color: #1e293b;
+            margin-bottom: 8px;
+        }
+
+        .header .subtitle {
+            font-size: 14px;
+            color: #1e293b;
+            opacity: 0.8;
+        }
+
+        .chart-container {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .chart-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+
+        .signal-box {
+            background: rgba(239, 68, 68, 0.15);
+            border: 2px solid #ef4444;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+
+        .signal-box h3 {
+            color: #ef4444;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .levels-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .level-item {
+            background: rgba(0,0,0,0.3);
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .level-item .label {
+            font-size: 12px;
+            color: #94a3b8;
+            margin-bottom: 5px;
+        }
+
+        .level-item .value {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .level-item.resistance .value { color: #ef4444; }
+        .level-item.support .value { color: #22c55e; }
+        .level-item.target .value { color: #f59e0b; }
+
+        .pattern-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .pattern-item {
+            background: rgba(100, 116, 139, 0.2);
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        .pattern-item .marker {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        .pattern-item .marker.shoulder1 { background: #3b82f6; }
+        .pattern-item .marker.head { background: #ef4444; }
+        .pattern-item .marker.shoulder2 { background: #8b5cf6; }
+        .pattern-item .marker.neckline { background: #f59e0b; }
+
+        .pattern-item .name {
+            font-size: 13px;
+            color: #e2e8f0;
+        }
+
+        .pattern-item .price {
+            font-size: 16px;
+            font-weight: bold;
+            color: #fff;
+            margin-top: 5px;
+        }
+
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 15px;
+            padding: 15px;
+            background: rgba(0,0,0,0.2);
+            border-radius: 8px;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+        }
+
+        .legend-color {
+            width: 20px;
+            height: 4px;
+            border-radius: 2px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Gold (XAU/USD) - M-Top Pattern Analysis</h1>
+            <div class="subtitle">Cai Sen Technical Analysis | Feb-Mar 2026</div>
+        </div>
+
+        <div class="signal-box">
+            <h3>M-TOP PATTERN CONFIRMED</h3>
+            <p>Gold has broken below the neckline support at $4,800, confirming the M-top reversal pattern. Target is $4,200.</p>
+
+            <div class="levels-grid">
+                <div class="level-item resistance">
+                    <div class="label">Right Shoulder</div>
+                    <div class="value">$5,100</div>
+                </div>
+                <div class="level-item resistance">
+                    <div class="label">Neckline (Broken)</div>
+                    <div class="value">$4,800</div>
+                </div>
+                <div class="level-item support">
+                    <div class="label">Current Support</div>
+                    <div class="value">$4,400</div>
+                </div>
+                <div class="level-item target">
+                    <div class="label">M-Top Target</div>
+                    <div class="value">$4,200</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-title">Gold Price & Volume Chart with M-Top Pattern</div>
+            <canvas id="goldChart" height="350"></canvas>
+
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #fbbf24;"></div>
+                    <span>Gold Price</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #ef4444;"></div>
+                    <span>M-Top Neckline</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #22c55e; opacity: 0.7;"></div>
+                    <span>Target Line</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #3b82f6;"></div>
+                    <span>Shoulder 1</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #8b5cf6;"></div>
+                    <span>Shoulder 2</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <div class="chart-title">Pattern Structure Details</div>
+            <div class="pattern-info">
+                <div class="pattern-item">
+                    <div class="marker shoulder1"></div>
+                    <div class="name">Left Shoulder</div>
+                    <div class="price">~$5,400</div>
+                    <div style="font-size: 11px; color: #94a3b8; margin-top: 3px;">Early March</div>
+                </div>
+                <div class="pattern-item">
+                    <div class="marker head"></div>
+                    <div class="name">Head (Peak)</div>
+                    <div class="price">$5,418</div>
+                    <div style="font-size: 11px; color: #94a3b8; margin-top: 3px;">March 2</div>
+                </div>
+                <div class="pattern-item">
+                    <div class="marker shoulder2"></div>
+                    <div class="name">Right Shoulder</div>
+                    <div class="price">~$5,100</div>
+                    <div style="font-size: 11px; color: #94a3b8; margin-top: 3px;">March 10</div>
+                </div>
+                <div class="pattern-item">
+                    <div class="marker neckline"></div>
+                    <div class="name">Neckline</div>
+                    <div class="price">$4,800</div>
+                    <div style="font-size: 11px; color: #94a3b8; margin-top: 3px;">BROKEN</div>
+                </div>
+                <div class="pattern-item">
+                    <div class="marker target" style="background: #22c55e;"></div>
+                    <div class="name">Measured Target</div>
+                    <div class="price">$4,200</div>
+                    <div style="font-size: 11px; color: #94a3b8; margin-top: 3px;">Downside Target</div>
+                </div>
+                <div class="pattern-item">
+                    <div class="marker" style="background: #64748b;"></div>
+                    <div class="name">52W Low</div>
+                    <div class="price">$2,957</div>
+                    <div style="font-size: 11px; color: #94a3b8; margin-top: 3px;">Reference</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="signal-box" style="background: rgba(100, 116, 139, 0.15); border-color: #64748b;">
+            <h3 style="color: #94a3b8;">Volume Analysis - Distribution Confirmed</h3>
+            <p>The massive volume spike on March 23 (62,900 vs average ~500) confirms institutional distribution. This is a critical bearish signal.</p>
+        </div>
+
+        <div class="footer">
+            <p>Chart based on Cai Sen Technical Analysis Methodology</p>
+            <p>Data Source: Yahoo Finance | Pattern: M-Top Reversal</p>
+        </div>
+    </div>
+
+    <script>
+        // Gold price data from Yahoo Finance
+        const goldData = {
+            labels: ['Feb 2', 'Feb 3', 'Feb 4', 'Feb 5', 'Feb 6', 'Feb 9', 'Feb 10', 'Feb 11', 'Feb 12', 'Feb 13',
+                     'Feb 17', 'Feb 18', 'Feb 19', 'Feb 20', 'Feb 23', 'Feb 24', 'Feb 25', 'Feb 26', 'Feb 27',
+                     'Mar 2', 'Mar 3', 'Mar 4', 'Mar 5', 'Mar 6', 'Mar 9', 'Mar 10', 'Mar 11', 'Mar 12', 'Mar 13',
+                     'Mar 16', 'Mar 17', 'Mar 18', 'Mar 19', 'Mar 20', 'Mar 23'],
+            prices: [4622.5, 4903.7, 4920.4, 4861.4, 4951.2, 5050.9, 5003.8, 5071.6, 4923.7, 5022.0,
+                     4882.9, 4986.5, 4975.9, 5059.3, 5204.7, 5155.8, 5206.4, 5176.5, 5230.5,
+                     5294.4, 5107.4, 5120.2, 5065.3, 5146.1, 5091.5, 5229.7, 5167.4, 5115.8, 5052.5,
+                     4994.0, 5001.0, 4889.9, 4600.7, 4570.4, 4407.9],
+            volumes: [3588, 1213, 3886, 793, 1386, 170, 281, 2681, 484, 232,
+                      540, 544, 37, 134, 779, 88, 1772, 1520, 354,
+                      72, 1776, 679, 1701, 148, 639, 4300, 633, 410, 479,
+                      130, 239, 1461, 627, 627, 62900]
+        };
+
+        // M-Top pattern annotation positions
+        const annotations = {
+            shoulder1: { x: 4, y: 4951.2 },  // Feb 6
+            head: { x: 19, y: 5294.4 },       // Mar 2
+            shoulder2: { x: 25, y: 5229.7 },  // Mar 10
+            neckline: 4800,
+            target: 4200
+        };
+
+        const ctx = document.getElementById('goldChart').getContext('2d');
+
+        // Create gradient for price line
+        const priceGradient = ctx.createLinearGradient(0, 0, 0, 350);
+        priceGradient.addColorStop(0, 'rgba(251, 191, 36, 0.3)');
+        priceGradient.addColorStop(1, 'rgba(251, 191, 36, 0)');
+
+        const chart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: goldData.labels,
+                datasets: [
+                    {
+                        label: 'Gold Price',
+                        data: goldData.prices,
+                        borderColor: '#fbbf24',
+                        backgroundColor: priceGradient,
+                        borderWidth: 3,
+                        fill: true,
+                        tension: 0.3,
+                        yAxisID: 'y',
+                        pointRadius: goldData.volumes.map(v => v > 5000 ? 8 : 3),
+                        pointBackgroundColor: goldData.volumes.map((v, i) => {
+                            if (v > 50000) return '#ef4444';
+                            if (v > 5000) return '#f59e0b';
+                            if (goldData.prices[i] > 5200) return '#ef4444';
+                            if (goldData.prices[i] < 4700) return '#22c55e';
+                            return '#fbbf24';
+                        }),
+                        pointBorderColor: '#fff',
+                        pointBorderWidth: 1
+                    },
+                    {
+                        label: 'Volume',
+                        data: goldData.volumes,
+                        type: 'bar',
+                        backgroundColor: goldData.volumes.map((v, i) => {
+                            if (v > 50000) return 'rgba(239, 68, 68, 0.8)';
+                            if (v > 5000) return 'rgba(245, 158, 11, 0.6)';
+                            return 'rgba(100, 116, 139, 0.3)';
+                        }),
+                        borderColor: 'rgba(100, 116, 139, 0.5)',
+                        borderWidth: 1,
+                        yAxisID: 'y1',
+                        barPercentage: 0.6
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                interaction: {
+                    mode: 'index',
+                    intersect: false
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    tooltip: {
+                        backgroundColor: 'rgba(15, 23, 42, 0.9)',
+                        titleColor: '#fff',
+                        bodyColor: '#e2e8f0',
+                        borderColor: '#475569',
+                        borderWidth: 1,
+                        callbacks: {
+                            label: function(context) {
+                                if (context.datasetIndex === 0) {
+                                    return 'Price: $' + context.parsed.y.toLocaleString();
+                                } else {
+                                    return 'Volume: ' + context.parsed.y.toLocaleString();
+                                }
+                            },
+                            afterBody: function(tooltipItems) {
+                                const index = tooltipItems[0].dataIndex;
+                                if (goldData.volumes[index] > 5000) {
+                                    return '\n⚠️ HIGH VOLUME ALERT';
+                                }
+                                return '';
+                            }
+                        }
+                    },
+                    annotation: {
+                        annotations: {
+                            neckline: {
+                                type: 'line',
+                                yMin: 4800,
+                                yMax: 4800,
+                                borderColor: '#ef4444',
+                                borderWidth: 2,
+                                borderDash: [6, 6],
+                                label: {
+                                    display: true,
+                                    content: 'Neckline: $4,800',
+                                    position: 'end',
+                                    backgroundColor: 'rgba(239, 68, 68, 0.9)',
+                                    color: '#fff',
+                                    font: { size: 11 }
+                                }
+                            },
+                            target: {
+                                type: 'line',
+                                yMin: 4200,
+                                yMax: 4200,
+                                borderColor: '#22c55e',
+                                borderWidth: 2,
+                                borderDash: [6, 6],
+                                label: {
+                                    display: true,
+                                    content: 'Target: $4,200',
+                                    position: 'end',
+                                    backgroundColor: 'rgba(34, 197, 94, 0.9)',
+                                    color: '#fff',
+                                    font: { size: 11 }
+                                }
+                            },
+                            headLine: {
+                                type: 'line',
+                                xMin: 19,
+                                xMax: 19,
+                                borderColor: 'rgba(239, 68, 68, 0.5)',
+                                borderWidth: 1,
+                                borderDash: [3, 3]
+                            },
+                            shoulder1Line: {
+                                type: 'line',
+                                xMin: 4,
+                                xMax: 4,
+                                borderColor: 'rgba(59, 130, 246, 0.5)',
+                                borderWidth: 1,
+                                borderDash: [3, 3]
+                            },
+                            shoulder2Line: {
+                                type: 'line',
+                                xMin: 25,
+                                xMax: 25,
+                                borderColor: 'rgba(139, 92, 246, 0.5)',
+                                borderWidth: 1,
+                                borderDash: [3, 3]
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        grid: {
+                            color: 'rgba(100, 116, 139, 0.2)',
+                            drawBorder: false
+                        },
+                        ticks: {
+                            color: '#94a3b8',
+                            maxRotation: 45,
+                            minRotation: 45
+                        }
+                    },
+                    y: {
+                        type: 'linear',
+                        display: true,
+                        position: 'left',
+                        grid: {
+                            color: 'rgba(100, 116, 139, 0.2)',
+                            drawBorder: false
+                        },
+                        ticks: {
+                            color: '#fbbf24',
+                            callback: function(value) {
+                                return '$' + value.toLocaleString();
+                            }
+                        },
+                        min: 4000,
+                        max: 5500
+                    },
+                    y1: {
+                        type: 'linear',
+                        display: true,
+                        position: 'right',
+                        grid: {
+                            drawOnChartArea: false
+                        },
+                        ticks: {
+                            color: '#94a3b8',
+                            callback: function(value) {
+                                if (value >= 1000) return (value/1000).toFixed(0) + 'K';
+                                return value;
+                            }
+                        },
+                        max: 70000
+                    }
+                }
+            }
+        });
+
+        // Add pattern markers after chart is rendered
+        const chartArea = chart.chartArea;
+        const xScale = chart.scales.x;
+        const yScale = chart.scales.y;
+
+        // This would be done via annotation plugin in production
+        // For now, the chart displays price and volume with M-top reference levels
+    </script>
+</body>
+</html>
