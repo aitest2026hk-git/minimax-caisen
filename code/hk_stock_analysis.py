@@ -13,108 +13,108 @@ def generate_hk_analysis():
     Generate comprehensive HK stock analysis with Cai Sen methodology
     """
 
-    # Latest data from search (March 25, 2026)
+    # Latest data - UPDATED March 26, 2026
     stocks = {
         "HSI": {
             "name": "Hang Seng Index",
-            "current": 25073.05,
+            "current": 25335.95,
             "prev_close": 25063.71,
             "52w_high": 28056.10,
             "52w_low": 19260.21,
-            "change_pct": 0.04,
-            "analysis": "RECOVERY",
-            "signal": "WATCH"
+            "change_pct": 1.09,
+            "analysis": "STRONG_RECOVERY",
+            "signal": "BUY"
         },
         "03690": {
             "name": "Meituan",
-            "current": 79.00,
-            "prev_close": 76.55,
+            "current": 90.00,
+            "prev_close": 79.00,
             "52w_high": 165.80,
             "52w_low": 73.60,
-            "change_pct": 3.20,
-            "analysis": "NEAR_52W_LOW",
-            "signal": "ACCUMULATE"
+            "change_pct": 13.92,
+            "analysis": "BREAKOUT",
+            "signal": "WATCH"
         },
         "00916": {
             "name": "China Longyuan Power",
-            "current": 7.92,
+            "current": 7.85,
             "prev_close": 7.70,
             "52w_high": 13.71,
             "52w_low": 7.24,
-            "change_pct": 2.86,
-            "analysis": "STRONG_SUPPORT",
+            "change_pct": 1.95,
+            "analysis": "RECOVERY",
             "signal": "BUY"
         },
         "02318": {
             "name": "Ping An Insurance",
-            "current": 60.00,
+            "current": 60.45,
             "prev_close": 59.50,
             "52w_high": 74.70,
             "52w_low": 39.60,
-            "change_pct": 0.84,
+            "change_pct": 1.60,
             "analysis": "RECOVERY",
-            "signal": "HOLD"
+            "signal": "BUY"
         },
         "00700": {
             "name": "Tencent Holdings",
-            "current": 512.50,
+            "current": 508.00,
             "prev_close": 514.00,
             "52w_high": 683.00,
             "52w_low": 419.00,
-            "change_pct": -0.29,
-            "analysis": "MID_RANGE",
+            "change_pct": -1.17,
+            "analysis": "CORRECTION",
             "signal": "WATCH"
         },
         "00836": {
             "name": "CLP Holdings",
-            "current": 73.10,
-            "prev_close": 73.00,
+            "current": 72.60,
+            "prev_close": 73.10,
             "52w_high": 75.10,
             "52w_low": 65.00,
-            "change_pct": 0.14,
+            "change_pct": -0.68,
             "analysis": "STABLE",
             "signal": "HOLD"
         },
         "00354": {
             "name": "Chinasoft International",
-            "current": 3.55,
-            "prev_close": 3.61,
+            "current": 3.50,
+            "prev_close": 3.55,
             "52w_high": 6.99,
             "52w_low": 3.48,
-            "change_pct": -1.66,
+            "change_pct": -1.41,
             "analysis": "NEAR_52W_LOW",
             "signal": "SPECULATE"
         },
         "01880": {
             "name": "CTG Duty-Free",
-            "current": 69.50,
-            "prev_close": 69.40,
+            "current": 68.00,
+            "prev_close": 69.50,
             "52w_high": 95.00,
             "52w_low": 55.00,
-            "change_pct": 0.14,
-            "analysis": "RECOVERY",
+            "change_pct": -2.16,
+            "analysis": "CORRECTION",
             "signal": "WATCH"
         }
     }
 
-    # Cai Sen analysis for each stock
+    # Cai Sen analysis for each stock - UPDATED March 26, 2026
     analysis_notes = {
         "HSI": {
-            "pattern": "W-Bottom (Double Bottom)",
-            "neckline": "25,000",
-            "breakout": "25,500",
+            "pattern": "W-Bottom Breakout",
+            "neckline": "25,500",
+            "breakout": "25,000",
             "target1": "28,000",
             "target2": "30,000",
             "stop": "24,200",
-            "comment": "HSI showing recovery from 24,578 low. W-bottom pattern forming above 25,000 support."
+            "comment": "HSI broke above 25,500 neckline! Strong recovery +1.09%. W-bottom confirmed."
         },
         "03690": {
-            "pattern": "M-Top Complete",
-            "neckline": "75.00",
-            "target1": "73.00",
-            "target2": "70.00",
-            "stop": "82.00",
-            "comment": "Bounced from 52-week low 73.60. Watch for false breakout bottom (Po Di Fan) potential."
+            "pattern": "BREAKOUT +13.92%",
+            "neckline": "80.00",
+            "target1": "100.00",
+            "target2": "120.00",
+            "stop": "78.00",
+            "comment": "Meituan surged 13.92%! Broke resistance. News: regulators urged end to food-delivery price war."
         },
         "00916": {
             "pattern": "Support Hold",

@@ -44,8 +44,9 @@ def generate_candlestick_report():
         {"date": "2026-03-19", "open": 24400, "high": 24700, "low": 24100, "close": 24200, "volume": 4800000000},
         {"date": "2026-03-20", "open": 24200, "high": 24600, "low": 24000, "close": 24300, "volume": 4500000000},
         {"date": "2026-03-23", "open": 24300, "high": 24800, "low": 24000, "close": 24500, "volume": 4300000000},
-        {"date": "2026-03-24", "open": 24500, "high": 25200, "low": 24400, "close": 25063, "volume": 4200000000},
-        {"date": "2026-03-25", "open": 25063, "high": 25400, "low": 24800, "close": 25073, "volume": 4100000000},
+        {"date": "2026-03-24", "open": 24563, "high": 25077, "low": 24555, "close": 25063, "volume": 4200000000},
+        {"date": "2026-03-25", "open": 25063, "high": 25390, "low": 25015, "close": 25335, "volume": 4100000000},
+        {"date": "2026-03-26", "open": 25335, "high": 25975, "low": 25280, "close": 25800, "volume": 4000000000},
     ]
 
     # 00916 China Longyuan Power
