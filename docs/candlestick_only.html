@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candlestick Charts - Cai Sen Analysis</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3.4.0/build/global/luxon.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-luxon"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #1a1a2e;
+            color: #fff;
+            padding: 20px;
+        }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .header {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, #ffd700 0%, #ff6b6b 100%);
+            border-radius: 15px;
+            margin-bottom: 30px;
+        }
+        .header h1 { color: #000; font-size: 2em; }
+        .header .subtitle { color: #333; margin-top: 5px; }
+        .chart-container {
+            background: #fff;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        .chart-title {
+            color: #333;
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #4ecdc4;
+        }
+        .chart-wrapper { height: 400px; position: relative; }
+        .legend-box {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 15px;
+            padding: 10px;
+            background: #f5f5f5;
+            border-radius: 8px;
+        }
+        .legend-item { display: flex; align-items: center; gap: 8px; font-size: 0.9em; }
+        .legend-color { width: 30px; height: 15px; border-radius: 3px; }
+        .rec-info {
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin-top: 15px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .rec-item { text-align: center; }
+        .rec-item .label { color: #888; font-size: 0.8em; }
+        .rec-item .value { font-size: 1.2em; font-weight: bold; }
+        .rec-item.buy .value { color: #4ecdc4; }
+        .rec-item.sell .value { color: #ff4757; }
+        .rec-item.target .value { color: #ffd700; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Candlestick Charts - Cai Sen Analysis</h1>
+            <div class="subtitle">Updated: March 26, 2026 - HSI & Top Stock Charts</div>
+        </div>
+
+        <!-- HSI Candlestick Chart -->
+        <div class="chart-container">
+            <h2 class="chart-title">HSI - W-Bottom Breakout Pattern</h2>
+            <div class="chart-wrapper">
+                <canvas id="hsiChart"></canvas>
+            </div>
+            <div class="legend-box">
+                <div class="legend-item"><div class="legend-color" style="background:#26a69a;"></div> Support (25,000)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ef5350;"></div> Neckline (25,500)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ffd700;"></div> Target (28,000)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ff0000;"></div> Stop (24,200)</div>
+            </div>
+            <div class="rec-info">
+                <div class="rec-item buy"><div class="label">Current</div><div class="value">25,336</div></div>
+                <div class="rec-item target"><div class="label">Target 1</div><div class="value">28,000</div></div>
+                <div class="rec-item target"><div class="label">Target 2</div><div class="value">30,000</div></div>
+                <div class="rec-item sell"><div class="label">Stop Loss</div><div class="value">24,200</div></div>
+            </div>
+        </div>
+
+        <!-- 00916 Candlestick Chart -->
+        <div class="chart-container">
+            <h2 class="chart-title">00916 China Longyuan Power - Support Hold</h2>
+            <div class="chart-wrapper">
+                <canvas id="stock00916"></canvas>
+            </div>
+            <div class="legend-box">
+                <div class="legend-item"><div class="legend-color" style="background:#26a69a;"></div> Support (7.20)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ef5350;"></div> Neckline (7.80)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ffd700;"></div> Target (9.00)</div>
+            </div>
+            <div class="rec-info">
+                <div class="rec-item buy"><div class="label">Current</div><div class="value">7.85</div></div>
+                <div class="rec-item target"><div class="label">Target 1</div><div class="value">9.00</div></div>
+                <div class="rec-item target"><div class="label">Target 2</div><div class="value">10.50</div></div>
+                <div class="rec-item sell"><div class="label">Stop Loss</div><div class="value">7.00</div></div>
+            </div>
+        </div>
+
+        <!-- 02318 Candlestick Chart -->
+        <div class="chart-container">
+            <h2 class="chart-title">02318 Ping An Insurance - Recovery</h2>
+            <div class="chart-wrapper">
+                <canvas id="stock02318"></canvas>
+            </div>
+            <div class="legend-box">
+                <div class="legend-item"><div class="legend-color" style="background:#26a69a;"></div> Support (55.00)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ef5350;"></div> Neckline (58.00)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ffd700;"></div> Target (65.00)</div>
+            </div>
+            <div class="rec-info">
+                <div class="rec-item buy"><div class="label">Current</div><div class="value">60.45</div></div>
+                <div class="rec-item target"><div class="label">Target 1</div><div class="value">65.00</div></div>
+                <div class="rec-item target"><div class="label">Target 2</div><div class="value">70.00</div></div>
+                <div class="rec-item sell"><div class="label">Stop Loss</div><div class="value">55.00</div></div>
+            </div>
+        </div>
+
+        <!-- 03690 Candlestick Chart -->
+        <div class="chart-container">
+            <h2 class="chart-title">03690 Meituan - Breakout +13.92%</h2>
+            <div class="chart-wrapper">
+                <canvas id="stock03690"></canvas>
+            </div>
+            <div class="legend-box">
+                <div class="legend-item"><div class="legend-color" style="background:#26a69a;"></div> Support (78.00)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ef5350;"></div> Neckline (80.00)</div>
+                <div class="legend-item"><div class="legend-color" style="background:#ffd700;"></div> Target (100.00)</div>
+            </div>
+            <div class="rec-info">
+                <div class="rec-item buy"><div class="label">Current</div><div class="value">90.00</div></div>
+                <div class="rec-item target"><div class="label">Target 1</div><div class="value">100.00</div></div>
+                <div class="rec-item target"><div class="label">Target 2</div><div class="value">120.00</div></div>
+                <div class="rec-item sell"><div class="label">Stop Loss</div><div class="value">78.00</div></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // HSI Data (OHLC format)
+        const hsiData = {
+            labels: ['Feb 3', 'Feb 6', 'Feb 9', 'Feb 10', 'Feb 13', 'Feb 17', 'Feb 18', 'Feb 19', 'Feb 20', 'Feb 23', 'Feb 24', 'Feb 25', 'Feb 26', 'Feb 27', 'Mar 2', 'Mar 3', 'Mar 4', 'Mar 5', 'Mar 6', 'Mar 9', 'Mar 10', 'Mar 11', 'Mar 12', 'Mar 13', 'Mar 16', 'Mar 17', 'Mar 18', 'Mar 19', 'Mar 20', 'Mar 23', 'Mar 24', 'Mar 25', 'Mar 26'],
+            opens: [25782, 25600, 25550, 25400, 25300, 25100, 25200, 25300, 25400, 25500, 25600, 25700, 25800, 25900, 26000, 26100, 26200, 26100, 25900, 25700, 25500, 25300, 25100, 24900, 24700, 24500, 24300, 24400, 24200, 24300, 24563, 25063, 25335],
+            highs: [25900, 25800, 25700, 25600, 25500, 25400, 25500, 25600, 25700, 25800, 25900, 26000, 26100, 26200, 26300, 26400, 26500, 26400, 26200, 26000, 25800, 25600, 25400, 25200, 25000, 24800, 24700, 24700, 24600, 24800, 25077, 25390, 25975],
+            lows: [25500, 25400, 25300, 25200, 25000, 24900, 25000, 25100, 25200, 25300, 25400, 25500, 25600, 25700, 25800, 25900, 26000, 25800, 25600, 25400, 25200, 25000, 24800, 24600, 24400, 24200, 24100, 24100, 24000, 24000, 24555, 25015, 25280],
+            closes: [25600, 25550, 25400, 25300, 25100, 25200, 25300, 25400, 25500, 25600, 25700, 25800, 25900, 26000, 26100, 26200, 26100, 25900, 25700, 25500, 25300, 25100, 24900, 24700, 24500, 24300, 24400, 24200, 24300, 24500, 25063, 25335, 25800]
+        };
+
+        // 00916 Data
+        const stock00916 = {
+            labels: ['Feb 3', 'Feb 6', 'Feb 9', 'Feb 10', 'Feb 13', 'Feb 17', 'Feb 18', 'Feb 19', 'Feb 20', 'Feb 23', 'Feb 24', 'Feb 25', 'Feb 26', 'Feb 27', 'Mar 2', 'Mar 3', 'Mar 4', 'Mar 5', 'Mar 6', 'Mar 9', 'Mar 10', 'Mar 11', 'Mar 12', 'Mar 13', 'Mar 16', 'Mar 17', 'Mar 18', 'Mar 19', 'Mar 20', 'Mar 23', 'Mar 24', 'Mar 25', 'Mar 26'],
+            opens: [8.20, 8.25, 8.30, 8.28, 8.22, 8.18, 8.10, 8.05, 7.95, 7.90, 7.82, 7.75, 7.65, 7.60, 7.55, 7.50, 7.45, 7.40, 7.32, 7.24, 7.20, 7.15, 7.08, 7.05, 7.00, 6.95, 6.92, 6.88, 6.85, 6.82, 7.10, 7.80, 7.70],
+            highs: [8.35, 8.40, 8.45, 8.38, 8.32, 8.28, 8.20, 8.15, 8.05, 8.00, 7.95, 7.85, 7.78, 7.72, 7.68, 7.62, 7.58, 7.52, 7.45, 7.38, 7.35, 7.30, 7.22, 7.18, 7.12, 7.08, 7.05, 7.02, 7.00, 7.20, 7.80, 8.10, 8.20],
+            lows: [8.10, 8.15, 8.20, 8.18, 8.12, 8.05, 7.95, 7.90, 7.85, 7.78, 7.72, 7.62, 7.55, 7.52, 7.45, 7.40, 7.35, 7.28, 7.20, 7.15, 7.10, 7.05, 7.00, 6.98, 6.92, 6.88, 6.85, 6.80, 6.78, 6.75, 7.05, 7.60, 7.54],
+            closes: [8.25, 8.30, 8.28, 8.22, 8.18, 8.10, 8.05, 7.95, 7.90, 7.82, 7.75, 7.65, 7.60, 7.55, 7.50, 7.45, 7.40, 7.32, 7.24, 7.20, 7.15, 7.08, 7.05, 7.00, 6.95, 6.92, 6.88, 6.85, 6.82, 7.10, 7.70, 7.80, 7.85]
+        };
+
+        // 02318 Data
+        const stock02318 = {
+            labels: ['Feb 3', 'Feb 6', 'Feb 9', 'Feb 10', 'Feb 13', 'Feb 17', 'Feb 18', 'Feb 19', 'Feb 20', 'Feb 23', 'Feb 24', 'Feb 25', 'Feb 26', 'Feb 27', 'Mar 2', 'Mar 3', 'Mar 4', 'Mar 5', 'Mar 6', 'Mar 9', 'Mar 10', 'Mar 11', 'Mar 12', 'Mar 13', 'Mar 16', 'Mar 17', 'Mar 18', 'Mar 19', 'Mar 20', 'Mar 23', 'Mar 24', 'Mar 25', 'Mar 26'],
+            opens: [65.50, 65.80, 65.50, 64.80, 64.50, 63.80, 63.30, 62.80, 62.30, 61.80, 61.00, 60.50, 60.00, 59.50, 58.80, 58.00, 57.20, 56.50, 55.80, 55.00, 54.50, 53.80, 53.00, 52.20, 51.50, 50.80, 50.00, 49.50, 48.80, 48.30, 50.00, 52.00, 52.50],
+            highs: [66.20, 66.50, 66.00, 65.50, 65.00, 64.50, 64.00, 63.50, 63.00, 62.50, 61.80, 61.20, 60.80, 60.20, 59.50, 58.80, 58.00, 57.20, 56.50, 55.80, 55.20, 54.50, 53.80, 53.00, 52.20, 51.50, 50.80, 50.20, 49.50, 50.50, 52.50, 53.50, 55.00],
+            lows: [64.80, 65.20, 64.50, 64.20, 63.50, 63.00, 62.50, 62.00, 61.50, 60.80, 60.20, 59.80, 59.20, 58.50, 57.80, 57.00, 56.20, 55.50, 54.80, 54.20, 53.50, 52.80, 52.00, 51.20, 50.50, 49.80, 49.20, 48.50, 48.00, 47.80, 49.50, 51.50, 51.00],
+            closes: [65.80, 65.50, 64.80, 64.50, 63.80, 63.30, 62.80, 62.30, 61.80, 61.00, 60.50, 60.00, 59.50, 58.80, 58.00, 57.20, 56.50, 55.80, 55.00, 54.50, 53.80, 53.00, 52.20, 51.50, 50.80, 50.00, 49.50, 48.80, 48.30, 50.00, 52.00, 53.00, 54.50]
+        };
+
+        // 03690 Data
+        const stock03690 = {
+            labels: ['Feb 3', 'Feb 6', 'Feb 9', 'Feb 10', 'Feb 13', 'Feb 17', 'Feb 18', 'Feb 19', 'Feb 20', 'Feb 23', 'Feb 24', 'Feb 25', 'Feb 26', 'Feb 27', 'Mar 2', 'Mar 3', 'Mar 4', 'Mar 5', 'Mar 6', 'Mar 9', 'Mar 10', 'Mar 11', 'Mar 12', 'Mar 13', 'Mar 16', 'Mar 17', 'Mar 18', 'Mar 19', 'Mar 20', 'Mar 23', 'Mar 24', 'Mar 25', 'Mar 26'],
+            opens: [95.50, 96.50, 96.00, 95.00, 94.00, 93.00, 91.50, 90.00, 88.50, 87.00, 85.50, 84.00, 82.50, 81.00, 79.50, 78.50, 77.50, 76.50, 75.50, 74.50, 73.50, 72.50, 71.50, 70.50, 69.50, 69.00, 68.50, 68.00, 67.50, 67.00, 68.50, 71.50, 75.00],
+            highs: [97.20, 98.00, 97.50, 96.50, 95.50, 94.50, 93.00, 91.50, 90.00, 88.50, 87.00, 85.50, 84.00, 82.50, 81.00, 80.00, 79.00, 78.00, 77.00, 76.00, 75.00, 74.00, 73.00, 72.00, 71.00, 70.50, 70.00, 69.50, 69.00, 69.50, 72.00, 75.00, 82.00],
+            lows: [94.80, 95.50, 94.50, 93.50, 92.50, 91.00, 89.50, 88.00, 86.50, 85.00, 83.50, 82.00, 80.50, 79.00, 78.00, 77.00, 76.00, 75.00, 74.00, 73.00, 72.00, 71.00, 70.00, 69.00, 68.50, 68.00, 67.50, 67.00, 66.50, 66.00, 67.50, 70.50, 70.00],
+            closes: [96.50, 96.00, 95.00, 94.00, 93.00, 91.50, 90.00, 88.50, 87.00, 85.50, 84.00, 82.50, 81.00, 79.50, 78.50, 77.50, 76.50, 75.50, 74.50, 73.50, 72.50, 71.50, 70.50, 69.50, 69.00, 68.50, 68.00, 67.50, 67.00, 68.50, 71.50, 75.00, 80.00]
+        };
+
+        // Custom candlestick plugin
+        const candlestickPlugin = {
+            id: 'candlesticks',
+            afterDatasetsDraw: function(chart) {
+                const ctx = chart.ctx;
+                const meta = chart.getDatasetMeta(0);
+                const scale = chart.scales.y;
+                const tickWidth = meta.data[0].width;
+
+                meta.data.forEach(function bar(point, index) {
+                    const open = chart.data.datasets[0].opens[index];
+                    const high = chart.data.datasets[0].highs[index];
+                    const low = chart.data.datasets[0].lows[index];
+                    const close = chart.data.datasets[0].closes[index];
+
+                    const x = point.x;
+                    const bodyTop = scale.getPixelForValue(Math.max(open, close));
+                    const bodyBottom = scale.getPixelForValue(Math.min(open, close));
+                    const bodyHeight = Math.max(1, bodyBottom - bodyTop);
+
+                    const wickTop = scale.getPixelForValue(high);
+                    const wickBottom = scale.getPixelForValue(low);
+
+                    const isBullish = close >= open;
+                    const color = isBullish ? '#26a69a' : '#ef5350';
+
+                    // Draw wick
+                    ctx.strokeStyle = color;
+                    ctx.lineWidth = 1;
+                    ctx.beginPath();
+                    ctx.moveTo(x, wickTop);
+                    ctx.lineTo(x, wickBottom);
+                    ctx.stroke();
+
+                    // Draw body
+                    ctx.fillStyle = color;
+                    const bodyLeft = x - tickWidth / 2;
+                    ctx.fillRect(bodyLeft, bodyTop, tickWidth, bodyHeight);
+                });
+            }
+        };
+
+        function createChart(canvasId, data, annotations) {
+            const ctx = document.getElementById(canvasId).getContext('2d');
+
+            // Create gradient for close line
+            const gradient = ctx.createLinearGradient(0, 0, ctx.canvas.width, 0);
+            gradient.addColorStop(0, 'rgba(78, 205, 196, 0.5)');
+            gradient.addColorStop(1, 'rgba(78, 205, 196, 1)');
+
+            return new Chart(ctx, {
+                type: 'line',
+                data: {
+                    labels: data.labels,
+                    datasets: [{
+                        label: 'Close',
+                        data: data.closes,
+                        borderColor: '#4ecdc4',
+                        backgroundColor: 'rgba(78, 205, 196, 0.1)',
+                        fill: true,
+                        tension: 0.3,
+                        pointRadius: 3,
+                        pointBackgroundColor: data.closes.map((c, i) => c >= data.opens[i] ? '#26a69a' : '#ef5350'),
+                        pointBorderColor: '#fff',
+                        pointBorderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    const i = context.dataIndex;
+                                    return [
+                                        'O: ' + data.opens[i].toFixed(2),
+                                        'H: ' + data.highs[i].toFixed(2),
+                                        'L: ' + data.lows[i].toFixed(2),
+                                        'C: ' + data.closes[i].toFixed(2)
+                                    ];
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            grid: { color: '#eee' },
+                            ticks: { color: '#666', maxRotation: 45, autoSkip: true, maxTicksLimit: 15 }
+                        },
+                        y: {
+                            position: 'left',
+                            grid: { color: '#eee' },
+                            ticks: { color: '#666' }
+                        }
+                    }
+                },
+                plugins: [candlestickPlugin, {
+                    id: 'annotations',
+                    beforeDraw: function(chart) {
+                        const ctx = chart.ctx;
+                        const yAxis = chart.scales.y;
+                        const xAxis = chart.scales.x;
+
+                        // Support line
+                        ctx.save();
+                        ctx.strokeStyle = '#26a69a';
+                        ctx.lineWidth = 2;
+                        ctx.setLineDash([5, 5]);
+                        let y = yAxis.getPixelForValue(annotations.support);
+                        ctx.beginPath();
+                        ctx.moveTo(xAxis.left, y);
+                        ctx.lineTo(xAxis.right, y);
+                        ctx.stroke();
+
+                        // Neckline
+                        ctx.strokeStyle = '#ef5350';
+                        ctx.lineWidth = 2;
+                        ctx.setLineDash([]);
+                        y = yAxis.getPixelForValue(annotations.neckline);
+                        ctx.beginPath();
+                        ctx.moveTo(xAxis.left, y);
+                        ctx.lineTo(xAxis.right, y);
+                        ctx.stroke();
+
+                        // Target
+                        ctx.strokeStyle = '#ffd700';
+                        ctx.lineWidth = 2;
+                        ctx.setLineDash([8, 4]);
+                        y = yAxis.getPixelForValue(annotations.target);
+                        ctx.beginPath();
+                        ctx.moveTo(xAxis.left, y);
+                        ctx.lineTo(xAxis.right, y);
+                        ctx.stroke();
+
+                        ctx.restore();
+                    }
+                }]
+            });
+        }
+
+        // Create charts
+        createChart('hsiChart', hsiData, { support: 25000, neckline: 25500, target: 28000 });
+        createChart('stock00916', stock00916, { support: 7.20, neckline: 7.80, target: 9.00 });
+        createChart('stock02318', stock02318, { support: 55.00, neckline: 58.00, target: 65.00 });
+        createChart('stock03690', stock03690, { support: 78.00, neckline: 80.00, target: 100.00 });
+    </script>
+</body>
+</html>
