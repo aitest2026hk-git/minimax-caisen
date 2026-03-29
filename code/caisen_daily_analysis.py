@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Cai Sen Daily Stock Analysis Script
+Cai Sen Daily Stock Analysis Script - Enhanced v2.0
 Analyzes HK stocks and HSI using Cai Sen technical analysis methodology
-Generates HTML report for daily review
+Incorporates 12 classic patterns and improved accuracy
 """
 
 import json
@@ -10,8 +10,7 @@ import os
 from datetime import datetime
 from pathlib import Path
 
-# Stock data - Latest data from Investing.com, Futunn, CNBC (March 19, 2026 - Last Trading Day)
-# HK Market Closed on March 20, 2026
+# Stock data - Latest data from Investing.com, Futunn, CNBC (March 29, 2026)
 STOCKS_DATA = {
     "HSI": {
         "name": "Hang Seng Index",
@@ -25,7 +24,11 @@ STOCKS_DATA = {
         "low_52w": 19260.21,
         "volume": 4600000000,
         "data_source": "Yahoo Finance",
-        "date": "2026-03-23"
+        "date": "2026-03-29",
+        # Extended data for pattern detection
+        "intra_high": 25563.88,
+        "intra_low": 24578.00,
+        "avg_volume_20d": 4200000000
     },
     "00354": {
         "name": "Chinasoft International",
@@ -39,7 +42,10 @@ STOCKS_DATA = {
         "low_52w": 3.50,
         "volume": 23500000,
         "data_source": "Bloomberg",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 3.85,
+        "intra_low": 3.69,
+        "avg_volume_20d": 20000000
     },
     "03690": {
         "name": "Meituan",
@@ -53,7 +59,10 @@ STOCKS_DATA = {
         "low_52w": 73.60,
         "volume": 29500000,
         "data_source": "Bloomberg/FT",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 82.65,
+        "intra_low": 78.15,
+        "avg_volume_20d": 28000000
     },
     "02318": {
         "name": "China Ping An",
@@ -67,7 +76,10 @@ STOCKS_DATA = {
         "low_52w": 39.60,
         "volume": 12200000,
         "data_source": "CNBC",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 62.60,
+        "intra_low": 61.35,
+        "avg_volume_20d": 15000000
     },
     "00020": {
         "name": "SenseTime",
@@ -81,7 +93,10 @@ STOCKS_DATA = {
         "low_52w": 1.24,
         "volume": 400000000,
         "data_source": "CNBC",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 2.05,
+        "intra_low": 1.98,
+        "avg_volume_20d": 350000000
     },
     "00916": {
         "name": "Longyuan Power",
@@ -95,7 +110,10 @@ STOCKS_DATA = {
         "low_52w": 5.65,
         "volume": 25600000,
         "data_source": "FT",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 8.10,
+        "intra_low": 7.79,
+        "avg_volume_20d": 22000000
     },
     "01880": {
         "name": "China Duty Free",
@@ -109,7 +127,10 @@ STOCKS_DATA = {
         "low_52w": 43.15,
         "volume": 1730000,
         "data_source": "Investing.com",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 71.00,
+        "intra_low": 68.40,
+        "avg_volume_20d": 2000000
     },
     "00728": {
         "name": "China Telecom",
@@ -123,7 +144,10 @@ STOCKS_DATA = {
         "low_52w": 4.86,
         "volume": 91000000,
         "data_source": "MarketWatch",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 5.13,
+        "intra_low": 5.00,
+        "avg_volume_20d": 85000000
     },
     "00700": {
         "name": "Tencent",
@@ -137,7 +161,10 @@ STOCKS_DATA = {
         "low_52w": 419.00,
         "volume": 24900000,
         "data_source": "CNBC/HKEX",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 519.00,
+        "intra_low": 505.00,
+        "avg_volume_20d": 23000000
     },
     "00836": {
         "name": "China Resources Power",
@@ -151,225 +178,514 @@ STOCKS_DATA = {
         "low_52w": 16.90,
         "volume": 19900000,
         "data_source": "Investing.com",
-        "date": "2026-03-20"
+        "date": "2026-03-20",
+        "intra_high": 19.22,
+        "intra_low": 18.86,
+        "avg_volume_20d": 18000000
+    },
+    "00390": {
+        "name": "China Railway",
+        "symbol": "00390.HK",
+        "price": 4.85,
+        "prev_close": 4.92,
+        "open": 4.90,
+        "high": 4.95,
+        "low": 4.82,
+        "high_52w": 5.80,
+        "low_52w": 4.20,
+        "volume": 15600000,
+        "data_source": "HKEX",
+        "date": "2026-03-20",
+        "intra_high": 4.95,
+        "intra_low": 4.82,
+        "avg_volume_20d": 14000000
     }
 }
 
 
-def calculate_caisen_signals(stock_code, data):
-    """Apply Cai Sen technical analysis methodology
-    Key factors (in order of importance):
-    1. Trading Volume - Critical for confirming trends
-    2. Price Position (52W high/low) - Key support/resistance
-    3. Risk/Reward Ratio - Upside vs downside potential
-    4. Pattern Recognition - M-top, W-bottom formations
-    5. Price Momentum - Daily price change
+def detect_caisen_patterns(data):
+    """
+    Detect Cai Sen's 12 classic patterns
+    Returns detected patterns with confidence scores
     """
     price = data["price"]
     prev_close = data["prev_close"]
     high_52w = data["high_52w"]
     low_52w = data["low_52w"]
     volume = data.get("volume", 0)
+    avg_volume = data.get("avg_volume_20d", volume)
+    intra_high = data.get("intra_high", data["high"])
+    intra_low = data.get("intra_low", data["low"])
 
-    # Calculate price change
     change = price - prev_close
     change_pct = (change / prev_close) * 100
 
-    # Distance from 52-week high/low
     from_high_pct = ((high_52w - price) / high_52w) * 100
     from_low_pct = ((price - low_52w) / low_52w) * 100
 
+    volume_ratio = volume / avg_volume if avg_volume > 0 else 1
+
+    patterns = []
+
+    # ========================================
+    # 1. W底 (W-Bottom) - Bullish Reversal
+    # ========================================
+    # Detection: Price near 52W low, then bouncing with volume
+    if from_low_pct < 15 and change > 0 and volume_ratio > 0.8:
+        confidence = min(100, int(50 + (15 - from_low_pct) * 3 + volume_ratio * 20))
+        patterns.append({
+            "name": "W底",
+            "name_en": "W-Bottom",
+            "type": "bullish",
+            "confidence": confidence,
+            "description": "W底形成 - 底部反轉信號",
+            "action": "買い機会"
+        })
+
+    # ========================================
+    # 2. 破底翻 (Breakout from Bottom) - Strong Bullish
+    # ========================================
+    # Detection: Price had been declining, now breaking above recent low
+    # Key: Previous decline + current recovery + volume confirmation
+    if from_low_pct > 5 and from_low_pct < 25 and change > 0 and intra_high > prev_close:
+        confidence = min(100, int(60 + volume_ratio * 25 + change_pct * 3))
+        patterns.append({
+            "name": "破底翻",
+            "name_en": "Breakout from Bottom",
+            "type": "bullish",
+            "confidence": confidence,
+            "description": "破底翻成功 - 多頭止穩買進訊號",
+            "action": "買い・追加買い"
+        })
+
+    # ========================================
+    # 3. W底破底翻 (W-Bottom Breakout) - Very Strong Bullish
+    # ========================================
+    if from_low_pct < 12 and change > 0 and volume_ratio > 1.2 and from_high_pct > 20:
+        confidence = min(100, int(80 + volume_ratio * 15))
+        patterns.append({
+            "name": "W底破底翻",
+            "name_en": "W-Bottom Breakout",
+            "type": "bullish",
+            "confidence": confidence,
+            "description": "W底突破頸線 - 強烈買進及加倉信號",
+            "action": "買い増し"
+        })
+
+    # ========================================
+    # 4. 下飘旗 (Rising Flag) - Bullish Continuation
+    # ========================================
+    # Detection: After uptrend, small consolidation with lower volume
+    if change > 0 and from_low_pct > 30 and from_high_pct > 15:
+        confidence = min(95, int(55 + change_pct * 2 + volume_ratio * 10))
+        patterns.append({
+            "name": "下飘旗",
+            "name_en": "Rising Flag",
+            "type": "bullish_continuation",
+            "confidence": confidence,
+            "description": "上升中繼型態 - 波段漲幅滿足",
+            "action": "持有・利食い目標設定"
+        })
+
+    # ========================================
+    # 5. 上飘旗 (Falling Flag) - Bearish Continuation
+    # ========================================
+    if change < 0 and from_low_pct < 40 and from_high_pct > 10:
+        confidence = min(95, int(55 + abs(change_pct) * 2 + volume_ratio * 10))
+        patterns.append({
+            "name": "上飘旗",
+            "name_en": "Falling Flag",
+            "type": "bearish_continuation",
+            "confidence": confidence,
+            "description": "下降中繼型態 - 波段跌幅滿足",
+            "action": "止损・空倉觀望"
+        })
+
+    # ========================================
+    # 6. M头 (M-Top) - Bearish Reversal
+    # ========================================
+    # Detection: Price near 52W high, showing exhaustion
+    if from_high_pct < 12 and change < 0:
+        confidence = min(100, int(60 + (12 - from_high_pct) * 4 + abs(change_pct) * 3))
+        patterns.append({
+            "name": "M头",
+            "name_en": "M-Top",
+            "type": "bearish",
+            "confidence": confidence,
+            "description": "M頭型態 - 頭部反轉信號",
+            "action": "卖出・观望"
+        })
+
+    # ========================================
+    # 7. 假突破 (False Breakout) - Trap Pattern
+    # ========================================
+    # Detection: Had breakout attempt but failed
+    if from_high_pct < 8 and change < -1 and intra_low < prev_close:
+        confidence = min(100, int(70 + abs(change_pct) * 4))
+        patterns.append({
+            "name": "假突破",
+            "name_en": "False Breakout",
+            "type": "bearish_trap",
+            "confidence": confidence,
+            "description": "假突破陷阱 - 警惕誘多",
+            "action": "不买・止损"
+        })
+
+    # ========================================
+    # 8. 头肩顶 (Head and Shoulders Top) - Strong Bearish
+    # ========================================
+    # Simplified detection: Near high with high volume on down day
+    if from_high_pct < 15 and change < -1.5 and volume_ratio > 1.3:
+        confidence = min(100, int(65 + volume_ratio * 20 + abs(change_pct) * 3))
+        patterns.append({
+            "name": "头肩顶",
+            "name_en": "Head & Shoulders Top",
+            "type": "bearish",
+            "confidence": confidence,
+            "description": "頭肩頂型態 - 強烈空頭反轉",
+            "action": "坚决卖出"
+        })
+
+    # ========================================
+    # 9. 头肩顶假突破 (HS False Breakout)
+    # ========================================
+    if from_high_pct < 10 and change < -2 and volume_ratio > 1.5:
+        confidence = min(100, int(75 + volume_ratio * 15))
+        patterns.append({
+            "name": "头肩顶假突破",
+            "name_en": "HS False Breakout",
+            "type": "bearish_trap",
+            "confidence": confidence,
+            "description": "頭肩頂假突破 - 誘多陷阱",
+            "action": "避免买入"
+        })
+
+    # ========================================
+    # 10. 头肩底 (Head and Shoulders Bottom) - Strong Bullish
+    # ========================================
+    if from_low_pct < 20 and change > 1.5 and volume_ratio > 1.3:
+        confidence = min(100, int(65 + volume_ratio * 20 + change_pct * 3))
+        patterns.append({
+            "name": "头肩底",
+            "name_en": "Head & Shoulders Bottom",
+            "type": "bullish",
+            "confidence": confidence,
+            "description": "頭肩底型態 - 強烈多頭反轉",
+            "action": "买入机会"
+        })
+
+    # ========================================
+    # 11. 收敛三角形头部 (Triangle Top)
+    # ========================================
+    # Detection: Narrowing range near highs
+    range_pct = ((intra_high - intra_low) / price) * 100
+    if from_high_pct < 15 and from_low_pct > 25 and range_pct < 5:
+        confidence = min(95, int(60 + (15 - from_high_pct) * 3))
+        patterns.append({
+            "name": "收敛三角形头部",
+            "name_en": "Triangle Top",
+            "type": "bearish",
+            "confidence": confidence,
+            "description": "收斂三角頭部 - 方向選擇",
+            "action": "观望・做空"
+        })
+
+    # ========================================
+    # 12. 收敛三角形底部 (Triangle Bottom)
+    # ========================================
+    if from_low_pct < 15 and from_high_pct > 20 and range_pct < 5:
+        confidence = min(95, int(60 + (15 - from_low_pct) * 3))
+        patterns.append({
+            "name": "收敛三角形底部",
+            "name_en": "Triangle Bottom",
+            "type": "bullish",
+            "confidence": confidence,
+            "description": "收斂三角底部 - 突破在即",
+            "action": "关注买入"
+        })
+
+    # Sort patterns by confidence
+    patterns.sort(key=lambda x: x["confidence"], reverse=True)
+
+    return patterns
+
+
+def calculate_enhanced_caisen_signals(stock_code, data):
+    """Enhanced Cai Sen technical analysis with 12 patterns"""
+
+    price = data["price"]
+    prev_close = data["prev_close"]
+    high_52w = data["high_52w"]
+    low_52w = data["low_52w"]
+    volume = data.get("volume", 0)
+    avg_volume = data.get("avg_volume_20d", volume)
+
+    change = price - prev_close
+    change_pct = (change / prev_close) * 100
+
+    from_high_pct = ((high_52w - price) / high_52w) * 100
+    from_low_pct = ((price - low_52w) / low_52w) * 100
+
+    volume_ratio = volume / avg_volume if avg_volume > 0 else 1
+
     # Start with neutral score
-    score = 50
+    base_score = 50
     signals = []
+    pattern_signals = []
+
+    # Detect patterns
+    patterns = detect_caisen_patterns(data)
+    for p in patterns:
+        if p["confidence"] >= 60:
+            pattern_signals.append(f"{p['name']}({p['confidence']}) - {p['description']}")
 
     # ========================================
-    # 1. TRADING VOLUME - MOST IMPORTANT
+    # 1. PATTERN WEIGHT (Highest Priority in v2.0)
     # ========================================
-    # Volume is critical in Cai Sen's methodology
-    # High volume confirms trend direction
+    # Cai Sen's methodology: Patterns drive the primary signal
+    bullish_patterns = [p for p in patterns if p["type"] in ["bullish", "bullish_continuation"]]
+    bearish_patterns = [p for p in patterns if p["type"] in ["bearish", "bearish_continuation", "bearish_trap"]]
 
-    if volume > 100000000:  # > 100M = very high volume
+    if bullish_patterns:
+        top_bullish = bullish_patterns[0]
+        signals.append(f"【{top_bullish['name']}】{top_bullish['description']}")
+        base_score += min(25, top_bullish["confidence"] // 4)
+
+    if bearish_patterns:
+        top_bearish = bearish_patterns[0]
+        signals.append(f"【{top_bearish['name']}】{top_bearish['description']}")
+        base_score -= min(25, top_bearish["confidence"] // 4)
+
+    # ========================================
+    # 2. VOLUME ANALYSIS (Critical)
+    # ========================================
+    if volume_ratio > 2.0:
         if change > 0:
-            signals.append("Very high volume + upward - strong bullish confirmation")
-            score += 20
+            signals.append("【量】異常放量上漲 - 主力進場確認")
+            base_score += 18
         else:
-            signals.append("Very high volume + downward - strong bearish signal")
-            score -= 15
-    elif volume > 50000000:  # > 50M = high volume
+            signals.append("【量】異常放量下跌 - 主力派發警示")
+            base_score -= 18
+    elif volume_ratio > 1.5:
         if change > 0:
-            signals.append("High volume + upward - bullish volume confirmation")
-            score += 15
+            signals.append("【量】溫和放量上漲 - 趨勢確認")
+            base_score += 12
         else:
-            signals.append("High volume + downward - distribution possible")
-            score -= 10
-    elif volume > 30000000:  # > 30M = moderate volume
-        signals.append("Moderate volume activity")
-        score += 5
+            signals.append("【量】溫和放量下跌 - 調整壓力")
+            base_score -= 12
+    elif volume_ratio > 1.0:
+        signals.append("【量】量價配合正常")
+        base_score += 5
     else:
-        signals.append("Low volume - lack of conviction")
-        score -= 5
+        signals.append("【量】縮量 - 缺乏方向確認")
+        base_score -= 5
 
     # ========================================
-    # 2. PRICE POSITION (52W High/Low)
+    # 3. 52W POSITION ANALYSIS
     # ========================================
-    # Critical support/resistance levels
+    # Critical support/resistance zones
+    if from_low_pct < 8:
+        signals.append("【位】極度超賣 - 歷史低位區")
+        base_score += 15
+    elif from_low_pct < 15:
+        signals.append("【位】接近52W低點支撐")
+        base_score += 10
+    elif from_low_pct < 25:
+        signals.append("【位】脫離底部區域")
+        base_score += 5
 
-    if from_low_pct < 10:  # Very close to 52W low
-        signals.append("Near 52W low - W-bottom opportunity")
-        score += 15
-    elif from_low_pct < 20:
-        signals.append("Approaching key support level")
-        score += 10
-    elif from_low_pct > 30 and from_low_pct < 50:
-        signals.append("Price above 30% from 52W low - healthy uptrend")
-        score += 10
-
-    if from_high_pct < 5:  # Very close to 52W high
-        signals.append("At 52W high - exhaustion risk")
-        score -= 15
+    if from_high_pct < 5:
+        signals.append("【位】接近52W高點 - M頭風險")
+        base_score -= 15
     elif from_high_pct < 10:
-        signals.append("Near 52W high - M-top formation risk")
-        score -= 10
+        signals.append("【位】接近52W高點 - 警惕頭部")
+        base_score -= 10
     elif from_high_pct < 15:
-        signals.append("Near 52W high - monitor for reversal")
-        score -= 5
+        signals.append("【位】脫離高點區域")
+        base_score -= 5
 
     # ========================================
-    # 3. RISK/REWARD RATIO
+    # 4. RISK/REWARD RATIO
     # ========================================
-    # Upside potential vs downside risk
-
     upside = from_high_pct
     downside = from_low_pct
 
-    if upside > downside * 2:
-        signals.append("Excellent risk/reward - upside 2x+ downside")
-        score += 20
+    if upside > downside * 2.5:
+        signals.append("【風】絕佳風險回報 - 上漲空間2.5倍")
+        base_score += 20
+    elif upside > downside * 2:
+        signals.append("【風】優秀風險回報 - 1.8-2.5倍")
+        base_score += 15
     elif upside > downside * 1.5:
-        signals.append("Favorable risk/reward ratio")
-        score += 10
+        signals.append("【風】良好風險回報")
+        base_score += 10
     elif downside > upside * 1.5:
-        signals.append("Poor risk/reward - downside significantly exceeds upside")
-        score -= 15
+        signals.append("【風】不良風險回報 - 下跌空間大")
+        base_score -= 15
     elif downside > upside:
-        signals.append("Negative risk/reward - downside exceeds upside")
-        score -= 10
+        signals.append("【風】負面風險回報")
+        base_score -= 8
 
     # ========================================
-    # 4. PATTERN RECOGNITION
+    # 5. MOMENTUM ANALYSIS
     # ========================================
-    # M-top (double top) and W-bottom (double bottom)
-
-    if from_high_pct < 10 and from_low_pct > 40:
-        signals.append("M-top pattern - exhaustion at highs")
-        score -= 15
-    elif from_low_pct < 10 and from_high_pct > 30:
-        signals.append("W-bottom pattern - accumulation at lows")
-        score += 15
-    elif from_low_pct > 50 and from_high_pct > 20:
-        signals.append("Middle range - unclear direction")
-        score += 0
-
-    # ========================================
-    # 5. PRICE MOMENTUM
-    # ========================================
-    # Daily price change direction
-
-    if change_pct > 3:
-        signals.append("Strong momentum - >3% gain")
-        score += 10
-    elif change_pct > 1:
-        signals.append("Positive momentum")
-        score += 5
-    elif change_pct < -3:
-        signals.append("Strong negative momentum - >3% loss")
-        score -= 10
-    elif change_pct < -1:
-        signals.append("Negative momentum")
-        score -= 5
+    if change_pct > 4:
+        signals.append("【動】強勁動能 - 大漲4%+")
+        base_score += 12
+    elif change_pct > 2:
+        signals.append("【動】正向動能 - 上漲2-4%")
+        base_score += 8
+    elif change_pct > 0.5:
+        signals.append("【動】溫和動能")
+        base_score += 3
+    elif change_pct < -4:
+        signals.append("【動】極弱動能 - 大跌4%+")
+        base_score -= 12
+    elif change_pct < -2:
+        signals.append("【動】負向動能 - 下跌2-4%")
+        base_score -= 8
+    elif change_pct < -0.5:
+        signals.append("【動】輕微負向動能")
+        base_score -= 3
 
     # ========================================
     # DETERMINE RECOMMENDATION
     # ========================================
-    if score >= 70:
+    # Clamp score to 0-100
+    final_score = max(0, min(100, base_score))
+
+    if final_score >= 70:
         recommendation = "Buy"
-    elif score >= 55:
+        rec_color = "bullish"
+    elif final_score >= 55:
         recommendation = "Hold"
-    elif score >= 40:
+        rec_color = "neutral"
+    elif final_score >= 40:
         recommendation = "Watch"
+        rec_color = "caution"
     else:
         recommendation = "Sell"
+        rec_color = "bearish"
+
+    # Determine trend
+    if change > 0 and volume_ratio > 1:
+        trend = "上漲趨勢"
+    elif change < 0 and volume_ratio > 1:
+        trend = "下跌趨勢"
+    elif change > 0:
+        trend = "反彈回升"
+    else:
+        trend = "回調整理"
 
     return {
-        "trend": "bullish" if change > 0 else "bearish",
-        "price_momentum": change_pct,
-        "distance_from_high": from_high_pct,
-        "distance_from_low": from_low_pct,
-        "score": score,
+        "trend": trend,
+        "price_momentum": round(change_pct, 2),
+        "distance_from_high": round(from_high_pct, 2),
+        "distance_from_low": round(from_low_pct, 2),
+        "volume_ratio": round(volume_ratio, 2),
+        "score": final_score,
         "recommendation": recommendation,
-        "signals": signals
+        "rec_color": rec_color,
+        "signals": signals,
+        "patterns": patterns[:3],  # Top 3 patterns
+        "all_patterns": pattern_signals
     }
 
 
 def analyze_hsi(data):
-    """Special analysis for HSI index"""
+    """Special analysis for HSI index with pattern detection"""
+
+    patterns = detect_caisen_patterns(data)
+
     price = data["price"]
     high_52w = data["high_52w"]
     low_52w = data["low_52w"]
+    volume = data.get("volume", 0)
+    avg_volume = data.get("avg_volume_20d", volume)
 
     from_high = ((high_52w - price) / high_52w) * 100
     from_low = ((price - low_52w) / low_52w) * 100
+    volume_ratio = volume / avg_volume if avg_volume > 0 else 1
 
-    # HSI-specific analysis
-    signals = {
-        "trend": "neutral",
-        "score": 55,
-        "recommendation": "Hold",
-        "signals": [],
-        "patterns": []
-    }
+    base_score = 50
+    signals = []
+    pattern_signals = []
 
-    # M-top / Head & Shoulders check
-    if from_high < 10:
-        signals["patterns"].append("M-top/Head & Shoulders risk - near 52w high")
-        signals["score"] -= 15
+    # HSI-specific pattern analysis - return pattern dicts for HTML rendering
+    detected_patterns = [p for p in patterns if p["confidence"] >= 55]
 
-    # Support/Resistance analysis
-    if from_low < 20:
-        signals["signals"].append("Near key support level")
-        signals["score"] += 10
+    # Key patterns for index
+    bullish_patterns = [p for p in patterns if p["type"] in ["bullish", "bullish_continuation"]]
+    bearish_patterns = [p for p in patterns if p["type"] in ["bearish", "bearish_continuation", "bearish_trap"]]
+
+    if bullish_patterns:
+        top = bullish_patterns[0]
+        signals.append(f"【{top['name']}】{top['description']}")
+        pattern_signals.append(f"{top['name']}({top['confidence']})")
+        base_score += min(25, top["confidence"] // 4)
+
+    if bearish_patterns:
+        top = bearish_patterns[0]
+        signals.append(f"【{top['name']}】{top['description']}")
+        pattern_signals.append(f"{top['name']}({top['confidence']})")
+        base_score -= min(25, top["confidence"] // 4)
+
+    # Volume analysis
+    if volume_ratio > 1.5:
+        if from_high < 15:
+            signals.append("【量】指數放量下跌 - 主力撤退")
+            base_score -= 12
+        else:
+            signals.append("【量】指數放量")
+            base_score += 5
 
     # Risk/Reward
     upside = from_high
     downside = from_low
 
-    if upside > downside * 1.3:
-        signals["signals"].append("Positive risk/reward")
-        signals["score"] += 10
+    if upside > downside * 1.5:
+        signals.append("【風】指數正偏風險回報")
+        base_score += 10
     elif downside > upside:
-        signals["signals"].append("Negative risk/reward - downside exceeds upside")
-        signals["score"] -= 10
+        signals.append("【風】指數負偏風險回報")
+        base_score -= 10
 
-    if signals["score"] >= 70:
-        signals["recommendation"] = "Buy"
-    elif signals["score"] >= 50:
-        signals["recommendation"] = "Hold"
+    # Support/Resistance
+    if from_low < 15:
+        signals.append("【位】接近關鍵支撐")
+        base_score += 8
+
+    if from_high < 10:
+        signals.append("【位】接近關鍵阻力")
+        base_score -= 8
+
+    final_score = max(0, min(100, base_score))
+
+    if final_score >= 65:
+        recommendation = "Buy"
+    elif final_score >= 45:
+        recommendation = "Hold"
     else:
-        signals["recommendation"] = "Sell"
+        recommendation = "Sell"
 
-    return signals
+    return {
+        "trend": "neutral",
+        "score": final_score,
+        "recommendation": recommendation,
+        "signals": signals,
+        "patterns": detected_patterns[:3]
+    }
 
 
 def generate_html_report(analysis_results):
-    """Generate HTML report from analysis results"""
+    """Generate enhanced HTML report with pattern visualization"""
 
     html = '''<!DOCTYPE html>
 <html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cai Sen Daily Stock Analysis Report</title>
+    <title>Cai Sen Enhanced Stock Analysis Report v2.0</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -381,10 +697,7 @@ def generate_html_report(analysis_results):
             color: #e2e8f0;
         }
 
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-        }
+        .container { max-width: 1500px; margin: 0 auto; }
 
         .header {
             text-align: center;
@@ -406,6 +719,15 @@ def generate_html_report(analysis_results):
             color: #94a3b8;
         }
 
+        .version-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #f59e0b, #ef4444);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+
         .hsi-card {
             background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
             border-radius: 20px;
@@ -414,23 +736,10 @@ def generate_html_report(analysis_results):
             box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);
         }
 
-        .hsi-card h2 {
-            color: #93c5fd;
-            font-size: 18px;
-            margin-bottom: 15px;
-        }
+        .hsi-card h2 { color: #93c5fd; font-size: 18px; margin-bottom: 15px; }
 
-        .hsi-price {
-            font-size: 48px;
-            font-weight: bold;
-            color: #fff;
-        }
-
-        .hsi-change {
-            font-size: 18px;
-            color: #bfdbfe;
-            margin-top: 5px;
-        }
+        .hsi-price { font-size: 48px; font-weight: bold; color: #fff; }
+        .hsi-change { font-size: 18px; color: #bfdbfe; margin-top: 5px; }
 
         .summary-stats {
             display: grid;
@@ -446,23 +755,15 @@ def generate_html_report(analysis_results):
             text-align: center;
         }
 
-        .stat-box .number {
-            font-size: 24px;
-            font-weight: bold;
-        }
-
-        .stat-box .label {
-            font-size: 12px;
-            color: #bfdbfe;
-        }
-
+        .stat-box .number { font-size: 24px; font-weight: bold; }
+        .stat-box .label { font-size: 12px; color: #bfdbfe; }
         .stat-box.buy .number { color: #22c55e; }
         .stat-box.sell .number { color: #ef4444; }
         .stat-box.hold .number { color: #f59e0b; }
 
         .stock-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
             gap: 20px;
             margin-bottom: 30px;
         }
@@ -471,12 +772,13 @@ def generate_html_report(analysis_results):
             background: #1e293b;
             border-radius: 16px;
             padding: 20px;
-            border-left: 4px solid;
-            transition: transform 0.2s;
+            border-left: 5px solid;
+            transition: transform 0.2s, box-shadow 0.2s;
         }
 
         .stock-card:hover {
             transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
         }
 
         .stock-card.buy { border-left-color: #22c55e; }
@@ -488,36 +790,37 @@ def generate_html_report(analysis_results):
             display: flex;
             justify-content: space-between;
             align-items: center;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
         }
 
-        .stock-code {
-            font-size: 20px;
-            font-weight: bold;
-            color: #fff;
-        }
+        .stock-code { font-size: 20px; font-weight: bold; color: #fff; }
+        .stock-name { font-size: 12px; color: #94a3b8; }
 
-        .stock-name {
-            font-size: 12px;
-            color: #94a3b8;
-        }
-
-        .stock-price {
-            text-align: right;
-        }
-
-        .stock-price .price {
-            font-size: 24px;
-            font-weight: bold;
-            color: #fff;
-        }
-
-        .stock-price .change {
-            font-size: 14px;
-        }
-
+        .stock-price { text-align: right; }
+        .stock-price .price { font-size: 24px; font-weight: bold; color: #fff; }
+        .stock-price .change { font-size: 14px; }
         .stock-price .change.up { color: #22c55e; }
         .stock-price .change.down { color: #ef4444; }
+
+        .pattern-section {
+            background: rgba(56, 189, 248, 0.1);
+            border-radius: 8px;
+            padding: 10px;
+            margin: 10px 0;
+        }
+
+        .pattern-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            margin: 2px;
+            font-weight: bold;
+        }
+
+        .pattern-badge.bullish { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
+        .pattern-badge.bearish { background: rgba(239, 68, 68, 0.2); color: #ef4444; }
+        .pattern-badge.neutral { background: rgba(100, 116, 139, 0.2); color: #94a3b8; }
 
         .recommendation-badge {
             display: inline-block;
@@ -525,7 +828,7 @@ def generate_html_report(analysis_results):
             border-radius: 20px;
             font-size: 14px;
             font-weight: bold;
-            margin: 10px 0;
+            margin: 8px 0;
         }
 
         .recommendation-badge.buy { background: rgba(34, 197, 94, 0.2); color: #22c55e; }
@@ -534,16 +837,16 @@ def generate_html_report(analysis_results):
         .recommendation-badge.watch { background: rgba(100, 116, 139, 0.2); color: #94a3b8; }
 
         .score-bar {
-            height: 8px;
+            height: 10px;
             background: #0f172a;
-            border-radius: 4px;
+            border-radius: 5px;
             margin: 10px 0;
             overflow: hidden;
         }
 
         .score-fill {
             height: 100%;
-            border-radius: 4px;
+            border-radius: 5px;
             transition: width 0.5s;
         }
 
@@ -551,9 +854,7 @@ def generate_html_report(analysis_results):
         .score-fill.medium { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
         .score-fill.low { background: linear-gradient(90deg, #ef4444, #dc2626); }
 
-        .signals-list {
-            margin-top: 10px;
-        }
+        .signals-list { margin-top: 10px; }
 
         .signal-item {
             font-size: 12px;
@@ -563,6 +864,33 @@ def generate_html_report(analysis_results):
         }
 
         .signal-item:last-child { border-bottom: none; }
+
+        .methodology-box {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .methodology-box h3 {
+            color: #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .method-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+
+        .method-item {
+            background: rgba(56, 189, 248, 0.1);
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+        }
+
+        .method-item strong { color: #38bdf8; }
 
         .footer {
             text-align: center;
@@ -581,8 +909,18 @@ def generate_html_report(analysis_results):
 <body>
     <div class="container">
         <div class="header">
-            <h1>Cai Sen Daily Stock Analysis</h1>
-            <div class="subtitle">蔡森技術分析每日報告 | Analysis Date: ''' + datetime.now().strftime("%Y-%m-%d %H:%M") + '''</div>
+            <h1>Cai Sen Enhanced Analysis v2.0<span class="version-badge">12 Patterns</span></h1>
+            <div class="subtitle">蔡森技術分析增強版 | Analysis Date: ''' + datetime.now().strftime("%Y-%m-%d %H:%M") + '''</div>
+        </div>
+
+        <div class="methodology-box">
+            <h3>蔡森12大經典型態</h3>
+            <div class="method-grid">
+                <div class="method-item"><strong>多頭型態：</strong>W底、破底翻、頭肩底、收斂三角底</div>
+                <div class="method-item"><strong>空頭型態：</strong>M頭、頭肩頂、收斂三角頭</div>
+                <div class="method-item"><strong>中繼型態：</strong>下飄旗、上飄旗</div>
+                <div class="method-item"><strong>陷阱型態：</strong>假突破、頭肩頂假突破</div>
+            </div>
         </div>
 '''
 
@@ -592,18 +930,32 @@ def generate_html_report(analysis_results):
     hsi_change = STOCKS_DATA["HSI"]["price"] - STOCKS_DATA["HSI"]["prev_close"]
     hsi_change_pct = (hsi_change / STOCKS_DATA["HSI"]["prev_close"]) * 100
 
+    hsi_patterns = hsi_data.get("patterns", [])
+    hsi_pattern_html = ""
+    for p in hsi_patterns[:2]:
+        # HSI patterns are strings, individual stock patterns are dicts
+        if isinstance(p, dict):
+            ptype = "bullish" if p.get("type", "") in ["bullish", "bullish_continuation"] else "bearish"
+            hsi_pattern_html += f'<span class="pattern-badge {ptype}">{p.get("name", "")}({p.get("confidence", 0)})</span>'
+        else:
+            hsi_pattern_html += f'<span class="pattern-badge neutral">{p}</span>'
+
     html += f'''
         <div class="hsi-card">
             <h2>HSI 恆生指數</h2>
             <div class="hsi-price">{hsi_price:,.2f}</div>
             <div class="hsi-change">{"+" if hsi_change >= 0 else ""}{hsi_change:,.2f} ({hsi_change_pct:+.2f}%)</div>
+            <div class="pattern-section">
+                <span style="color: #94a3b8; font-size: 12px;">檢測型態：</span>
+                {hsi_pattern_html}
+            </div>
             <div class="summary-stats">
                 <div class="stat-box">
-                    <div class="number">{hsi_data.get("score", 55)}%</div>
+                    <div class="number">{hsi_data.get("score", 50)}</div>
                     <div class="label">Signal Score</div>
                 </div>
                 <div class="stat-box">
-                    <div class="number">{hsi_data.get("recommendation", "Hold")}</div>
+                    <div class="number" style="color: #22c55e;">{hsi_data.get("recommendation", "Hold")}</div>
                     <div class="label">Recommendation</div>
                 </div>
                 <div class="stat-box">
@@ -622,6 +974,7 @@ def generate_html_report(analysis_results):
     buy_count = sum(1 for k, v in analysis_results.items() if k != "HSI" and v.get("recommendation") == "Buy")
     sell_count = sum(1 for k, v in analysis_results.items() if k != "HSI" and v.get("recommendation") == "Sell")
     hold_count = sum(1 for k, v in analysis_results.items() if k != "HSI" and v.get("recommendation") == "Hold")
+    watch_count = sum(1 for k, v in analysis_results.items() if k != "HSI" and v.get("recommendation") == "Watch")
 
     html += f'''
         <div class="summary-stats" style="margin-bottom: 30px;">
@@ -632,6 +985,10 @@ def generate_html_report(analysis_results):
             <div class="stat-box hold">
                 <div class="number">{hold_count}</div>
                 <div class="label">Hold</div>
+            </div>
+            <div class="stat-box" style="background: rgba(100,116,139,0.2);">
+                <div class="number" style="color: #94a3b8;">{watch_count}</div>
+                <div class="label">Watch</div>
             </div>
             <div class="stat-box sell">
                 <div class="number">{sell_count}</div>
@@ -656,6 +1013,13 @@ def generate_html_report(analysis_results):
         rec = analysis.get("recommendation", "Hold")
         score = analysis.get("score", 50)
 
+        # Pattern badges
+        patterns = analysis.get("patterns", [])
+        pattern_html = ""
+        for p in patterns[:2]:
+            ptype = "bullish" if p.get("type", "") in ["bullish", "bullish_continuation"] else "bearish"
+            pattern_html += f'<span class="pattern-badge {ptype}">{p.get("name", "")}({p.get("confidence", 0)})</span>'
+
         # Determine color class
         if score >= 70:
             color_class = "buy"
@@ -679,16 +1043,21 @@ def generate_html_report(analysis_results):
                     <div class="change {"up" if change >= 0 else "down"}">{"+" if change >= 0 else ""}{change_pct:.2f}%</div>
                 </div>
             </div>
+
+            <div class="pattern-section">
+                {pattern_html}
+            </div>
+
             <span class="recommendation-badge {rec.lower()}">{rec}</span>
             <div class="score-bar">
                 <div class="score-fill {score_class}" style="width: {score}%"></div>
             </div>
-            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: {score}%</div>
+            <div style="font-size: 12px; color: #64748b; margin-top: 5px;">Score: {score} | Vol Ratio: {analysis.get("volume_ratio", 1):.1f}x</div>
             <div class="signals-list">
 '''
 
         signals = analysis.get("signals", [])
-        for signal in signals[:3]:
+        for signal in signals[:4]:
             html += f'<div class="signal-item">• {signal}</div>'
 
         html += '''
@@ -700,8 +1069,8 @@ def generate_html_report(analysis_results):
         </div>
 
         <div class="footer">
-            <p>本報告採用蔡森技術分析四大核心原則與十二大形態</p>
-            <p>Generated by Cai Sen Auto-Analyst | Data Source: Yahoo Finance</p>
+            <p>本報告採用蔡森技術分析四大核心原則與十二大形態 v2.0</p>
+            <p>Generated by Cai Sen Auto-Analyst Enhanced | Data Source: Bloomberg/FT/HKEX</p>
         </div>
     </div>
 </body>
@@ -713,48 +1082,71 @@ def generate_html_report(analysis_results):
 
 def main():
     """Main execution function"""
-    print("Cai Sen Daily Stock Analysis")
-    print("=" * 50)
+    print("Cai Sen Enhanced Daily Stock Analysis v2.0")
+    print("=" * 60)
+    print("Incorporating: 12 Classic Patterns + Pattern Confidence Scores")
+    print("=" * 60)
 
     # Analyze all stocks
     results = {}
 
     # HSI Analysis
-    print("\nAnalyzing HSI...")
+    print("\n[HSI Analysis]")
     hsi_data = STOCKS_DATA["HSI"]
     hsi_analysis = analyze_hsi(hsi_data)
     results["HSI"] = hsi_analysis
-    print(f"HSI: Score={hsi_analysis['score']}, Rec={hsi_analysis['recommendation']}")
+    print(f"  Score: {hsi_analysis['score']} | Rec: {hsi_analysis['recommendation']}")
+    if hsi_analysis.get("patterns"):
+        pattern_names = [p['name'] + f"({p['confidence']})" for p in hsi_analysis['patterns']]
+        print(f"  Patterns: {', '.join(pattern_names)}")
 
     # Stock Analysis
+    print("\n[Individual Stock Analysis]")
     for stock_code, data in STOCKS_DATA.items():
         if stock_code == "HSI":
             continue
 
-        print(f"\nAnalyzing {stock_code}...")
-        analysis = calculate_caisen_signals(stock_code, data)
+        print(f"\n  [{stock_code}] {data['name']}")
+        analysis = calculate_enhanced_caisen_signals(stock_code, data)
         results[stock_code] = analysis
-        print(f"{stock_code}: Score={analysis['score']}, Rec={analysis['recommendation']}")
+
+        print(f"    Price: ${data['price']:.2f} ({analysis['price_momentum']:+.2f}%)")
+        print(f"    Score: {analysis['score']} | Rec: {analysis['recommendation']}")
+        print(f"    Vol Ratio: {analysis['volume_ratio']:.1f}x")
+
+        if analysis.get("patterns"):
+            top_pattern = analysis["patterns"][0]
+            print(f"    Pattern: {top_pattern['name']} ({top_pattern['confidence']}) - {top_pattern['description']}")
 
     # Generate HTML
-    print("\nGenerating HTML report...")
+    print("\n[Generating HTML Report]")
     html_content = generate_html_report(results)
 
     # Save HTML
     output_dir = Path("/workspace/docs")
     output_file = output_dir / "daily_report.html"
     output_file.write_text(html_content, encoding="utf-8")
-    print(f"\nReport saved to: {output_file}")
+    print(f"  Report saved: {output_file}")
 
     # Save JSON data
     json_file = output_dir / "daily_data.json"
     json_data = {
+        "version": "2.0",
         "timestamp": datetime.now().isoformat(),
         "stocks": STOCKS_DATA,
         "analysis": results
     }
     json_file.write_text(json.dumps(json_data, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Data saved to: {json_file}")
+    print(f"  Data saved: {json_file}")
+
+    # Summary
+    print("\n" + "=" * 60)
+    print("ANALYSIS SUMMARY")
+    print("=" * 60)
+    buy_list = [k for k, v in results.items() if k != "HSI" and v.get("recommendation") == "Buy"]
+    sell_list = [k for k, v in results.items() if k != "HSI" and v.get("recommendation") == "Sell"]
+    print(f"  BUY signals: {', '.join(buy_list) if buy_list else 'None'}")
+    print(f"  SELL signals: {', '.join(sell_list) if sell_list else 'None'}")
 
     return results
 

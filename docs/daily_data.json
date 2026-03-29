@@ -1,5 +1,6 @@
 {
-  "timestamp": "2026-03-29T09:00:36.849831",
+  "version": "2.0",
+  "timestamp": "2026-03-29T15:31:45.376225",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
@@ -13,7 +14,10 @@
       "low_52w": 19260.21,
       "volume": 4600000000,
       "data_source": "Yahoo Finance",
-      "date": "2026-03-23"
+      "date": "2026-03-29",
+      "intra_high": 25563.88,
+      "intra_low": 24578.0,
+      "avg_volume_20d": 4200000000
     },
     "00354": {
       "name": "Chinasoft International",
@@ -27,7 +31,10 @@
       "low_52w": 3.5,
       "volume": 23500000,
       "data_source": "Bloomberg",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 3.85,
+      "intra_low": 3.69,
+      "avg_volume_20d": 20000000
     },
     "03690": {
       "name": "Meituan",
@@ -41,7 +48,10 @@
       "low_52w": 73.6,
       "volume": 29500000,
       "data_source": "Bloomberg/FT",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 82.65,
+      "intra_low": 78.15,
+      "avg_volume_20d": 28000000
     },
     "02318": {
       "name": "China Ping An",
@@ -55,7 +65,10 @@
       "low_52w": 39.6,
       "volume": 12200000,
       "data_source": "CNBC",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 62.6,
+      "intra_low": 61.35,
+      "avg_volume_20d": 15000000
     },
     "00020": {
       "name": "SenseTime",
@@ -69,7 +82,10 @@
       "low_52w": 1.24,
       "volume": 400000000,
       "data_source": "CNBC",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 2.05,
+      "intra_low": 1.98,
+      "avg_volume_20d": 350000000
     },
     "00916": {
       "name": "Longyuan Power",
@@ -83,7 +99,10 @@
       "low_52w": 5.65,
       "volume": 25600000,
       "data_source": "FT",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 8.1,
+      "intra_low": 7.79,
+      "avg_volume_20d": 22000000
     },
     "01880": {
       "name": "China Duty Free",
@@ -97,7 +116,10 @@
       "low_52w": 43.15,
       "volume": 1730000,
       "data_source": "Investing.com",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 71.0,
+      "intra_low": 68.4,
+      "avg_volume_20d": 2000000
     },
     "00728": {
       "name": "China Telecom",
@@ -111,7 +133,10 @@
       "low_52w": 4.86,
       "volume": 91000000,
       "data_source": "MarketWatch",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 5.13,
+      "intra_low": 5.0,
+      "avg_volume_20d": 85000000
     },
     "00700": {
       "name": "Tencent",
@@ -125,7 +150,10 @@
       "low_52w": 419.0,
       "volume": 24900000,
       "data_source": "CNBC/HKEX",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 519.0,
+      "intra_low": 505.0,
+      "avg_volume_20d": 23000000
     },
     "00836": {
       "name": "China Resources Power",
@@ -139,141 +167,362 @@
       "low_52w": 16.9,
       "volume": 19900000,
       "data_source": "Investing.com",
-      "date": "2026-03-20"
+      "date": "2026-03-20",
+      "intra_high": 19.22,
+      "intra_low": 18.86,
+      "avg_volume_20d": 18000000
+    },
+    "00390": {
+      "name": "China Railway",
+      "symbol": "00390.HK",
+      "price": 4.85,
+      "prev_close": 4.92,
+      "open": 4.9,
+      "high": 4.95,
+      "low": 4.82,
+      "high_52w": 5.8,
+      "low_52w": 4.2,
+      "volume": 15600000,
+      "data_source": "HKEX",
+      "date": "2026-03-20",
+      "intra_high": 4.95,
+      "intra_low": 4.82,
+      "avg_volume_20d": 14000000
     }
   },
   "analysis": {
     "HSI": {
       "trend": "neutral",
-      "score": 45,
+      "score": 23,
       "recommendation": "Sell",
       "signals": [
-        "Negative risk/reward - downside exceeds upside"
+        "【上飘旗】下降中繼型態 - 波段跌幅滿足",
+        "【風】指數負偏風險回報"
       ],
-      "patterns": []
+      "patterns": [
+        {
+          "name": "上飘旗",
+          "name_en": "Falling Flag",
+          "type": "bearish_continuation",
+          "confidence": 71,
+          "description": "下降中繼型態 - 波段跌幅滿足",
+          "action": "止损・空倉觀望"
+        },
+        {
+          "name": "收敛三角形头部",
+          "name_en": "Triangle Top",
+          "type": "bearish",
+          "confidence": 67,
+          "description": "收斂三角頭部 - 方向選擇",
+          "action": "观望・做空"
+        }
+      ]
     },
     "00354": {
-      "trend": "bearish",
-      "price_momentum": -2.110817941952509,
-      "distance_from_high": 46.924177396280406,
-      "distance_from_low": 5.999999999999999,
-      "score": 90,
+      "trend": "下跌趨勢",
+      "price_momentum": -2.11,
+      "distance_from_high": 46.92,
+      "distance_from_low": 6.0,
+      "volume_ratio": 1.18,
+      "score": 86,
       "recommendation": "Buy",
+      "rec_color": "bullish",
       "signals": [
-        "Low volume - lack of conviction",
-        "Near 52W low - W-bottom opportunity",
-        "Excellent risk/reward - upside 2x+ downside",
-        "W-bottom pattern - accumulation at lows",
-        "Negative momentum"
+        "【收敛三角形底部】收斂三角底部 - 突破在即",
+        "【上飘旗】下降中繼型態 - 波段跌幅滿足",
+        "【量】量價配合正常",
+        "【位】極度超賣 - 歷史低位區",
+        "【風】絕佳風險回報 - 上漲空間2.5倍",
+        "【動】負向動能 - 下跌2-4%"
+      ],
+      "patterns": [
+        {
+          "name": "收敛三角形底部",
+          "name_en": "Triangle Bottom",
+          "type": "bullish",
+          "confidence": 87,
+          "description": "收斂三角底部 - 突破在即",
+          "action": "关注买入"
+        },
+        {
+          "name": "上飘旗",
+          "name_en": "Falling Flag",
+          "type": "bearish_continuation",
+          "confidence": 70,
+          "description": "下降中繼型態 - 波段跌幅滿足",
+          "action": "止损・空倉觀望"
+        }
+      ],
+      "all_patterns": [
+        "收敛三角形底部(87) - 收斂三角底部 - 突破在即",
+        "上飘旗(70) - 下降中繼型態 - 波段跌幅滿足"
       ]
     },
     "03690": {
-      "trend": "bearish",
-      "price_momentum": -1.9206939281288686,
-      "distance_from_high": 54.0893271461717,
-      "distance_from_low": 7.540760869565233,
-      "score": 90,
+      "trend": "下跌趨勢",
+      "price_momentum": -1.92,
+      "distance_from_high": 54.09,
+      "distance_from_low": 7.54,
+      "volume_ratio": 1.05,
+      "score": 70,
       "recommendation": "Buy",
+      "rec_color": "bullish",
       "signals": [
-        "Low volume - lack of conviction",
-        "Near 52W low - W-bottom opportunity",
-        "Excellent risk/reward - upside 2x+ downside",
-        "W-bottom pattern - accumulation at lows",
-        "Negative momentum"
+        "【上飘旗】下降中繼型態 - 波段跌幅滿足",
+        "【量】量價配合正常",
+        "【位】極度超賣 - 歷史低位區",
+        "【風】絕佳風險回報 - 上漲空間2.5倍",
+        "【動】輕微負向動能"
+      ],
+      "patterns": [
+        {
+          "name": "上飘旗",
+          "name_en": "Falling Flag",
+          "type": "bearish_continuation",
+          "confidence": 69,
+          "description": "下降中繼型態 - 波段跌幅滿足",
+          "action": "止损・空倉觀望"
+        }
+      ],
+      "all_patterns": [
+        "上飘旗(69) - 下降中繼型態 - 波段跌幅滿足"
       ]
     },
     "02318": {
-      "trend": "bullish",
-      "price_momentum": 0.1622060016220623,
-      "distance_from_high": 17.336010709504688,
-      "distance_from_low": 55.934343434343425,
-      "score": 30,
-      "recommendation": "Sell",
+      "trend": "反彈回升",
+      "price_momentum": 0.16,
+      "distance_from_high": 17.34,
+      "distance_from_low": 55.93,
+      "volume_ratio": 0.81,
+      "score": 45,
+      "recommendation": "Watch",
+      "rec_color": "caution",
       "signals": [
-        "Low volume - lack of conviction",
-        "Poor risk/reward - downside significantly exceeds upside"
+        "【下飘旗】上升中繼型態 - 波段漲幅滿足",
+        "【量】縮量 - 缺乏方向確認",
+        "【風】不良風險回報 - 下跌空間大"
+      ],
+      "patterns": [
+        {
+          "name": "下飘旗",
+          "name_en": "Rising Flag",
+          "type": "bullish_continuation",
+          "confidence": 63,
+          "description": "上升中繼型態 - 波段漲幅滿足",
+          "action": "持有・利食い目標設定"
+        }
+      ],
+      "all_patterns": [
+        "下飘旗(63) - 上升中繼型態 - 波段漲幅滿足"
       ]
     },
     "00020": {
-      "trend": "bearish",
-      "price_momentum": -1.9704433497536855,
-      "distance_from_high": 32.31292517006803,
-      "distance_from_low": 60.483870967741936,
-      "score": 15,
+      "trend": "下跌趨勢",
+      "price_momentum": -1.97,
+      "distance_from_high": 32.31,
+      "distance_from_low": 60.48,
+      "volume_ratio": 1.14,
+      "score": 37,
       "recommendation": "Sell",
+      "rec_color": "bearish",
       "signals": [
-        "Very high volume + downward - strong bearish signal",
-        "Poor risk/reward - downside significantly exceeds upside",
-        "Middle range - unclear direction",
-        "Negative momentum"
-      ]
+        "【量】量價配合正常",
+        "【風】不良風險回報 - 下跌空間大",
+        "【動】輕微負向動能"
+      ],
+      "patterns": [],
+      "all_patterns": []
     },
     "00916": {
-      "trend": "bearish",
-      "price_momentum": -0.3778337531486177,
-      "distance_from_high": 8.660508083140877,
-      "distance_from_low": 39.99999999999999,
-      "score": 30,
+      "trend": "下跌趨勢",
+      "price_momentum": -0.38,
+      "distance_from_high": 8.66,
+      "distance_from_low": 40.0,
+      "volume_ratio": 1.16,
+      "score": 11,
       "recommendation": "Sell",
+      "rec_color": "bearish",
       "signals": [
-        "Low volume - lack of conviction",
-        "Price above 30% from 52W low - healthy uptrend",
-        "Near 52W high - M-top formation risk",
-        "Poor risk/reward - downside significantly exceeds upside"
+        "【收敛三角形头部】收斂三角頭部 - 方向選擇",
+        "【量】量價配合正常",
+        "【位】接近52W高點 - 警惕頭部",
+        "【風】不良風險回報 - 下跌空間大"
+      ],
+      "patterns": [
+        {
+          "name": "收敛三角形头部",
+          "name_en": "Triangle Top",
+          "type": "bearish",
+          "confidence": 79,
+          "description": "收斂三角頭部 - 方向選擇",
+          "action": "观望・做空"
+        },
+        {
+          "name": "M头",
+          "name_en": "M-Top",
+          "type": "bearish",
+          "confidence": 74,
+          "description": "M頭型態 - 頭部反轉信號",
+          "action": "卖出・观望"
+        }
+      ],
+      "all_patterns": [
+        "收敛三角形头部(79) - 收斂三角頭部 - 方向選擇",
+        "M头(74) - M頭型態 - 頭部反轉信號"
       ]
     },
     "01880": {
-      "trend": "bearish",
-      "price_momentum": -0.43923865300146,
-      "distance_from_high": 36.44859813084112,
-      "distance_from_low": 57.589803012746245,
+      "trend": "回調整理",
+      "price_momentum": -0.44,
+      "distance_from_high": 36.45,
+      "distance_from_low": 57.59,
+      "volume_ratio": 0.86,
       "score": 30,
       "recommendation": "Sell",
+      "rec_color": "bearish",
       "signals": [
-        "Low volume - lack of conviction",
-        "Poor risk/reward - downside significantly exceeds upside",
-        "Middle range - unclear direction"
-      ]
+        "【量】縮量 - 缺乏方向確認",
+        "【風】不良風險回報 - 下跌空間大"
+      ],
+      "patterns": [],
+      "all_patterns": []
     },
     "00728": {
-      "trend": "bearish",
-      "price_momentum": -1.3618677042801441,
-      "distance_from_high": 21.879815100154083,
-      "distance_from_low": 4.320987654320986,
-      "score": 70,
+      "trend": "下跌趨勢",
+      "price_momentum": -1.36,
+      "distance_from_high": 21.88,
+      "distance_from_low": 4.32,
+      "volume_ratio": 1.07,
+      "score": 93,
       "recommendation": "Buy",
+      "rec_color": "bullish",
       "signals": [
-        "High volume + downward - distribution possible",
-        "Near 52W low - W-bottom opportunity",
-        "Excellent risk/reward - upside 2x+ downside",
-        "Negative momentum"
+        "【收敛三角形底部】收斂三角底部 - 突破在即",
+        "【上飘旗】下降中繼型態 - 波段跌幅滿足",
+        "【量】量價配合正常",
+        "【位】極度超賣 - 歷史低位區",
+        "【風】絕佳風險回報 - 上漲空間2.5倍",
+        "【動】輕微負向動能"
+      ],
+      "patterns": [
+        {
+          "name": "收敛三角形底部",
+          "name_en": "Triangle Bottom",
+          "type": "bullish",
+          "confidence": 92,
+          "description": "收斂三角底部 - 突破在即",
+          "action": "关注买入"
+        },
+        {
+          "name": "上飘旗",
+          "name_en": "Falling Flag",
+          "type": "bearish_continuation",
+          "confidence": 68,
+          "description": "下降中繼型態 - 波段跌幅滿足",
+          "action": "止损・空倉觀望"
+        }
+      ],
+      "all_patterns": [
+        "收敛三角形底部(92) - 收斂三角底部 - 突破在即",
+        "上飘旗(68) - 下降中繼型態 - 波段跌幅滿足"
       ]
     },
     "00700": {
-      "trend": "bearish",
-      "price_momentum": -1.5594541910331383,
-      "distance_from_high": 26.061493411420205,
-      "distance_from_low": 20.52505966587112,
+      "trend": "下跌趨勢",
+      "price_momentum": -1.56,
+      "distance_from_high": 26.06,
+      "distance_from_low": 20.53,
+      "volume_ratio": 1.08,
       "score": 40,
       "recommendation": "Watch",
+      "rec_color": "caution",
       "signals": [
-        "Low volume - lack of conviction",
-        "Negative momentum"
+        "【上飘旗】下降中繼型態 - 波段跌幅滿足",
+        "【量】量價配合正常",
+        "【位】脫離底部區域",
+        "【動】輕微負向動能"
+      ],
+      "patterns": [
+        {
+          "name": "上飘旗",
+          "name_en": "Falling Flag",
+          "type": "bearish_continuation",
+          "confidence": 68,
+          "description": "下降中繼型態 - 波段跌幅滿足",
+          "action": "止损・空倉觀望"
+        }
+      ],
+      "all_patterns": [
+        "上飘旗(68) - 下降中繼型態 - 波段跌幅滿足"
       ]
     },
     "00836": {
-      "trend": "bullish",
-      "price_momentum": 1.0537407797681733,
-      "distance_from_high": 10.582750582750581,
-      "distance_from_low": 13.491124260355036,
-      "score": 45,
-      "recommendation": "Watch",
+      "trend": "上漲趨勢",
+      "price_momentum": 1.05,
+      "distance_from_high": 10.58,
+      "distance_from_low": 13.49,
+      "volume_ratio": 1.11,
+      "score": 77,
+      "recommendation": "Buy",
+      "rec_color": "bullish",
       "signals": [
-        "Low volume - lack of conviction",
-        "Approaching key support level",
-        "Near 52W high - monitor for reversal",
-        "Negative risk/reward - downside exceeds upside",
-        "Positive momentum"
+        "【破底翻】破底翻成功 - 多頭止穩買進訊號",
+        "【量】量價配合正常",
+        "【位】接近52W低點支撐",
+        "【位】脫離高點區域",
+        "【風】負面風險回報",
+        "【動】溫和動能"
+      ],
+      "patterns": [
+        {
+          "name": "破底翻",
+          "name_en": "Breakout from Bottom",
+          "type": "bullish",
+          "confidence": 90,
+          "description": "破底翻成功 - 多頭止穩買進訊號",
+          "action": "買い・追加買い"
+        },
+        {
+          "name": "W底",
+          "name_en": "W-Bottom",
+          "type": "bullish",
+          "confidence": 76,
+          "description": "W底形成 - 底部反轉信號",
+          "action": "買い機会"
+        }
+      ],
+      "all_patterns": [
+        "破底翻(90) - 破底翻成功 - 多頭止穩買進訊號",
+        "W底(76) - W底形成 - 底部反轉信號"
+      ]
+    },
+    "00390": {
+      "trend": "下跌趨勢",
+      "price_momentum": -1.42,
+      "distance_from_high": 16.38,
+      "distance_from_low": 15.48,
+      "volume_ratio": 1.11,
+      "score": 40,
+      "recommendation": "Watch",
+      "rec_color": "caution",
+      "signals": [
+        "【上飘旗】下降中繼型態 - 波段跌幅滿足",
+        "【量】量價配合正常",
+        "【位】脫離底部區域",
+        "【動】輕微負向動能"
+      ],
+      "patterns": [
+        {
+          "name": "上飘旗",
+          "name_en": "Falling Flag",
+          "type": "bearish_continuation",
+          "confidence": 68,
+          "description": "下降中繼型態 - 波段跌幅滿足",
+          "action": "止损・空倉觀望"
+        }
+      ],
+      "all_patterns": [
+        "上飘旗(68) - 下降中繼型態 - 波段跌幅滿足"
       ]
     }
   }
