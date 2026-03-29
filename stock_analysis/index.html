@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HK Stock Analysis - Cai Sen Recommendations</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container { max-width: 1400px; margin: 0 auto; }
+
+        .header {
+            text-align: center;
+            padding: 35px;
+            background: linear-gradient(135deg, rgba(78,205,196,0.15) 0%, rgba(255,215,0,0.1) 100%);
+            border-radius: 20px;
+            border: 1px solid rgba(78,205,196,0.3);
+            margin-bottom: 30px;
+        }
+        .header h1 { color: #4ecdc4; font-size: 2.8em; margin-bottom: 10px; }
+        .header .subtitle { color: #ffd700; font-size: 1.3em; margin-bottom: 15px; }
+        .header .date { color: #aaa; font-size: 1em; }
+        .header .hsidata { color: #4ecdc4; font-size: 2em; font-weight: bold; margin-top: 15px; }
+
+        .alert-box {
+            background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+            padding: 20px 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .alert-box h2 { color: #fff; margin-bottom: 10px; }
+        .alert-box p { color: rgba(255,255,255,0.9); }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; margin-bottom: 30px; }
+
+        .stock-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+            padding: 25px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .stock-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(78,205,196,0.2);
+        }
+        .stock-card.buy { border-left: 4px solid #4ecdc4; }
+        .stock-card.hold { border-left: 4px solid #ffd700; }
+        .stock-card.sell { border-left: 4px solid #ff4757; }
+        .stock-card.watch { border-left: 4px solid #aaa; }
+        .stock-card.speculate { border-left: 4px solid #9b59b6; }
+
+        .stock-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+        .stock-name { font-size: 1.4em; font-weight: bold; color: #fff; }
+        .stock-symbol { color: #888; font-size: 0.9em; }
+        .signal-badge {
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+        .signal-BUY { background: #4ecdc4; color: #000; }
+        .signal-HOLD { background: #ffd700; color: #000; }
+        .signal-SELL { background: #ff4757; color: #fff; }
+        .signal-WATCH { background: #888; color: #fff; }
+        .signal-SPECULATE { background: #9b59b6; color: #fff; }
+        .signal-ACCUMULATE { background: #27ae60; color: #fff; }
+
+        .price-info { margin: 15px 0; }
+        .current-price { font-size: 2.2em; font-weight: bold; color: #4ecdc4; }
+        .change { font-size: 1.1em; margin-left: 10px; }
+        .change.positive { color: #4ecdc4; }
+        .change.negative { color: #ff4757; }
+        .prev-close { color: #888; font-size: 0.9em; margin-top: 5px; }
+
+        .range-info { margin: 15px 0; font-size: 0.85em; color: #888; }
+        .range-info div { margin: 5px 0; }
+
+        .analysis-box {
+            background: rgba(255,255,255,0.05);
+            border-radius: 10px;
+            padding: 15px;
+            margin-top: 15px;
+        }
+        .analysis-box h4 { color: #ffd700; margin-bottom: 10px; font-size: 0.95em; }
+        .analysis-box .pattern { color: #4ecdc4; font-weight: bold; margin-bottom: 8px; }
+        .analysis-box .comment { color: #ccc; font-size: 0.9em; line-height: 1.5; }
+
+        .target-box {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        .target-item { text-align: center; }
+        .target-label { color: #888; font-size: 0.8em; }
+        .target-price { font-size: 1.1em; font-weight: bold; margin-top: 3px; }
+        .target-price.t1 { color: #4ecdc4; }
+        .target-price.t2 { color: #ffd700; }
+        .stop-price { color: #ff4757; }
+
+        .summary-section {
+            background: rgba(255,255,255,0.03);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 30px 0;
+            border: 2px solid rgba(78,205,196,0.3);
+        }
+        .summary-section h2 { color: #4ecdc4; margin-bottom: 25px; text-align: center; font-size: 1.8em; }
+
+        .recommendation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .rec-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+        }
+        .rec-card h4 { margin-bottom: 10px; font-size: 1.1em; }
+        .rec-card.buy h4 { color: #4ecdc4; }
+        .rec-card.hold h4 { color: #ffd700; }
+        .rec-card.watch h4 { color: #888; }
+        .rec-card ul { list-style: none; padding: 0; text-align: left; }
+        .rec-card li { padding: 8px 0; color: #ccc; border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+        .market-insight {
+            background: linear-gradient(135deg, rgba(102,126,234,0.2) 0%, rgba(118,75,162,0.2) 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+        }
+        .market-insight h3 { color: #667eea; margin-bottom: 15px; }
+        .market-insight p { color: #ccc; line-height: 1.8; }
+
+        .causen-tips {
+            background: linear-gradient(135deg, rgba(255,215,0,0.1) 0%, rgba(255,107,107,0.1) 100%);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+        }
+        .causen-tips h3 { color: #ffd700; margin-bottom: 15px; }
+        .causen-tips ul { list-style: none; padding: 0; }
+        .causen-tips li {
+            padding: 12px 15px;
+            margin: 8px 0;
+            background: rgba(255,255,255,0.05);
+            border-radius: 8px;
+            border-left: 3px solid #ffd700;
+            color: #ccc;
+        }
+
+        .chart-section {
+            background: #fff;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+        .chart-section h3 { color: #333; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>HK Stock Analysis</h1>
+            <div class="subtitle">Cai Sen Technical Analysis Methodology</div>
+            <div class="date">Analysis Date: March 25, 2026</div>
+            <div class="hsidata">HSI: 25,073.05 <span style="font-size:0.5em; color:#aaa;">(+0.04%)</span></div>
+        </div>
+
+        <div class="alert-box">
+            <h2>Market Status: RECOVERY MODE</h2>
+            <p>HSI rebounding from 24,578 low. Key resistance at 25,500 (neckline). Support at 25,000.</p>
+        </div>
+
+        <div class="summary-section">
+            <h2>Stock Recommendations Summary</h2>
+            <div class="recommendation-grid">
+                <div class="rec-card buy">
+                    <h4>BUY / ACCUMULATE</h4>
+                    <ul>
+                        <li><strong>00916</strong> - China Longyuan Power - Strong support hold</li>
+                        <li><strong>02318</strong> - Ping An Insurance - Recovery above neckline</li>
+                    </ul>
+                </div>
+                <div class="rec-card hold">
+                    <h4>HOLD</h4>
+                    <ul>
+                        <li><strong>00700</strong> - Tencent - Mid-range consolidation</li>
+                        <li><strong>00836</strong> - CLP Holdings - Stable defensive</li>
+                    </ul>
+                </div>
+                <div class="rec-card watch">
+                    <h4>WATCH / SPECULATE</h4>
+                    <ul>
+                        <li><strong>03690</strong> - Meituan - Near 52w low, bounce potential</li>
+                        <li><strong>00354</strong> - Chinasoft - High risk/reward spec</li>
+                        <li><strong>01880</strong> - CTG Duty-Free - Recovery play</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid">
+
+            <div class="stock-card buy">
+                <div class="stock-header">
+                    <div>
+                        <div class="stock-name">Hang Seng Index</div>
+                        <div class="stock-symbol">HSI</div>
+                    </div>
+                    <span class="signal-badge signal-BUY">BUY</span>
+                </div>
+                <div class="price-info">
+                    <span class="current-price">$25,335.95</span>
+                    <span class="change positive">▲ 1.09%</span>
+                    <div class="prev-close">Prev: $25,063.71</div>
+                </div>
+                <div class="range-info">
+                    <div>52W High: $28,056.10</div>
+                    <div>52W Low: $19,260.21</div>
+                </div>
+                <div class="analysis-box">
+                    <h4>Cai Sen Analysis</h4>
+                    <div class="pattern">Pattern: W-Bottom Breakout</div>
+                    <div class="comment">HSI broke above 25,500 neckline! Strong recovery +1.09%. W-bottom confirmed.</div>
+                </div>
+                <div class="target-box">
+                    <div class="target-item">
+                        <div class="target-label">Target 1</div>
+                        <div class="target-price t1">28,000</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Target 2</div>
+                        <div class="target-price t2">30,000</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Stop Loss</div>
+                        <div class="target-price stop-price">24,200</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card watch">
+                <div class="stock-header">
+                    <div>
+                        <div class="stock-name">Meituan</div>
+                        <div class="stock-symbol">03690</div>
+                    </div>
+                    <span class="signal-badge signal-WATCH">WATCH</span>
+                </div>
+                <div class="price-info">
+                    <span class="current-price">HK$90.00</span>
+                    <span class="change positive">▲ 13.92%</span>
+                    <div class="prev-close">Prev: HK$79.00</div>
+                </div>
+                <div class="range-info">
+                    <div>52W High: HK$165.80</div>
+                    <div>52W Low: HK$73.60</div>
+                </div>
+                <div class="analysis-box">
+                    <h4>Cai Sen Analysis</h4>
+                    <div class="pattern">Pattern: BREAKOUT +13.92%</div>
+                    <div class="comment">Meituan surged 13.92%! Broke resistance. News: regulators urged end to food-delivery price war.</div>
+                </div>
+                <div class="target-box">
+                    <div class="target-item">
+                        <div class="target-label">Target 1</div>
+                        <div class="target-price t1">100.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Target 2</div>
+                        <div class="target-price t2">120.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Stop Loss</div>
+                        <div class="target-price stop-price">78.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card buy">
+                <div class="stock-header">
+                    <div>
+                        <div class="stock-name">China Longyuan Power</div>
+                        <div class="stock-symbol">00916</div>
+                    </div>
+                    <span class="signal-badge signal-BUY">BUY</span>
+                </div>
+                <div class="price-info">
+                    <span class="current-price">HK$7.85</span>
+                    <span class="change positive">▲ 1.95%</span>
+                    <div class="prev-close">Prev: HK$7.70</div>
+                </div>
+                <div class="range-info">
+                    <div>52W High: HK$13.71</div>
+                    <div>52W Low: HK$7.24</div>
+                </div>
+                <div class="analysis-box">
+                    <h4>Cai Sen Analysis</h4>
+                    <div class="pattern">Pattern: Support Hold</div>
+                    <div class="comment">Strong support at 7.24 holding. Bounce from oversold. Target 52-week mid-range.</div>
+                </div>
+                <div class="target-box">
+                    <div class="target-item">
+                        <div class="target-label">Target 1</div>
+                        <div class="target-price t1">9.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Target 2</div>
+                        <div class="target-price t2">10.50</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Stop Loss</div>
+                        <div class="target-price stop-price">7.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card buy">
+                <div class="stock-header">
+                    <div>
+                        <div class="stock-name">Ping An Insurance</div>
+                        <div class="stock-symbol">02318</div>
+                    </div>
+                    <span class="signal-badge signal-BUY">BUY</span>
+                </div>
+                <div class="price-info">
+                    <span class="current-price">HK$60.45</span>
+                    <span class="change positive">▲ 1.60%</span>
+                    <div class="prev-close">Prev: HK$59.50</div>
+                </div>
+                <div class="range-info">
+                    <div>52W High: HK$74.70</div>
+                    <div>52W Low: HK$39.60</div>
+                </div>
+                <div class="analysis-box">
+                    <h4>Cai Sen Analysis</h4>
+                    <div class="pattern">Pattern: Recovery Mode</div>
+                    <div class="comment">Trading above key neckline 58.00. Watch for W-bottom continuation.</div>
+                </div>
+                <div class="target-box">
+                    <div class="target-item">
+                        <div class="target-label">Target 1</div>
+                        <div class="target-price t1">65.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Target 2</div>
+                        <div class="target-price t2">70.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Stop Loss</div>
+                        <div class="target-price stop-price">55.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card watch">
+                <div class="stock-header">
+                    <div>
+                        <div class="stock-name">Tencent Holdings</div>
+                        <div class="stock-symbol">00700</div>
+                    </div>
+                    <span class="signal-badge signal-WATCH">WATCH</span>
+                </div>
+                <div class="price-info">
+                    <span class="current-price">HK$508.00</span>
+                    <span class="change negative">▼ 1.17%</span>
+                    <div class="prev-close">Prev: HK$514.00</div>
+                </div>
+                <div class="range-info">
+                    <div>52W High: HK$683.00</div>
+                    <div>52W Low: HK$419.00</div>
+                </div>
+                <div class="analysis-box">
+                    <h4>Cai Sen Analysis</h4>
+                    <div class="pattern">Pattern: Consolidation</div>
+                    <div class="comment">Mid-range consolidation. Major support at 480, resistance at 550.</div>
+                </div>
+                <div class="target-box">
+                    <div class="target-item">
+                        <div class="target-label">Target 1</div>
+                        <div class="target-price t1">550.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Target 2</div>
+                        <div class="target-price t2">620.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Stop Loss</div>
+                        <div class="target-price stop-price">460.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card hold">
+                <div class="stock-header">
+                    <div>
+                        <div class="stock-name">CLP Holdings</div>
+                        <div class="stock-symbol">00836</div>
+                    </div>
+                    <span class="signal-badge signal-HOLD">HOLD</span>
+                </div>
+                <div class="price-info">
+                    <span class="current-price">HK$72.60</span>
+                    <span class="change negative">▼ 0.68%</span>
+                    <div class="prev-close">Prev: HK$73.10</div>
+                </div>
+                <div class="range-info">
+                    <div>52W High: HK$75.10</div>
+                    <div>52W Low: HK$65.00</div>
+                </div>
+                <div class="analysis-box">
+                    <h4>Cai Sen Analysis</h4>
+                    <div class="pattern">Pattern: Range Bound</div>
+                    <div class="comment">Stable utility stock. Trading near 52-week high. Good defensive hold.</div>
+                </div>
+                <div class="target-box">
+                    <div class="target-item">
+                        <div class="target-label">Target 1</div>
+                        <div class="target-price t1">76.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Target 2</div>
+                        <div class="target-price t2">80.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Stop Loss</div>
+                        <div class="target-price stop-price">68.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card speculate">
+                <div class="stock-header">
+                    <div>
+                        <div class="stock-name">Chinasoft International</div>
+                        <div class="stock-symbol">00354</div>
+                    </div>
+                    <span class="signal-badge signal-SPECULATE">SPECULATE</span>
+                </div>
+                <div class="price-info">
+                    <span class="current-price">HK$3.50</span>
+                    <span class="change negative">▼ 1.41%</span>
+                    <div class="prev-close">Prev: HK$3.55</div>
+                </div>
+                <div class="range-info">
+                    <div>52W High: HK$6.99</div>
+                    <div>52W Low: HK$3.48</div>
+                </div>
+                <div class="analysis-box">
+                    <h4>Cai Sen Analysis</h4>
+                    <div class="pattern">Pattern: Near Bottom</div>
+                    <div class="comment">Near 52-week low 3.48. High risk/reward speculation. Watch for Po Di Fan.</div>
+                </div>
+                <div class="target-box">
+                    <div class="target-item">
+                        <div class="target-label">Target 1</div>
+                        <div class="target-price t1">4.50</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Target 2</div>
+                        <div class="target-price t2">5.50</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Stop Loss</div>
+                        <div class="target-price stop-price">3.20</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stock-card watch">
+                <div class="stock-header">
+                    <div>
+                        <div class="stock-name">CTG Duty-Free</div>
+                        <div class="stock-symbol">01880</div>
+                    </div>
+                    <span class="signal-badge signal-WATCH">WATCH</span>
+                </div>
+                <div class="price-info">
+                    <span class="current-price">HK$68.00</span>
+                    <span class="change negative">▼ 2.16%</span>
+                    <div class="prev-close">Prev: HK$69.50</div>
+                </div>
+                <div class="range-info">
+                    <div>52W High: HK$95.00</div>
+                    <div>52W Low: HK$55.00</div>
+                </div>
+                <div class="analysis-box">
+                    <h4>Cai Sen Analysis</h4>
+                    <div class="pattern">Pattern: Recovery</div>
+                    <div class="comment">Tourism recovery play. Trading above key support. Medium risk.</div>
+                </div>
+                <div class="target-box">
+                    <div class="target-item">
+                        <div class="target-label">Target 1</div>
+                        <div class="target-price t1">80.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Target 2</div>
+                        <div class="target-price t2">90.00</div>
+                    </div>
+                    <div class="target-item">
+                        <div class="target-label">Stop Loss</div>
+                        <div class="target-price stop-price">58.00</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="market-insight">
+            <h3>Market Insight - Cai Sen Training Applied</h3>
+            <p>Based on Cai Sen methodology and the training video insights:</p>
+            <ul style="margin-top:15px; padding-left:20px; color:#ccc; line-height:2;">
+                <li><strong>HSI W-Bottom:</strong> Index forming potential W-bottom above 25,000 support. Neckline at 25,500.</li>
+                <li><strong>Gold Impact:</strong> Gold's 18% drop from $5,405 to $4,408 signals risk-off sentiment globally.</li>
+                <li><strong>Volume Analysis:</strong> Heavy institutional selling visible in gold and tech stocks.</li>
+                <li><strong>Recovery Play:</strong> Insurance and utility stocks showing defensive strength.</li>
+                <li><strong>Tech Caution:</strong> Meituan, Chinasoft near 52-week lows - high risk but potential bounce plays.</li>
+            </ul>
+        </div>
+
+        <div class="causen-tips">
+            <h3>Key Trading Principles (Cai Sen)</h3>
+            <ul>
+                <li><strong>Measured Move:</strong> Target = Neckline ± Pattern Height</li>
+                <li><strong>Po Di Fan (破底翻):</strong> Watch for false breakout bottom reversals on near-52w-low stocks</li>
+                <li><strong>Risk/Reward:</strong> Always calculate R/R ratio before entry</li>
+                <li><strong>Charts Lead News:</strong> Technical patterns appear before fundamental catalysts</li>
+                <li><strong>Avoid Chasing:</strong> Take profits at targets, don't chase extended moves</li>
+                <li><strong>Stop Loss Discipline:</strong> Exit immediately when stop is hit</li>
+            </ul>
+        </div>
+
+        <div class="chart-section">
+            <h3>HSI Recovery Chart - W-Bottom Pattern</h3>
+            <canvas id="hsiChart"></canvas>
+        </div>
+
+        <div class="summary-section">
+            <h2>Top 3 Recommendations</h2>
+            <div class="recommendation-grid">
+                <div class="rec-card buy" style="border:2px solid #4ecdc4;">
+                    <h4>#1 00916 - China Longyuan Power</h4>
+                    <p style="color:#ccc; margin:15px 0;">Strong support at 7.24 holding. Bounce from oversold with target 9.00-10.50. Low risk entry.</p>
+                    <div style="margin-top:15px;">
+                        <span style="color:#4ecdc4;">Entry: 7.70-7.90</span><br>
+                        <span style="color:#ff4757;">Stop: 7.00</span><br>
+                        <span style="color:#ffd700;">Target: 9.00 / 10.50</span>
+                    </div>
+                </div>
+                <div class="rec-card buy" style="border:2px solid #4ecdc4;">
+                    <h4>#2 02318 - Ping An Insurance</h4>
+                    <p style="color:#ccc; margin:15px 0;">Trading above 58.00 neckline. Recovery play with solid fundamentals.</p>
+                    <div style="margin-top:15px;">
+                        <span style="color:#4ecdc4;">Entry: 58.00-60.00</span><br>
+                        <span style="color:#ff4757;">Stop: 55.00</span><br>
+                        <span style="color:#ffd700;">Target: 65.00 / 70.00</span>
+                    </div>
+                </div>
+                <div class="rec-card watch" style="border:2px solid #9b59b6;">
+                    <h4>#3 03690 - Meituan (Speculative)</h4>
+                    <p style="color:#ccc; margin:15px 0;">Near 52-week low with bounce potential. Watch for Po Di Fan reversal signal.</p>
+                    <div style="margin-top:15px;">
+                        <span style="color:#9b59b6;">Entry: 73.00-76.00</span><br>
+                        <span style="color:#ff4757;">Stop: 70.00</span><br>
+                        <span style="color:#ffd700;">Target: 82.00 / 90.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // HSI Recovery Chart
+        const ctx = document.getElementById('hsiChart').getContext('2d');
+        new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['Feb 20', 'Feb 27', 'Mar 6', 'Mar 13', 'Mar 19', 'Mar 20', 'Mar 23', 'Mar 24', 'Mar 25'],
+                datasets: [{
+                    label: 'HSI',
+                    data: [25700, 25400, 25600, 25200, 24578, 24782, 24382, 25063, 25073],
+                    borderColor: '#4ecdc4',
+                    backgroundColor: 'rgba(78,205,196,0.1)',
+                    fill: true,
+                    tension: 0.4
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { display: true, labels: { color: '#333' } },
+                    annotation: {
+                        annotations: {
+                            neckline: {
+                                type: 'line',
+                                yMin: 25500,
+                                yMax: 25500,
+                                borderColor: '#ffd700',
+                                borderWidth: 2,
+                                label: { content: 'Neckline 25,500', enabled: true, position: 'start' }
+                            },
+                            support: {
+                                type: 'line',
+                                yMin: 25000,
+                                yMax: 25000,
+                                borderColor: '#4ecdc4',
+                                borderWidth: 2,
+                                borderDash: [5, 5],
+                                label: { content: 'Support 25,000', enabled: true, position: 'start' }
+                            },
+                            low: {
+                                type: 'point',
+                                x: 4,
+                                y: 24578,
+                                backgroundColor: '#ff4757',
+                                radius: 8,
+                                label: { content: 'Low: 24,578', enabled: true }
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: { grid: { color: '#eee' }, ticks: { color: '#666' } },
+                    y: {
+                        grid: { color: '#eee' },
+                        ticks: { color: '#666', callback: v => v.toLocaleString() }
+                    }
+                }
+            }
+        });
+    </script>
+
+<script>
+/**
+ * Iframe 元素高亮注入脚本
+ * 需要在目标网站中引入此脚本来支持跨域 iframe 高亮功能
+ *
+ * 使用方法：
+ * 1. 将此脚本添加到目标网站的 HTML 中
+ * 2. 或通过浏览器扩展、用户脚本等方式注入
+ */
+
+(function () {
+  "use strict";
+
+  // 检查是否在 iframe 中
+  if (window.self === window.top) {
+    return; // 不在 iframe 中，不执行
+  }
+
+  // 检查是否已经初始化过
+  if (window.__iframeHighlightInitialized) {
+    return;
+  }
+  window.__iframeHighlightInitialized = true;
+  console.log("Iframe 高亮脚本已加载");
+
+  // 创建高亮覆盖层
+  var overlay = document.createElement("div");
+  overlay.id = "iframe-highlight-overlay";
+  overlay.style.cssText = "\n    position: fixed;\n    top: 0;\n    left: 0;\n    width: 100vw;\n    height: 100vh;\n    pointer-events: none;\n    z-index: 999999;\n    overflow: hidden;\n  ";
+
+  // 创建悬停高亮框（虚线边框）
+  var highlightBox = document.createElement("div");
+  highlightBox.id = "iframe-highlight-box";
+  highlightBox.style.cssText = "\n    position: absolute;\n    border: 2px dashed #007AFF;\n    background: rgba(0, 122, 255, 0.08);\n    pointer-events: none;\n    display: none;\n    transition: all 0.1s ease;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.8);\n    border-radius: 2px;\n  ";
+
+  // 创建选中节点的常驻高亮框（实线边框）
+  var selectedBox = document.createElement("div");
+  selectedBox.id = "iframe-selected-box";
+  selectedBox.style.cssText = "\n    position: absolute;\n    border: 2px solid #007AFF;\n    pointer-events: none;\n    display: none;\n    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9), 0 0 8px rgba(255, 107, 53, 0.4);\n    border-radius: 2px;\n    z-index: 1000000;\n  ";
+
+  // 创建悬停标签显示
+  var tagLabel = document.createElement("div");
+  tagLabel.id = "iframe-tag-label";
+  tagLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 2px 6px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 2px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000001;\n    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);\n    font-weight: 500;\n  ";
+
+  // 创建选中节点标签
+  var selectedLabel = document.createElement("div");
+  selectedLabel.id = "iframe-selected-label";
+  selectedLabel.style.cssText = "\n    position: absolute;\n    background: #007AFF;\n    color: white;\n    padding: 3px 8px;\n    font-size: 11px;\n    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;\n    border-radius: 3px;\n    pointer-events: none;\n    display: none;\n    white-space: nowrap;\n    z-index: 1000002;\n    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);\n    font-weight: 600;\n  ";
+  overlay.appendChild(highlightBox);
+  overlay.appendChild(selectedBox);
+  overlay.appendChild(tagLabel);
+  overlay.appendChild(selectedLabel);
+  document.body.appendChild(overlay);
+
+  // 存储当前选中的元素
+  var selectedElement = null;
+  var highlightEnabled = false;
+
+  // 更新选中元素的高亮显示
+  function updateSelectedHighlight(element) {
+    console.log("updateSelectedHighlight called with:", element);
+    if (!element) {
+      selectedBox.style.display = "none";
+      selectedLabel.style.display = "none";
+      selectedElement = null;
+      console.log("Cleared selected highlight");
+      return;
+    }
+    selectedElement = element;
+    var rect = element.getBoundingClientRect();
+    console.log("Selected element rect:", rect);
+
+    // 更新选中高亮框位置
+    selectedBox.style.display = "block";
+    selectedBox.style.left = "".concat(rect.left - 2, "px");
+    selectedBox.style.top = "".concat(rect.top - 2, "px");
+    selectedBox.style.width = "".concat(rect.width + 4, "px");
+    selectedBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新选中标签位置和内容
+    selectedLabel.style.display = "block";
+    selectedLabel.textContent = "\u2713 <".concat(element.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 28;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 5) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    var labelWidth = selectedLabel.offsetWidth || 100; // 预估宽度
+    if (labelLeft + labelWidth > window.innerWidth - 10) {
+      labelLeft = window.innerWidth - labelWidth - 10;
+    }
+    selectedLabel.style.left = "".concat(Math.max(5, labelLeft), "px");
+    selectedLabel.style.top = "".concat(labelTop, "px");
+    console.log("Selected highlight positioned at:", {
+      left: selectedBox.style.left,
+      top: selectedBox.style.top,
+      width: selectedBox.style.width,
+      height: selectedBox.style.height
+    });
+  }
+  function getElementSelector(element) {
+    if (!(element instanceof Element)) throw new Error('Argument must be a DOM element');
+    var segments = [];
+    var current = element;
+    while (current !== document.documentElement) {
+      var selector = '';
+      // 优先检查唯一ID
+      if (current.id && document.querySelectorAll("#".concat(current.id)).length === 1) {
+        segments.unshift("#".concat(current.id));
+        break; // ID唯一，无需继续向上
+      }
+
+      // 生成类名选择器（取第一个有效类名）
+      var classes = Array.from(current.classList).filter(function (c) {
+        return !c.startsWith('js-');
+      });
+      var className = classes.length > 0 ? ".".concat(classes[0]) : '';
+
+      // 生成位置索引（nth-child）
+      var tag = current.tagName.toLowerCase();
+      if (!className) {
+        var siblings = Array.from(current.parentNode.children);
+        var index = siblings.findIndex(function (el) {
+          return el === current;
+        }) + 1;
+        selector = "".concat(tag, ":nth-child(").concat(index, ")");
+      } else {
+        selector = className;
+      }
+      segments.unshift(selector);
+      current = current.parentElement;
+    }
+
+    // 处理根元素
+    if (current === document.documentElement) {
+      segments.unshift('html');
+    }
+    return segments.join(' > ');
+  }
+
+  // 获取元素文本内容
+  function getElementText(element) {
+    var _element$textContent;
+    if (element.tagName === "INPUT") {
+      return element.value || element.placeholder || "";
+    }
+    if (element.tagName === "TEXTAREA") {
+      return element.value || element.placeholder || "";
+    }
+    var text = ((_element$textContent = element.textContent) === null || _element$textContent === void 0 ? void 0 : _element$textContent.trim()) || "";
+    return text.length > 50 ? text.substring(0, 50) + "..." : text;
+  }
+
+  // 获取元素属性信息
+  function getElementAttributes(element) {
+    var attrs = {};
+    for (var i = 0; i < element.attributes.length; i++) {
+      var attr = element.attributes[i];
+      attrs[attr.name] = attr.value;
+    }
+    return attrs;
+  }
+
+  // 鼠标悬停事件处理
+  function handleMouseOver(e) {
+    if (!highlightEnabled) return;
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免高亮 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 如果是已选中的元素，不显示悬停高亮
+    if (target === selectedElement) {
+      highlightBox.style.display = "none";
+      tagLabel.style.display = "none";
+      return;
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+
+    // 更新悬停高亮框位置
+    highlightBox.style.display = "block";
+    highlightBox.style.left = "".concat(rect.left - 2, "px");
+    highlightBox.style.top = "".concat(rect.top - 2, "px");
+    highlightBox.style.width = "".concat(rect.width + 4, "px");
+    highlightBox.style.height = "".concat(rect.height + 4, "px");
+
+    // 更新标签位置和内容
+    tagLabel.style.display = "block";
+    tagLabel.textContent = "<".concat(target.tagName.toLowerCase(), ">");
+
+    // 计算标签位置，确保不超出视窗
+    var labelTop = rect.top - 22;
+    var labelLeft = rect.left;
+
+    // 如果标签会超出顶部，显示在元素下方
+    if (labelTop < 0) {
+      labelTop = rect.bottom + 5;
+    }
+
+    // 如果标签会超出右侧，向左调整
+    if (labelLeft + tagLabel.offsetWidth > window.innerWidth) {
+      labelLeft = window.innerWidth - tagLabel.offsetWidth - 5;
+    }
+    tagLabel.style.left = "".concat(Math.max(0, labelLeft), "px");
+    tagLabel.style.top = "".concat(labelTop, "px");
+
+    // 发送消息到父窗口
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 鼠标离开事件处理
+  function handleMouseOut(e) {
+    if (!highlightEnabled) return;
+    var relatedTarget = e.relatedTarget;
+
+    // 如果鼠标移动到高亮相关元素上，不隐藏高亮
+    if (relatedTarget && (relatedTarget === highlightBox || relatedTarget === tagLabel || relatedTarget === overlay || relatedTarget === selectedBox || relatedTarget === selectedLabel)) {
+      return;
+    }
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-hover",
+        data: null,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 点击事件处理
+  function handleClick(e) {
+    var target = e.target;
+    if (!target || target === overlay || target === highlightBox || target === tagLabel || target === selectedBox || target === selectedLabel) {
+      return;
+    }
+
+    // 避免处理 html 和 body 元素
+    if (target === document.documentElement || target === document.body) {
+      return;
+    }
+
+    // 检查是否是交互元素，这些元素需要保留默认行为
+    var isInteractiveElement = ['input', 'textarea', 'select', 'button', 'a'].includes(target.tagName.toLowerCase());
+
+    // 如果高亮功能启用，对于非交互元素阻止默认行为和事件传播
+    if (highlightEnabled) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    var rect = target.getBoundingClientRect();
+    var selector = getElementSelector(target);
+    var text = getElementText(target);
+    var attributes = getElementAttributes(target);
+    console.log("Element clicked:", {
+      tagName: target.tagName,
+      selector: selector,
+      rect: rect
+    });
+
+    // 立即更新选中高亮
+    updateSelectedHighlight(target);
+
+    // 隐藏悬停高亮，因为现在是选中状态
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    var elementInfo = {
+      tagName: target.tagName.toLowerCase(),
+      rect: {
+        left: rect.left,
+        top: rect.top,
+        right: rect.right,
+        bottom: rect.bottom,
+        width: rect.width,
+        height: rect.height,
+        x: rect.x,
+        y: rect.y
+      },
+      selector: selector,
+      text: text,
+      attributes: attributes,
+      url: window.location.href,
+      path: window.location.pathname,
+      timestamp: Date.now()
+    };
+    try {
+      window.parent.postMessage({
+        type: "iframe-element-click",
+        data: elementInfo,
+        source: "iframe-highlight-injector"
+      }, "*");
+    } catch (error) {
+      console.warn("无法发送消息到父窗口:", error);
+    }
+  }
+
+  // 监听来自父窗口的消息
+  function handleParentMessage(event) {
+    console.log("Received message from parent:", event.data);
+    if (event.data.type === "iframe-highlight-toggle") {
+      var enabled = event.data.enabled;
+      console.log("Highlight toggle:", enabled);
+      if (enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "enable-iframe-highlight") {
+      console.log("Enable iframe highlight");
+      enableHighlight();
+    } else if (event.data.type === "disable-iframe-highlight") {
+      console.log("Disable iframe highlight");
+      disableHighlight();
+    } else if (event.data.type === "toggle-iframe-highlight") {
+      var _enabled = event.data.enabled !== undefined ? event.data.enabled : !highlightEnabled;
+      console.log("Toggle iframe highlight to:", _enabled);
+      if (_enabled) {
+        enableHighlight();
+      } else {
+        disableHighlight();
+      }
+    } else if (event.data.type === "update-selected-element") {
+      var selector = event.data.selector;
+      console.log("Update selected element with selector:", selector);
+      if (selector) {
+        try {
+          var element = document.querySelector(selector);
+          console.log("Found element by selector:", element);
+          updateSelectedHighlight(element);
+        } catch (error) {
+          console.warn("Failed to select element:", error);
+          updateSelectedHighlight(null);
+        }
+      } else {
+        updateSelectedHighlight(null);
+      }
+    } else if (event.data.type === "clear-selected-element") {
+      console.log("Clear selected element");
+      updateSelectedHighlight(null);
+    }
+  }
+
+  // 启用高亮功能
+  function enableHighlight() {
+    console.log("Enabling highlight");
+    document.addEventListener("mouseover", handleMouseOver, true);
+    document.addEventListener("mouseout", handleMouseOut, true);
+    document.addEventListener("click", handleClick, true);
+    highlightEnabled = true;
+    overlay.style.display = "block";
+  }
+
+  // 禁用高亮功能
+  function disableHighlight() {
+    console.log("Disabling highlight");
+    highlightEnabled = false;
+    // 保持事件监听器，但通过 highlightEnabled 变量控制行为
+    // 这样可以保留选中状态的显示
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    // 不隐藏 selectedBox 和 selectedLabel，保留选中状态
+  }
+
+  // 完全禁用高亮功能（移除所有监听器）
+  function fullyDisableHighlight() {
+    console.log("Fully disabling highlight");
+    highlightEnabled = false;
+    document.removeEventListener("mouseover", handleMouseOver, true);
+    document.removeEventListener("mouseout", handleMouseOut, true);
+    document.removeEventListener("click", handleClick, true);
+    overlay.style.display = "none";
+    highlightBox.style.display = "none";
+    tagLabel.style.display = "none";
+    selectedBox.style.display = "none";
+    selectedLabel.style.display = "none";
+  }
+
+  // 添加事件监听
+  enableHighlight();
+  window.addEventListener("message", handleParentMessage);
+
+  // 暴露全局函数供外部调用
+  window.__iframeHighlightControl = {
+    enable: enableHighlight,
+    disable: disableHighlight,
+    fullyDisable: fullyDisableHighlight,
+    isEnabled: function isEnabled() {
+      return highlightEnabled;
+    },
+    getSelectedElement: function getSelectedElement() {
+      return selectedElement;
+    },
+    updateSelected: updateSelectedHighlight,
+    // 通过消息发送开关控制
+    sendToggleMessage: function sendToggleMessage(enabled) {
+      window.parent.postMessage({
+        type: 'iframe-highlight-status',
+        enabled: enabled || highlightEnabled,
+        source: 'iframe-highlight-injector'
+      }, '*');
+    }
+  };
+
+  // 通知父窗口脚本已加载
+  try {
+    window.parent.postMessage({
+      type: "iframe-highlight-ready",
+      data: {
+        url: window.location.href,
+        userAgent: navigator.userAgent,
+        timestamp: Date.now()
+      },
+      source: "iframe-highlight-injector"
+    }, "*");
+  } catch (error) {
+    console.warn("无法发送就绪消息到父窗口:", error);
+  }
+
+  // 清理函数
+  window.__iframeHighlightCleanup = function () {
+    fullyDisableHighlight();
+    window.removeEventListener("message", handleParentMessage);
+    if (overlay.parentElement) {
+      overlay.parentElement.removeChild(overlay);
+    }
+    delete window.__iframeHighlightInitialized;
+    delete window.__iframeHighlightCleanup;
+  };
+})();
+
+</script>
+</body>
+</html>
