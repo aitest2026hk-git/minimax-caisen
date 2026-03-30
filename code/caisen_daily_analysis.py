@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-Cai Sen Daily Stock Analysis Script - Enhanced v2.0
+Cai Sen Daily Stock Analysis Script - Enhanced v3.0
 Analyzes HK stocks and HSI using Cai Sen technical analysis methodology
-Incorporates 12 classic patterns and improved accuracy
+Incorporates 12 classic patterns + Neckline Battle Analysis + Improved Accuracy
+Latest techniques from Cai Sen's 2026 videos including 頸線割喉戰 analysis
 """
 
 import json
