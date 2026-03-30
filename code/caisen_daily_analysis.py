@@ -411,6 +411,94 @@ def detect_caisen_patterns(data):
     return patterns
 
 
+def detect_neckline_battle(data):
+    """
+    頸線割喉戰 (Neckline Battle Analysis) - Cai Sen's Latest 2026 Technique
+
+    Key concepts from Cai Sen's videos:
+    - 頸線突破: Breaking through neckline resistance with volume
+    - 頸線割喉戰: Critical battle at neckline levels
+    - 誰先刎頸: Who breaks first - bullish vs bearish at key levels
+
+    Detection based on:
+    - Price near key resistance/support zones
+    - Volume surge indicating battle intensity
+    - Price position relative to 52W high/low
+    """
+    price = data["price"]
+    prev_close = data["prev_close"]
+    high_52w = data["high_52w"]
+    low_52w = data["low_52w"]
+    volume = data.get("volume", 0)
+    avg_volume = data.get("avg_volume_20d", volume)
+    intra_high = data.get("intra_high", data["high"])
+    intra_low = data.get("intra_low", data["low"])
+
+    change = price - prev_close
+    change_pct = (change / prev_close) * 100
+    from_high_pct = ((high_52w - price) / high_52w) * 100
+    from_low_pct = ((price - low_52w) / low_52w) * 100
+    volume_ratio = volume / avg_volume if avg_volume > 0 else 1
+
+    # Calculate key battle zones
+    battle_zone = "neutral"
+    battle_signal = ""
+    battle_confidence = 0
+
+    # Zone 1: Near 52W High (Critical Resistance) - 頸線突破多空分水嶺
+    if from_high_pct < 8:
+        # At critical resistance - high volume determines outcome
+        if volume_ratio > 1.5 and change > 0:
+            battle_zone = "bullish_breakout"
+            battle_signal = "頸線突破成功 - 多頭勝利"
+            battle_confidence = min(95, int(70 + volume_ratio * 15))
+        elif volume_ratio > 1.5 and change < 0:
+            battle_zone = "bearish_rejection"
+            battle_signal = "頸線突破失敗 - 空頭勝利"
+            battle_confidence = min(95, int(70 + volume_ratio * 15))
+        elif from_high_pct < 5:
+            battle_zone = "exhaustion"
+            battle_signal = "極度超買 - 警惕頸線割喉戰"
+            battle_confidence = 85
+
+    # Zone 2: Near 52W Low (Critical Support) - 底部爭奪戰
+    elif from_low_pct < 8:
+        if volume_ratio > 1.5 and change > 0:
+            battle_zone = "support_hold"
+            battle_signal = "底部支撐守住 - 多頭反攻"
+            battle_confidence = min(95, int(70 + volume_ratio * 15))
+        elif volume_ratio > 1.5 and change < 0:
+            battle_zone = "support_break"
+            battle_signal = "底部支撐跌破 - 空頭勝"
+            battle_confidence = min(95, int(70 + volume_ratio * 15))
+
+    # Zone 3: Middle Zone - 上下皆有頸線
+    elif from_high_pct < 20 and from_low_pct < 20:
+        if volume_ratio > 1.3:
+            if change > 0:
+                battle_zone = "bullish_momentum"
+                battle_signal = "中位突破往上 - 上攻意圖明顯"
+                battle_confidence = 75
+            else:
+                battle_zone = "bearish_momentum"
+                battle_signal = "中位回落往下 - 下殺意圖明顯"
+                battle_confidence = 75
+
+    # Zone 4: Recovery Zone - 破底翻區域
+    elif from_low_pct > 10 and from_low_pct < 25:
+        if volume_ratio > 1.2 and change > 0:
+            battle_zone = "bottom_recovery"
+            battle_signal = "脫離底部區 - 破底翻進行中"
+            battle_confidence = 80
+
+    return {
+        "zone": battle_zone,
+        "signal": battle_signal,
+        "confidence": battle_confidence,
+        "volume_ratio": round(volume_ratio, 2)
+    }
+
+
 def calculate_enhanced_caisen_signals(stock_code, data):
     """Enhanced Cai Sen technical analysis with 12 patterns"""
 
@@ -439,6 +527,21 @@ def calculate_enhanced_caisen_signals(stock_code, data):
     for p in patterns:
         if p["confidence"] >= 60:
             pattern_signals.append(f"{p['name']}({p['confidence']}) - {p['description']}")
+
+    # ========================================
+    # NECKLINE BATTLE ANALYSIS (v3.0 - Cai Sen's Latest)
+    # ========================================
+    neckline = detect_neckline_battle(data)
+    if neckline["confidence"] > 60:
+        signals.append(f"【頸線】{neckline['signal']}")
+
+        # Apply neckline battle score adjustments
+        if neckline["zone"] in ["bullish_breakout", "support_hold", "bottom_recovery"]:
+            base_score += min(20, neckline["confidence"] // 5)
+        elif neckline["zone"] in ["bearish_rejection", "support_break"]:
+            base_score -= min(20, neckline["confidence"] // 5)
+        elif neckline["zone"] == "exhaustion":
+            base_score -= 15
 
     # ========================================
     # 1. PATTERN WEIGHT (Highest Priority in v2.0)
@@ -584,6 +687,7 @@ def calculate_enhanced_caisen_signals(stock_code, data):
         "distance_from_high": round(from_high_pct, 2),
         "distance_from_low": round(from_low_pct, 2),
         "volume_ratio": round(volume_ratio, 2),
+        "neckline_battle": neckline,  # v3.0: Neckline battle analysis
         "score": final_score,
         "recommendation": recommendation,
         "rec_color": rec_color,
@@ -1083,9 +1187,9 @@ def generate_html_report(analysis_results):
 
 def main():
     """Main execution function"""
-    print("Cai Sen Enhanced Daily Stock Analysis v2.0")
+    print("Cai Sen Enhanced Daily Stock Analysis v3.0")
     print("=" * 60)
-    print("Incorporating: 12 Classic Patterns + Pattern Confidence Scores")
+    print("Incorporating: 12 Classic Patterns + Neckline Battle (頸線割喉戰)")
     print("=" * 60)
 
     # Analyze all stocks

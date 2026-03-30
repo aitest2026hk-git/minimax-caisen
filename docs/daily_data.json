@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "timestamp": "2026-03-29T15:31:45.376225",
+  "timestamp": "2026-03-30T14:58:36.577219",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
@@ -224,6 +224,12 @@
       "distance_from_high": 46.92,
       "distance_from_low": 6.0,
       "volume_ratio": 1.18,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.18
+      },
       "score": 86,
       "recommendation": "Buy",
       "rec_color": "bullish",
@@ -264,6 +270,12 @@
       "distance_from_high": 54.09,
       "distance_from_low": 7.54,
       "volume_ratio": 1.05,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.05
+      },
       "score": 70,
       "recommendation": "Buy",
       "rec_color": "bullish",
@@ -294,6 +306,12 @@
       "distance_from_high": 17.34,
       "distance_from_low": 55.93,
       "volume_ratio": 0.81,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 0.81
+      },
       "score": 45,
       "recommendation": "Watch",
       "rec_color": "caution",
@@ -322,6 +340,12 @@
       "distance_from_high": 32.31,
       "distance_from_low": 60.48,
       "volume_ratio": 1.14,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.14
+      },
       "score": 37,
       "recommendation": "Sell",
       "rec_color": "bearish",
@@ -339,6 +363,12 @@
       "distance_from_high": 8.66,
       "distance_from_low": 40.0,
       "volume_ratio": 1.16,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.16
+      },
       "score": 11,
       "recommendation": "Sell",
       "rec_color": "bearish",
@@ -377,6 +407,12 @@
       "distance_from_high": 36.45,
       "distance_from_low": 57.59,
       "volume_ratio": 0.86,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 0.86
+      },
       "score": 30,
       "recommendation": "Sell",
       "rec_color": "bearish",
@@ -393,6 +429,12 @@
       "distance_from_high": 21.88,
       "distance_from_low": 4.32,
       "volume_ratio": 1.07,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.07
+      },
       "score": 93,
       "recommendation": "Buy",
       "rec_color": "bullish",
@@ -433,6 +475,12 @@
       "distance_from_high": 26.06,
       "distance_from_low": 20.53,
       "volume_ratio": 1.08,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.08
+      },
       "score": 40,
       "recommendation": "Watch",
       "rec_color": "caution",
@@ -462,6 +510,12 @@
       "distance_from_high": 10.58,
       "distance_from_low": 13.49,
       "volume_ratio": 1.11,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.11
+      },
       "score": 77,
       "recommendation": "Buy",
       "rec_color": "bullish",
@@ -502,6 +556,12 @@
       "distance_from_high": 16.38,
       "distance_from_low": 15.48,
       "volume_ratio": 1.11,
+      "neckline_battle": {
+        "zone": "neutral",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.11
+      },
       "score": 40,
       "recommendation": "Watch",
       "rec_color": "caution",
