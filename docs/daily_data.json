@@ -1,6 +1,6 @@
 {
   "version": "2.0",
-  "timestamp": "2026-03-31T11:12:52.040864",
+  "timestamp": "2026-04-02T14:54:23.870523",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
@@ -224,12 +224,34 @@
       "distance_from_high": 46.92,
       "distance_from_low": 6.0,
       "volume_ratio": 1.18,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": 1.06,
+        "volume_ratio": 1.18
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.18
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 4.31
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 1.18
       },
+      "critical_signals": [],
       "score": 86,
       "recommendation": "Buy",
       "rec_color": "bullish",
@@ -270,12 +292,34 @@
       "distance_from_high": 54.09,
       "distance_from_low": 7.54,
       "volume_ratio": 1.05,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": 1.05,
+        "volume_ratio": 1.05
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.05
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 5.69
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 1.05
       },
+      "critical_signals": [],
       "score": 70,
       "recommendation": "Buy",
       "rec_color": "bullish",
@@ -306,12 +350,34 @@
       "distance_from_high": 17.34,
       "distance_from_low": 55.93,
       "volume_ratio": 0.81,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": 0.41,
+        "volume_ratio": 0.81
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 0.81
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 2.02
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 0.81
       },
+      "critical_signals": [],
       "score": 45,
       "recommendation": "Watch",
       "rec_color": "caution",
@@ -340,12 +406,34 @@
       "distance_from_high": 32.31,
       "distance_from_low": 60.48,
       "volume_ratio": 1.14,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": -0.99,
+        "volume_ratio": 1.14
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.14
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 3.52
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 1.14
       },
+      "critical_signals": [],
       "score": 37,
       "recommendation": "Sell",
       "rec_color": "bearish",
@@ -363,12 +451,34 @@
       "distance_from_high": 8.66,
       "distance_from_low": 40.0,
       "volume_ratio": 1.16,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": -0.13,
+        "volume_ratio": 1.16
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.16
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 3.92
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 1.16
       },
+      "critical_signals": [],
       "score": 11,
       "recommendation": "Sell",
       "rec_color": "bearish",
@@ -407,12 +517,34 @@
       "distance_from_high": 36.45,
       "distance_from_low": 57.59,
       "volume_ratio": 0.86,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": 0.15,
+        "volume_ratio": 0.86
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 0.86
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 3.82
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 0.86
       },
+      "critical_signals": [],
       "score": 30,
       "recommendation": "Sell",
       "rec_color": "bearish",
@@ -429,12 +561,34 @@
       "distance_from_high": 21.88,
       "distance_from_low": 4.32,
       "volume_ratio": 1.07,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": -0.58,
+        "volume_ratio": 1.07
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.07
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 2.56
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 1.07
       },
+      "critical_signals": [],
       "score": 93,
       "recommendation": "Buy",
       "rec_color": "bullish",
@@ -475,12 +629,34 @@
       "distance_from_high": 26.06,
       "distance_from_low": 20.53,
       "volume_ratio": 1.08,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": -1.56,
+        "volume_ratio": 1.08
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.08
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 2.77
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 1.08
       },
+      "critical_signals": [],
       "score": 40,
       "recommendation": "Watch",
       "rec_color": "caution",
@@ -510,12 +686,34 @@
       "distance_from_high": 10.58,
       "distance_from_low": 13.49,
       "volume_ratio": 1.11,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": -0.16,
+        "volume_ratio": 1.11
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.11
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 1.88
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 1.11
       },
+      "critical_signals": [],
       "score": 77,
       "recommendation": "Buy",
       "rec_color": "bullish",
@@ -556,12 +754,34 @@
       "distance_from_high": 16.38,
       "distance_from_low": 15.48,
       "volume_ratio": 1.11,
+      "gap_trap": {
+        "detected": false,
+        "type": "none",
+        "confidence": 0,
+        "signal": "",
+        "gap_up_pct": -0.41,
+        "volume_ratio": 1.11
+      },
+      "volume_exhaustion": {
+        "status": "normal",
+        "signal": "",
+        "confidence": 0,
+        "volume_ratio": 1.11
+      },
+      "distribution_pattern": {
+        "detected": false,
+        "type": "none",
+        "signal": "",
+        "confidence": 0,
+        "range_pct": 2.68
+      },
       "neckline_battle": {
         "zone": "neutral",
         "signal": "",
         "confidence": 0,
         "volume_ratio": 1.11
       },
+      "critical_signals": [],
       "score": 40,
       "recommendation": "Watch",
       "rec_color": "caution",

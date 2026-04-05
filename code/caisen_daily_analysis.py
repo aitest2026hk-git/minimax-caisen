@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
 """
-Cai Sen Daily Stock Analysis Script - Enhanced v3.0
+Cai Sen Daily Stock Analysis Script - Enhanced v4.0
 Analyzes HK stocks and HSI using Cai Sen technical analysis methodology
-Incorporates 12 classic patterns + Neckline Battle Analysis + Improved Accuracy
-Latest techniques from Cai Sen's 2026 videos including 頸線割喉戰 analysis
+Incorporates 12 classic patterns + Neckline Battle + Gap-Up Traps + Volume Exhaustion
+Latest techniques from Cai Sen's Episode 461: 爆天量破頸線 + 世紀陷阱 analysis
+Updated with:
+- False Breakout (假突破/世紀陷阱) detection
+- Gap-up trap identification
+- Volume exhaustion signals
+- Distribution range detection
+- Enhanced neckline battle with critical support levels
 """
 
 import json
@@ -415,10 +421,11 @@ def detect_neckline_battle(data):
     """
     頸線割喉戰 (Neckline Battle Analysis) - Cai Sen's Latest 2026 Technique
 
-    Key concepts from Cai Sen's videos:
-    - 頸線突破: Breaking through neckline resistance with volume
+    Key concepts from Cai Sen's Episode 461:
+    - 爆天量破頸線: Massive volume breaks neckline
     - 頸線割喉戰: Critical battle at neckline levels
     - 誰先刎頸: Who breaks first - bullish vs bearish at key levels
+    - Critical support levels like "Trump Defense Line" concept
 
     Detection based on:
     - Price near key resistance/support zones
@@ -499,8 +506,188 @@ def detect_neckline_battle(data):
     }
 
 
+def detect_gap_up_trap(data):
+    """
+    假突破/世紀陷阱 (False Breakout / Century Trap) Detection
+    Cai Sen's Episode 461 Key Technique
+
+    Gap-up trap occurs when:
+    - Price gaps up significantly on high volume
+    - Fails to sustain and closes lower (inside day)
+    - Volume surge on failure = institutional distribution
+
+    This is the "Century Trap" pattern that signals major tops
+    """
+    price = data["price"]
+    prev_close = data["prev_close"]
+    open_price = data.get("open", prev_close)
+    intra_high = data.get("intra_high", data["high"])
+    intra_low = data.get("intra_low", data["low"])
+    volume = data.get("volume", 0)
+    avg_volume = data.get("avg_volume_20d", volume)
+
+    change = price - prev_close
+    change_pct = (change / prev_close) * 100
+    gap_up_pct = ((open_price - prev_close) / prev_close) * 100
+
+    volume_ratio = volume / avg_volume if avg_volume > 0 else 1
+
+    # Calculate intraday range
+    range_pct = ((intra_high - intra_low) / price) * 100
+
+    # Detect gap-up trap
+    trap_detected = False
+    trap_type = "none"
+    trap_confidence = 0
+    trap_signal = ""
+
+    # Gap-up + high volume + closing lower = Trap
+    if gap_up_pct > 1.5 and volume_ratio > 1.3 and price < open_price:
+        trap_detected = True
+        trap_type = "gap_up_trap"
+        trap_confidence = min(95, int(60 + gap_up_pct * 5 + volume_ratio * 15))
+        trap_signal = "【世紀陷阱】假突破 - 爆量補回"
+
+    # High volume rejection at high (close near low of day)
+    elif volume_ratio > 1.5 and change < -1.5 and intra_low < prev_close:
+        trap_detected = True
+        trap_type = "rejection_trap"
+        trap_confidence = min(95, int(65 + volume_ratio * 18))
+        trap_signal = "【頭部陷阱】爆量長黑 - 機構派發"
+
+    # Narrow range + high volume at highs = Distribution range
+    elif range_pct < 3 and volume_ratio > 1.4 and change < 0:
+        trap_detected = True
+        trap_type = "distribution_range"
+        trap_confidence = min(90, int(55 + volume_ratio * 20))
+        trap_signal = "【派發區間】狹幅整理爆量 - 機構出貨"
+
+    return {
+        "detected": trap_detected,
+        "type": trap_type,
+        "confidence": trap_confidence,
+        "signal": trap_signal,
+        "gap_up_pct": round(gap_up_pct, 2),
+        "volume_ratio": round(volume_ratio, 2)
+    }
+
+
+def detect_volume_exhaustion(data):
+    """
+    成交量衰竭/機構派發 (Volume Exhaustion / Institutional Distribution)
+    Cai Sen's Episode 461 Volume Analysis
+
+    Key indicators:
+    - Extreme volume at peaks = institutional distribution (bearish)
+    - Rolling volume (滾量) masking true institutional activity
+    - Liquidation spikes at century tops
+    """
+    price = data["price"]
+    prev_close = data["prev_close"]
+    high_52w = data["high_52w"]
+    low_52w = data["low_52w"]
+    volume = data.get("volume", 0)
+    avg_volume = data.get("avg_volume_20d", volume)
+
+    change = price - prev_close
+    change_pct = (change / prev_close) * 100
+    from_high_pct = ((high_52w - price) / high_52w) * 100
+    from_low_pct = ((price - low_52w) / low_52w) * 100
+
+    volume_ratio = volume / avg_volume if avg_volume > 0 else 1
+
+    exhaustion = "normal"
+    exhaustion_signal = ""
+    exhaustion_confidence = 0
+
+    # Extreme volume at 52W high = Exhaustion top
+    if from_high_pct < 10 and volume_ratio > 2.0:
+        if change < 0:
+            exhaustion = "top_exhaustion"
+            exhaustion_signal = "【頂部衰竭】爆量長黑 - 機構派發確認"
+            exhaustion_confidence = min(95, int(70 + volume_ratio * 12))
+        elif volume_ratio > 2.5:
+            exhaustion = "distribution"
+            exhaustion_signal = "【派發進行中】高位爆量 - 謹慎"
+            exhaustion_confidence = 80
+
+    # Massive volume surge (>3x) at any level
+    elif volume_ratio > 3.0:
+        if from_low_pct < 15 and change > 0:
+            exhaustion = "bottom_scapling"
+            exhaustion_signal = "【底部吸籌】巨量長紅 - 機構建倉"
+            exhaustion_confidence = 85
+        elif change < 0:
+            exhaustion = "distribution"
+            exhaustion_signal = "【派發確認】巨量下殺"
+            exhaustion_confidence = 90
+
+    # High volume at lows = Potential bottom
+    elif from_low_pct < 12 and volume_ratio > 1.5 and change > 0:
+        exhaustion = "bottom_accumulation"
+        exhaustion_signal = "【底部累積】低位放量 - 買盤進場"
+        exhaustion_confidence = 75
+
+    return {
+        "status": exhaustion,
+        "signal": exhaustion_signal,
+        "confidence": exhaustion_confidence,
+        "volume_ratio": round(volume_ratio, 2)
+    }
+
+
+def detect_distribution_pattern(data):
+    """
+    派發區間/頭部型態 (Distribution Pattern Detection)
+    Detects when price is in a distribution range at tops
+    Key concept from Cai Sen: Sideways action at peaks = institutional harvest
+    """
+    price = data["price"]
+    prev_close = data["prev_close"]
+    high_52w = data["high_52w"]
+    low_52w = data["low_52w"]
+    intra_high = data.get("intra_high", data["high"])
+    intra_low = data.get("intra_low", data["low"])
+    volume = data.get("volume", 0)
+    avg_volume = data.get("avg_volume_20d", volume)
+
+    change = price - prev_close
+    from_high_pct = ((high_52w - price) / high_52w) * 100
+    from_low_pct = ((price - low_52w) / low_52w) * 100
+
+    range_pct = ((intra_high - intra_low) / price) * 100
+    volume_ratio = volume / avg_volume if avg_volume > 0 else 1
+
+    distribution = False
+    dist_type = "none"
+    dist_signal = ""
+    dist_confidence = 0
+
+    # Narrow range + high volume in upper portion = Distribution
+    if from_high_pct < 15 and range_pct < 4 and volume_ratio > 1.3:
+        distribution = True
+        dist_type = "upper_distribution"
+        dist_signal = "【派發型態】高檔狹幅爆量"
+        dist_confidence = min(85, int(60 + volume_ratio * 15))
+
+    # Wide range + declining volume = Exhaustion
+    elif from_high_pct < 10 and range_pct > 6 and volume_ratio < 0.8:
+        distribution = True
+        dist_type = "exhaustion_top"
+        dist_signal = "【衰竭頭部】振幅大縮量"
+        dist_confidence = 75
+
+    return {
+        "detected": distribution,
+        "type": dist_type,
+        "signal": dist_signal,
+        "confidence": dist_confidence,
+        "range_pct": round(range_pct, 2)
+    }
+
+
 def calculate_enhanced_caisen_signals(stock_code, data):
-    """Enhanced Cai Sen technical analysis with 12 patterns"""
+    """Enhanced Cai Sen technical analysis with 12 patterns + Episode 461 techniques"""
 
     price = data["price"]
     prev_close = data["prev_close"]
@@ -521,6 +708,34 @@ def calculate_enhanced_caisen_signals(stock_code, data):
     base_score = 50
     signals = []
     pattern_signals = []
+    critical_signals = []  # Episode 461 high-priority signals
+
+    # ========================================
+    # EPISODE 461 NEW DETECTIONS (Highest Priority)
+    # ========================================
+
+    # 1. Gap-Up Trap / Century Trap Detection
+    gap_trap = detect_gap_up_trap(data)
+    if gap_trap["detected"]:
+        critical_signals.append(gap_trap["signal"])
+        if gap_trap["confidence"] > 70:
+            base_score -= min(25, gap_trap["confidence"] // 3)
+
+    # 2. Volume Exhaustion / Institutional Distribution
+    vol_exhaustion = detect_volume_exhaustion(data)
+    if vol_exhaustion["confidence"] > 60:
+        critical_signals.append(vol_exhaustion["signal"])
+        if vol_exhaustion["status"] in ["top_exhaustion", "distribution"]:
+            base_score -= min(20, vol_exhaustion["confidence"] // 4)
+        elif vol_exhaustion["status"] in ["bottom_scapling", "bottom_accumulation"]:
+            base_score += min(20, vol_exhaustion["confidence"] // 4)
+
+    # 3. Distribution Pattern Detection
+    dist_pattern = detect_distribution_pattern(data)
+    if dist_pattern["detected"]:
+        critical_signals.append(dist_pattern["signal"])
+        if dist_pattern["confidence"] > 65:
+            base_score -= 15
 
     # Detect patterns
     patterns = detect_caisen_patterns(data)
@@ -529,7 +744,7 @@ def calculate_enhanced_caisen_signals(stock_code, data):
             pattern_signals.append(f"{p['name']}({p['confidence']}) - {p['description']}")
 
     # ========================================
-    # NECKLINE BATTLE ANALYSIS (v3.0 - Cai Sen's Latest)
+    # NECKLINE BATTLE ANALYSIS (Episode 461)
     # ========================================
     neckline = detect_neckline_battle(data)
     if neckline["confidence"] > 60:
@@ -544,7 +759,7 @@ def calculate_enhanced_caisen_signals(stock_code, data):
             base_score -= 15
 
     # ========================================
-    # 1. PATTERN WEIGHT (Highest Priority in v2.0)
+    # PATTERN WEIGHT (Cai Sen's Core Methodology)
     # ========================================
     # Cai Sen's methodology: Patterns drive the primary signal
     bullish_patterns = [p for p in patterns if p["type"] in ["bullish", "bullish_continuation"]]
@@ -687,7 +902,12 @@ def calculate_enhanced_caisen_signals(stock_code, data):
         "distance_from_high": round(from_high_pct, 2),
         "distance_from_low": round(from_low_pct, 2),
         "volume_ratio": round(volume_ratio, 2),
-        "neckline_battle": neckline,  # v3.0: Neckline battle analysis
+        # Episode 461 New Detections
+        "gap_trap": gap_trap,  # False breakout / Century trap
+        "volume_exhaustion": vol_exhaustion,  # Institutional distribution
+        "distribution_pattern": dist_pattern,  # Distribution range
+        "neckline_battle": neckline,  # Neckline battle analysis
+        "critical_signals": critical_signals,  # High-priority signals
         "score": final_score,
         "recommendation": recommendation,
         "rec_color": rec_color,
@@ -970,6 +1190,55 @@ def generate_html_report(analysis_results):
 
         .signal-item:last-child { border-bottom: none; }
 
+        .critical-signal {
+            background: rgba(239, 68, 68, 0.15);
+            border: 1px solid rgba(239, 68, 68, 0.3);
+            border-radius: 8px;
+            padding: 8px;
+            margin: 8px 0;
+            font-size: 12px;
+            color: #fca5a5;
+        }
+
+        .critical-signal.bullish {
+            background: rgba(34, 197, 94, 0.15);
+            border-color: rgba(34, 197, 94, 0.3);
+            color: #86efac;
+        }
+
+        .trap-badge {
+            background: linear-gradient(135deg, #ef4444, #dc2626);
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 10px;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+
+        .exhaustion-badge {
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 10px;
+            font-weight: bold;
+            margin-left: 5px;
+        }
+
+        .methodology-box-ep461 {
+            background: linear-gradient(135deg, #7f1d1d 0%, #1e293b 100%);
+            border: 2px solid rgba(239, 68, 68, 0.3);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .methodology-box-ep461 h3 {
+            color: #fca5a5;
+            margin-bottom: 15px;
+        }
+
         .methodology-box {
             background: #1e293b;
             border-radius: 16px;
@@ -1014,8 +1283,18 @@ def generate_html_report(analysis_results):
 <body>
     <div class="container">
         <div class="header">
-            <h1>Cai Sen Enhanced Analysis v2.0<span class="version-badge">12 Patterns</span></h1>
-            <div class="subtitle">蔡森技術分析增強版 | Analysis Date: ''' + datetime.now().strftime("%Y-%m-%d %H:%M") + '''</div>
+            <h1>Cai Sen Enhanced Analysis v4.0<span class="version-badge">Episode 461</span></h1>
+            <div class="subtitle">蔡森技術分析增強版 | 爆天量破頸線 + 世紀陷阱 | Analysis Date: ''' + datetime.now().strftime("%Y-%m-%d %H:%M") + '''</div>
+        </div>
+
+        <div class="methodology-box-ep461">
+            <h3>蔡森 Episode 461 核心技術 (2026年3月最新)</h3>
+            <div class="method-grid">
+                <div class="method-item"><strong>世紀陷阱：</strong>假突破識別、爆量補回信號</div>
+                <div class="method-item"><strong>頸線割喉戰：</strong>爆天量破頸線、誰先刎頸</div>
+                <div class="method-item"><strong>機構派發：</strong>高位爆量、長黑派發確認</div>
+                <div class="method-item"><strong>派發區間：</strong>狹幅整理爆量、機構出貨識別</div>
+            </div>
         </div>
 
         <div class="methodology-box">
@@ -1151,7 +1430,27 @@ def generate_html_report(analysis_results):
 
             <div class="pattern-section">
                 {pattern_html}
-            </div>
+'''
+
+        # Episode 461 Critical Signals
+        critical_signals = analysis.get("critical_signals", [])
+        if critical_signals:
+            for csig in critical_signals:
+                is_bullish = any(x in csig for x in ["吸籌", "底部", "建倉", "累積", "突破"])
+                html += f'<div class="critical-signal {"bullish" if is_bullish else ""}">⚠️ {csig}</div>'
+
+        # Gap trap indicator
+        gap_trap = analysis.get("gap_trap", {})
+        if gap_trap.get("detected"):
+            html += f'<span class="trap-badge">陷阱!</span>'
+
+        # Volume exhaustion indicator
+        vol_exhaust = analysis.get("volume_exhaustion", {})
+        if vol_exhaust.get("confidence", 0) > 60:
+            if vol_exhaust.get("status") in ["top_exhaustion", "distribution"]:
+                html += f'<span class="exhaustion-badge">派發</span>'
+
+        html += f'''</div>
 
             <span class="recommendation-badge {rec.lower()}">{rec}</span>
             <div class="score-bar">
@@ -1187,9 +1486,10 @@ def generate_html_report(analysis_results):
 
 def main():
     """Main execution function"""
-    print("Cai Sen Enhanced Daily Stock Analysis v3.0")
+    print("Cai Sen Enhanced Daily Stock Analysis v4.0")
     print("=" * 60)
-    print("Incorporating: 12 Classic Patterns + Neckline Battle (頸線割喉戰)")
+    print("Incorporating Episode 461: 爆天量破頸線 + 世紀陷阱")
+    print("New: Gap-Up Trap + Volume Exhaustion + Distribution Detection")
     print("=" * 60)
 
     # Analyze all stocks
