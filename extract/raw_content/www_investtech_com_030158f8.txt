@@ -1,0 +1,326 @@
+# Source URL: https://www.investtech.com/main/market.php?CompanyID=99200044
+# Content Length: 8442 characters
+# Extracted at: 2026-04-17 11:59:38
+#============================================================
+
+
+
+Hong Kong - Hang Sen (HASE) - Technical Analysis - World Indices - Investtech
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+[![]()![]()](/)[☰](javascript:void(0);)
+
+* [Home](market.php?MarketID=992&product=0)
+* [About Investtech](market.php?CountryID=992&p=staticPage&fn=helpAboutUs)
+* [Products](market.php?CountryID=992&p=staticPage&fn=products)
+* [Research](market.php?CountryID=992&p=staticPage&fn=helpResearchMain)
+* [Insight & Skills](market.php?CountryID=992&p=staticPage&fn=helpMain)
+
+![]()World Indices ▾[![]()Oslo Børs](market.php?MarketID=1&product=0)
+[![]()Stockholmsbörsen](market.php?MarketID=461&product=0)
+[![]()Københavns Fondsbørs](market.php?MarketID=451&product=0)
+[![]()Investeringsforeninger](market.php?MarketID=452&product=0)
+[![]()Helsingin pörssi](market.php?MarketID=351&product=0)
+[![]()World Indices](market.php?MarketID=992&product=0)
+[![]()US Stocks](market.php?MarketID=108&product=0)
+[![]()US 30](market.php?MarketID=101&product=0)
+[![]()Nasdaq 100](market.php?MarketID=102&product=0)
+[![]()US 500](market.php?MarketID=104&product=0)
+[![]()Toronto Stock Exchange](market.php?MarketID=110&product=0)
+[![]()Euronext Amsterdam](market.php?MarketID=311&product=0)
+[![]()Euronext Brussel](market.php?MarketID=321&product=0)
+[![]()DAX](market.php?MarketID=496&product=0)
+[![]()Prime Standard](market.php?MarketID=497&product=0)
+[![]()TECDAX](market.php?MarketID=495&product=0)
+[![]()SDAX](market.php?MarketID=494&product=0)
+[![]()MDAX](market.php?MarketID=493&product=0)
+[![]()CDAX](market.php?MarketID=492&product=0)
+[![]()CAC 40](market.php?MarketID=331&product=0)
+[![]()Mumbai S.E.](market.php?MarketID=912&product=0)
+[![]()National S.E.](market.php?MarketID=911&product=0)
+[![]()Commodities](market.php?MarketID=980&product=0)
+[![]()Currency](market.php?MarketID=993&product=0)
+[![]()Cryptocurrency](market.php?MarketID=994&product=0)
+[![]()Investtech Indices](market.php?MarketID=5011&product=0)
+[![]()Exchange Traded Funds](market.php?MarketID=6001&product=0)
+| [Login](javascript:void(0))[Free Trial](market.php?CountryID=992&product=0&lp=trial&fcp=1)Analyses[Stocks](market.php?MarketID=992&product=32)[Free Trial](javascript:void(0))
+
+
+Hong Kong - Hang Seng (HASE.NDX)
+================================
+
+Close: 26 326.44 (+379.12), Apr 16, 2026Hold
+
+| [Candlesticks](market.php?CompanyID=99200044&product=8) | [Short term](market.php?CompanyID=99200044&product=5) | [Medium term](market.php?CompanyID=99200044&product=4) | [Long term](market.php?CompanyID=99200044&product=6) | [Full history](market.php?CompanyID=99200044&product=7) | [Overall analysis](market.php?CompanyID=99200044&product=211) | [Overall analysis](market.php?CompanyID=99200044&product=52) | [Complete report](market.php?CompanyID=99200044&product=241) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![]()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![]()Technical Indicators ▾[Trends](javascript:void(0);)[Price Patterns](javascript:void(0);)[Support and Resistance](javascript:void(0);)[Volume](javascript:void(0);)[Pivot Points](javascript:void(0);)[RSI](javascript:void(0);)[Moving Average](javascript:void(0);)[Mouseover](javascript:void(0);)
+
+Automatic technical analysis. Medium term, Apr 16, 2026
+-------------------------------------------------------
+
+Hong Kong - Hang Seng is within an approximate horizontal trend channel in the medium long term, which indicates further development in the same direction. The index has broken a resistance level in the short term and given a positive signal for the short-term trading range. The index has support at points 25300 and resistance at points 27300. The index is overall assessed as technically neutral for the medium long term.
+### Recommendation one to six months: Hold
+
+| Period | Vol.bal. | Volatility | Liquidity | +/- % |
+| --- | --- | --- | --- | --- |
+| 1 day | - | 1.11% | 0.00 | +1.46% |
+| 5 days | -12.86 | 3.75% | 2 118.10 | +2.23% |
+| 22 days | -20.24 | 9.87% | 2 831.06 | +2.37% |
+| 66 days | -7.11 | 17.42% | 3 147.40 | -1.44% |
+
+  
+
+More analyses of Hong Kong - Hang Seng
+--------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![]()Candlesticks
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![]()Short term: Negative
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![]()Medium term: Hold
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+![]()Long term: Positive 
+
+  
+
+Investtech guarantees neither the entirety nor accuracy of the analyses. Any consequent exposure related to the advice / signals which emerge in the analyses is completely and entirely at the investors own expense and risk. Investtech is not responsible for any loss, either directly or indirectly, which arises as a result of the use of Investtechs analyses. Details of any arising conflicts of interest will always appear in the investment recommendations. Further information about Investtechs analyses can be found here [disclaimer](/disclaimer).
+The content provided by Investtech.com is NOT SEC or FSA regulated and is therefore not intended for US or UK consumers.
+
+
+
+
+
+
+
+  
+
+Investtech guarantees neither the entirety nor accuracy of the analyses. Any consequent exposure related to the advice / signals which emerge in the analyses is completely and entirely at the investors own expense and risk. Investtech is not responsible for any loss, either directly or indirectly, which arises as a result of the use of Investtechs analyses. Details of any arising conflicts of interest will always appear in the investment recommendations. Further information about Investtechs analyses can be found here [disclaimer](/disclaimer).
+The content provided by Investtech.com is NOT SEC or FSA regulated and is therefore not intended for US or UK consumers.
+
+* [Home](market.php?MarketID=992&product=0)
+* [About Investtech](market.php?CountryID=992&p=staticPage&fn=helpAboutUs)
+* [Products](market.php?CountryID=992&p=staticPage&fn=products)
+* [Research](market.php?CountryID=992&p=staticPage&fn=helpResearchMain)
+* [Insight & Skills](market.php?CountryID=992&p=staticPage&fn=helpMain)
+
+
+[![]()](https://www.youtube.com/channel/UCy0RvVfAnDvBd-5vaU9s46A)[![]()](https://twitter.com/Investtech_No)[![]()](https://www.linkedin.com/company/investtech-com-as)  
+  
+Copyright Ⓒ 1997-2026 Investtech.com AS, Org nr 978 655 424 MVA
+[Privacy Policy](tb.php?CountryID=992&tb=privacyPolicy&lang=000&iframe=true&width=1240&height=1000) | [Disclaimer](/disclaimer?lang=000) | [Sustainability Strategy](?CountryID=992&p=staticPage&fn=wpArticle&tbReport=esgstrategy) 
+### Head office
+
+Strandveien 17  
+1366 Lysaker, Norway
+### Research department
+
+Instituttveien 10  
+2007 Kjeller, Norway
+
+
+
+ [![]()+47 21 555 888](tel:+47 21 555 888) [![]()Contact us](market.php?CountryID=992&p=infoScreenFull&fn=contact2) 
+ 
+
+×
+![]()
+
+Please login here
+-----------------
+
+ Login[Forgot your password?](/main/market.php?CountryID=992&resetPwd=1)
+
+
+
+ 
+
+
+#### Title[x](javascript:void(0))
+
+[OK](javascript:void(0))
+
+
++
+
+
+Cookie consent
+--------------
+
+We use cookies to give you a better user experience. If you continue to use the website, you accept this. For further details click here.
+
+
+Our use of cookies
+------------------
+
+When you use our website, we store a cookie on your device. The cookie is used to recognize your device so that your settings work when you use our websites. The information that is stored is completely anonymised. Cookies are automatically deleted after a certain time.
+
+
+Necessary cookies
+-----------------
+
+Investtech uses cookies to ensure basic functions such as page navigation and language selection. Without such cookies, the website does not function as it should. You cannot therefore make a reservation against these. If you still want to disable such cookies you can do so in your browser settings. In the Cookies section add this website to the list of sites which are not allowed to save cookies on your device.
+
+
+Cookies from Google
+-------------------
+
+We use services from Google Analytics and Google AdWords. These register cookies on your device when you visit our website. Google registers your IP address in order to keep statistics on user activity on the website. The IP address is anonymised, so that we have no opportunity to link the activities to a specific person. We use these statistics to be able to offer more interesting content on the website and to constantly improve ourselves. Google AdWords collects data so that our advertising on other websites gives better results. We cannot trace the data of individuals.
+
+Allow cookies from Google
+
+
+
+
+
+OK
+
+
+
+
+
+
+

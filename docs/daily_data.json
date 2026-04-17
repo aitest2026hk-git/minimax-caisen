@@ -1,23 +1,28 @@
 {
   "version": "2.0",
-  "timestamp": "2026-04-17T11:57:17.120600",
+  "timestamp": "2026-04-17T11:59:52.517392",
   "stocks": {
     "HSI": {
       "name": "Hang Seng Index",
       "symbol": "^HSI",
-      "price": 26394.26,
-      "prev_close": 26210.97,
-      "open": 26210.97,
+      "price": 26188.0,
+      "prev_close": 26394.26,
+      "open": 26300.0,
       "high": 26403.07,
       "low": 26122.8,
       "high_52w": 28056.1,
       "low_52w": 19260.21,
-      "volume": 5200000000,
-      "data_source": "Yahoo Finance/HSI.com",
+      "volume": 5300000000,
+      "data_source": "TradingEconomics/Aastocks",
       "date": "2026-04-17",
       "intra_high": 26403.07,
       "intra_low": 26122.8,
-      "avg_volume_20d": 4800000000
+      "avg_volume_20d": 4800000000,
+      "support": 25300,
+      "resistance": 27300,
+      "short_term_signal": "Negative",
+      "medium_term_signal": "Hold",
+      "long_term_signal": "Positive"
     },
     "00354": {
       "name": "Chinasoft International",
@@ -205,9 +210,25 @@
           "name": "收敛三角形头部",
           "name_en": "Triangle Top",
           "type": "bearish",
-          "confidence": 87,
+          "confidence": 85,
           "description": "收斂三角頭部 - 方向選擇",
           "action": "观望・做空"
+        },
+        {
+          "name": "M头",
+          "name_en": "M-Top",
+          "type": "bearish",
+          "confidence": 83,
+          "description": "M頭型態 - 頭部反轉信號",
+          "action": "卖出・观望"
+        },
+        {
+          "name": "假突破",
+          "name_en": "False Breakout",
+          "type": "bearish_trap",
+          "confidence": 73,
+          "description": "假突破陷阱 - 警惕誘多",
+          "action": "不买・止损"
         }
       ]
     },
