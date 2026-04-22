@@ -1,4 +1,4 @@
 {
   "success": false,
-  "error": "{'code': 'Not Found', 'description': 'No fundamentals data found for symbol: 00728.HK'}"
+  "error": "HTTP request error: 500, message='Internal Server Error', url='http://10.138.255.202:8080/llm/external-api/stock/get-fundamentals?symbol=00728.HK&modules=summaryDetail'"
 }
