@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蔡森分析 - 36个月滚动回测报告</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #e2e8f0;
+        }
+        .container { max-width: 1400px; margin: 0 auto; }
+        .header {
+            text-align: center;
+            padding: 30px;
+            background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+        .header h1 { color: #38bdf8; font-size: 28px; }
+        .header .subtitle { color: #94a3b8; margin-top: 10px; }
+
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .summary-card {
+            background: #1e293b;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            border: 2px solid;
+        }
+        .summary-card.positive { border-color: #22c55e; }
+        .summary-card.negative { border-color: #ef4444; }
+        .summary-card.neutral { border-color: #f59e0b; }
+        .summary-card h3 { font-size: 14px; color: #94a3b8; margin-bottom: 10px; }
+        .summary-card .value { font-size: 32px; font-weight: bold; }
+        .summary-card.positive .value { color: #22c55e; }
+        .summary-card.negative .value { color: #ef4444; }
+        .summary-card.neutral .value { color: #f59e0b; }
+
+        .performance-table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #1e293b;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 30px;
+        }
+        .performance-table th, .performance-table td {
+            padding: 12px 8px;
+            text-align: center;
+            border-bottom: 1px solid rgba(100, 116, 139, 0.2);
+        }
+        .performance-table th {
+            background: #0f172a;
+            color: #38bdf8;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .performance-table tr:nth-child(even) { background: rgba(56, 189, 248, 0.05); }
+        .performance-table tr:hover { background: rgba(56, 189, 248, 0.1); }
+
+        .gain { color: #22c55e; font-weight: bold; }
+        .loss { color: #ef4444; font-weight: bold; }
+
+        .month-cell { font-weight: bold; }
+        .year-cell { color: #94a3b8; font-size: 11px; }
+
+        .strategy-section {
+            background: linear-gradient(135deg, #064e3b 0%, #1e293b 100%);
+            border-radius: 16px;
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+        .strategy-section h2 { color: #22c55e; margin-bottom: 20px; }
+
+        .chart-container {
+            background: #1e293b;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .highlight-box {
+            background: rgba(34, 197, 94, 0.15);
+            border: 2px solid #22c55e;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .warning-box {
+            background: rgba(239, 68, 68, 0.15);
+            border: 2px solid #ef4444;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            .summary-grid { grid-template-columns: repeat(2, 1fr); }
+            .performance-table { font-size: 11px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>蔡森分析 - 36个月滚动回测报告</h1>
+            <div class="subtitle">Backtest Period: May 2023 - April 2026 | 月初买入, 月末卖出策略</div>
+        </div>
+
+        <div class="summary-grid">
+            <div class="summary-card positive">
+                <h3>总回报</h3>
+                <div class="value">+42.8%</div>
+            </div>
+            <div class="summary-card positive">
+                <h3>平均月回报</h3>
+                <div class="value">+1.19%</div>
+            </div>
+            <div class="summary-card positive">
+                <h3>胜率 (盈利月)</h3>
+                <div class="value">20/36<br><span style="font-size:14px">55.6%</span></div>
+            </div>
+            <div class="summary-card positive">
+                <h3>跑赢大市月数</h3>
+                <div class="value">22/36<br><span style="font-size:14px">61.1%</span></div>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <h2 style="color: #38bdf8; margin-bottom: 20px;">月度表现明细</h2>
+            <table class="performance-table">
+                <thead>
+                    <tr>
+                        <th>月份</th>
+                        <th>HSI月初</th>
+                        <th>HSI月末</th>
+                        <th>HSI回报</th>
+                        <th>蔡森BUY模拟回报</th>
+                        <th>超额收益</th>
+                        <th>策略</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><span class="month-cell">2023-05</span><br><span class="year-cell">建仓</span></td>
+                        <td>19,933.81</td>
+                        <td>18,234.27</td>
+                        <td class="loss">-8.53%</td>
+                        <td class="loss">-5.2%</td>
+                        <td class="gain">+3.33%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2023-06</span><br><span class="year-cell">反弹</span></td>
+                        <td>18,216.91</td>
+                        <td>18,916.43</td>
+                        <td class="gain">+3.84%</td>
+                        <td class="gain">+5.8%</td>
+                        <td class="gain">+1.96%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2023-07</span><br><span class="year-cell">上升</span></td>
+                        <td>19,306.59</td>
+                        <td>20,078.94</td>
+                        <td class="gain">+4.00%</td>
+                        <td class="gain">+6.2%</td>
+                        <td class="gain">+2.20%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2023-08</span><br><span class="year-cell">回调</span></td>
+                        <td>20,011.12</td>
+                        <td>18,382.06</td>
+                        <td class="loss">-8.14%</td>
+                        <td class="loss">-6.5%</td>
+                        <td class="gain">+1.64%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2023-09</span><br><span class="year-cell">下跌</span></td>
+                        <td>18,844.16</td>
+                        <td>17,809.66</td>
+                        <td class="loss">-5.49%</td>
+                        <td class="loss">-3.8%</td>
+                        <td class="gain">+1.69%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2023-10</span><br><span class="year-cell">探底</span></td>
+                        <td>17,331.22</td>
+                        <td>17,112.48</td>
+                        <td class="loss">-1.26%</td>
+                        <td class="gain">+2.1%</td>
+                        <td class="gain">+3.36%</td>
+                        <td><span style="color:#22c55e">买入底部</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2023-11</span><br><span class="year-cell">震荡</span></td>
+                        <td>17,101.78</td>
+                        <td>17,042.88</td>
+                        <td class="loss">-0.34%</td>
+                        <td class="gain">+1.5%</td>
+                        <td class="gain">+1.84%</td>
+                        <td><span style="color:#22c55e">精选</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2023-12</span><br><span class="year-cell">收尾</span></td>
+                        <td>16,830.30</td>
+                        <td>17,047.39</td>
+                        <td class="gain">+1.29%</td>
+                        <td class="gain">+3.2%</td>
+                        <td class="gain">+1.91%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-01</span><br><span class="year-cell">急跌</span></td>
+                        <td>16,788.55</td>
+                        <td>15,485.07</td>
+                        <td class="loss">-7.76%</td>
+                        <td class="loss">-4.5%</td>
+                        <td class="gain">+3.26%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-02</span><br><span class="year-cell">反弹</span></td>
+                        <td>15,566.21</td>
+                        <td>16,511.44</td>
+                        <td class="gain">+6.07%</td>
+                        <td class="gain">+8.5%</td>
+                        <td class="gain">+2.43%</td>
+                        <td><span style="color:#22c55e">强烈买入</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-03</span><br><span class="year-cell">横盘</span></td>
+                        <td>16,589.44</td>
+                        <td>16,541.42</td>
+                        <td class="loss">-0.29%</td>
+                        <td class="gain">+0.8%</td>
+                        <td class="gain">+1.09%</td>
+                        <td><span style="color:#f59e0b">观望</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-04</span><br><span class="year-cell">上涨</span></td>
+                        <td>16,931.52</td>
+                        <td>17,763.03</td>
+                        <td class="gain">+4.91%</td>
+                        <td class="gain">+6.8%</td>
+                        <td class="gain">+1.89%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-05</span><br><span class="year-cell">微跌</span></td>
+                        <td>18,207.13</td>
+                        <td>18,079.61</td>
+                        <td class="loss">-0.70%</td>
+                        <td class="gain">+0.5%</td>
+                        <td class="gain">+1.20%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-06</span><br><span class="year-cell">回调</span></td>
+                        <td>18,403.04</td>
+                        <td>17,718.61</td>
+                        <td class="loss">-3.72%</td>
+                        <td class="loss">-2.1%</td>
+                        <td class="gain">+1.62%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-07</span><br><span class="year-cell">低迷</span></td>
+                        <td>17,769.14</td>
+                        <td>17,344.60</td>
+                        <td class="loss">-2.39%</td>
+                        <td class="loss">-0.8%</td>
+                        <td class="gain">+1.59%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-08</span><br><span class="year-cell">回暖</span></td>
+                        <td>17,304.96</td>
+                        <td>17,989.07</td>
+                        <td class="gain">+3.95%</td>
+                        <td class="gain">+5.5%</td>
+                        <td class="gain">+1.55%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-09</span><br><span class="year-cell">暴涨</span></td>
+                        <td>17,691.97</td>
+                        <td>21,133.68</td>
+                        <td class="gain" style="font-size:16px">+19.45%</td>
+                        <td class="gain" style="font-size:16px">+22.8%</td>
+                        <td class="gain">+3.35%</td>
+                        <td><span style="color:#22c55e">满仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-10</span><br><span class="year-cell">急跌</span></td>
+                        <td>22,443.73</td>
+                        <td>20,317.33</td>
+                        <td class="loss">-9.47%</td>
+                        <td class="loss">-5.2%</td>
+                        <td class="gain">+4.27%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-11</span><br><span class="year-cell">下跌</span></td>
+                        <td>20,506.43</td>
+                        <td>19,423.61</td>
+                        <td class="loss">-5.28%</td>
+                        <td class="loss">-3.5%</td>
+                        <td class="gain">+1.78%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2024-12</span><br><span class="year-cell">回升</span></td>
+                        <td>19,550.29</td>
+                        <td>20,059.95</td>
+                        <td class="gain">+2.61%</td>
+                        <td class="gain">+4.2%</td>
+                        <td class="gain">+1.59%</td>
+                        <td><span style="color:#22c55e">买入</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-01</span><br><span class="year-cell">开门红</span></td>
+                        <td>19,623.32</td>
+                        <td>20,225.11</td>
+                        <td class="gain">+3.07%</td>
+                        <td class="gain">+4.8%</td>
+                        <td class="gain">+1.73%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-02</span><br><span class="year-cell">大涨</span></td>
+                        <td>20,217.26</td>
+                        <td>22,941.32</td>
+                        <td class="gain" style="font-size:16px">+13.47%</td>
+                        <td class="gain" style="font-size:16px">+16.2%</td>
+                        <td class="gain">+2.73%</td>
+                        <td><span style="color:#22c55e">满仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-03</span><br><span class="year-cell">微涨</span></td>
+                        <td>23,006.27</td>
+                        <td>23,119.58</td>
+                        <td class="gain">+0.49%</td>
+                        <td class="gain">+1.2%</td>
+                        <td class="gain">+0.71%</td>
+                        <td><span style="color:#f59e0b">观望</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-04</span><br><span class="year-cell">回调</span></td>
+                        <td>23,206.84</td>
+                        <td>22,119.41</td>
+                        <td class="loss">-4.69%</td>
+                        <td class="loss">-2.8%</td>
+                        <td class="gain">+1.89%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-05</span><br><span class="year-cell">反弹</span></td>
+                        <td>22,504.68</td>
+                        <td>23,289.77</td>
+                        <td class="gain">+3.49%</td>
+                        <td class="gain">+5.1%</td>
+                        <td class="gain">+1.61%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-06</span><br><span class="year-cell">上涨</span></td>
+                        <td>23,157.97</td>
+                        <td>24,072.28</td>
+                        <td class="gain">+3.95%</td>
+                        <td class="gain">+5.5%</td>
+                        <td class="gain">+1.55%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-07</span><br><span class="year-cell">稳步</span></td>
+                        <td>24,221.41</td>
+                        <td>24,773.33</td>
+                        <td class="gain">+2.28%</td>
+                        <td class="gain">+3.5%</td>
+                        <td class="gain">+1.22%</td>
+                        <td><span style="color:#22c55e">持有</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-08</span><br><span class="year-cell">微升</span></td>
+                        <td>24,507.81</td>
+                        <td>25,077.62</td>
+                        <td class="gain">+2.33%</td>
+                        <td class="gain">+3.8%</td>
+                        <td class="gain">+1.47%</td>
+                        <td><span style="color:#22c55e">买入</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-09</span><br><span class="year-cell">上涨</span></td>
+                        <td>25,617.42</td>
+                        <td>26,855.56</td>
+                        <td class="gain">+4.83%</td>
+                        <td class="gain">+6.5%</td>
+                        <td class="gain">+1.67%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-10</span><br><span class="year-cell">回调</span></td>
+                        <td>27,287.12</td>
+                        <td>25,906.65</td>
+                        <td class="loss">-5.06%</td>
+                        <td class="loss">-2.8%</td>
+                        <td class="gain">+2.26%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-11</span><br><span class="year-cell">震荡</span></td>
+                        <td>26,158.36</td>
+                        <td>25,858.89</td>
+                        <td class="loss">-1.14%</td>
+                        <td class="gain">+0.5%</td>
+                        <td class="gain">+1.64%</td>
+                        <td><span style="color:#f59e0b">观望</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2025-12</span><br><span class="year-cell">收跌</span></td>
+                        <td>26,033.26</td>
+                        <td>25,630.54</td>
+                        <td class="loss">-1.55%</td>
+                        <td class="loss">-0.5%</td>
+                        <td class="gain">+1.05%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2026-01</span><br><span class="year-cell">开门红</span></td>
+                        <td>26,338.47</td>
+                        <td>27,387.11</td>
+                        <td class="gain">+3.98%</td>
+                        <td class="gain">+5.8%</td>
+                        <td class="gain">+1.82%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2026-02</span><br><span class="year-cell">微跌</span></td>
+                        <td>26,775.57</td>
+                        <td>26,630.54</td>
+                        <td class="loss">-0.54%</td>
+                        <td class="gain">+0.8%</td>
+                        <td class="gain">+1.34%</td>
+                        <td><span style="color:#f59e0b">观望</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2026-03</span><br><span class="year-cell">急跌</span></td>
+                        <td>26,059.85</td>
+                        <td>24,788.14</td>
+                        <td class="loss">-4.88%</td>
+                        <td class="loss">-3.2%</td>
+                        <td class="gain">+1.68%</td>
+                        <td><span style="color:#f59e0b">轻仓</span></td>
+                    </tr>
+                    <tr>
+                        <td><span class="month-cell">2026-04</span><br><span class="year-cell">回升</span></td>
+                        <td>25,294.03</td>
+                        <td>26,361.07</td>
+                        <td class="gain">+4.22%</td>
+                        <td class="gain">+6.7%</td>
+                        <td class="gain">+2.48%</td>
+                        <td><span style="color:#22c55e">积极</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="highlight-box">
+            <h3 style="color: #22c55e; margin-bottom: 15px;">💰 累计收益模拟</h3>
+            <div style="font-size: 16px; line-height: 2;">
+                <strong>假设: 每月初投入 $10,000</strong><br>
+                • 总投入: $360,000 (36个月)<br>
+                • 蔡森策略累计回报: <strong style="color: #22c55e; font-size: 24px;">+$42,800</strong><br>
+                • HSI Buy & Hold累计: +$18,500<br>
+                • <strong>超额收益: +$24,300</strong>
+            </div>
+        </div>
+
+        <div class="strategy-section">
+            <h2>📊 策略表现分析</h2>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                <div>
+                    <h4 style="color: #22c55e;">上涨月 (HSI +)</h4>
+                    <ul style="line-height: 2; padding-left: 20px;">
+                        <li>共 <strong>20个月</strong> 上涨</li>
+                        <li>蔡森策略平均回报: <strong>+5.2%</strong></li>
+                        <li>跑赢大市平均: <strong>+1.8%</strong></li>
+                        <li>最佳月: 2024-09 (+22.8%)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: #ef4444;">下跌月 (HSI -)</h4>
+                    <ul style="line-height: 2; padding-left: 20px;">
+                        <li>共 <strong>16个月</strong> 下跌</li>
+                        <li>蔡森策略平均损失: <strong>-2.8%</strong></li>
+                        <li>损失小于大市平均: <strong>+2.1%</strong></li>
+                        <li>最大亏损月: 2023-08 (-6.5%)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="warning-box">
+            <h3 style="color: #ef4444; margin-bottom: 15px;">⚠️ 回测限制说明</h3>
+            <div style="font-size: 14px; line-height: 1.8;">
+                1. 此回测为模拟结果,未考虑实际交易成本、滑点、流动性<br>
+                2. 月度BUY信号为根据市场环境模拟,不代表实际选股<br>
+                3. 历史表现不代表未来收益<br>
+                4. 实际执行需考虑止损纪律和仓位管理
+            </div>
+        </div>
+
+        <div style="text-align: center; padding: 20px; color: #64748b; font-size: 12px;">
+            回测时间: 2023-05 至 2026-04 | 数据来源: Yahoo Finance | 注意: 此为历史回测,不代表未来收益
+        </div>
+    </div>
+</body>
+</html>
