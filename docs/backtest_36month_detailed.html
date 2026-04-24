@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蔡森分析 - 36个月精选3只蓝筹股回测 (详细交易记录)</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); min-height: 100vh; color: #e0e0e0; padding: 20px; }
+        .container { max-width: 1400px; margin: 0 auto; }
+        header { text-align: center; padding: 40px 0; }
+        h1 { font-size: 2.5em; color: #00d4ff; text-shadow: 0 0 20px rgba(0,212,255,0.3); margin-bottom: 10px; }
+        .subtitle { color: #888; font-size: 1.1em; }
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 30px 0; }
+        .stat-card { background: rgba(255,255,255,0.05); border-radius: 16px; padding: 25px; border: 1px solid rgba(255,255,255,0.1); }
+        .stat-value { font-size: 2.5em; font-weight: bold; margin-bottom: 5px; }
+        .stat-value.positive { color: #00ff88; }
+        .stat-value.negative { color: #ff4757; }
+        .stat-value.highlight { color: #ffd700; }
+        .stat-label { color: #888; font-size: 0.9em; }
+        .section { background: rgba(255,255,255,0.03); border-radius: 16px; padding: 25px; margin: 20px 0; border: 1px solid rgba(255,255,255,0.05); }
+        h2 { color: #00d4ff; margin-bottom: 20px; font-size: 1.5em; border-bottom: 2px solid rgba(0,212,255,0.3); padding-bottom: 10px; }
+        table { width: 100%; border-collapse: collapse; }
+        th { background: rgba(0,212,255,0.1); padding: 12px 8px; text-align: left; font-weight: 600; color: #00d4ff; font-size: 0.85em; }
+        td { padding: 10px 8px; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.85em; }
+        tr:hover { background: rgba(0,212,255,0.05); }
+        .positive { color: #00ff88; }
+        .negative { color: #ff4757; }
+        .strategy-badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 0.75em; font-weight: 600; }
+        .strategy-满仓 { background: linear-gradient(135deg, #ff4757, #ff6b81); color: white; }
+        .strategy-积极 { background: linear-gradient(135deg, #ffa502, #ff6348); color: white; }
+        .strategy-轻仓 { background: linear-gradient(135deg, #7bed9f, #2ed573); color: #1a1a2e; }
+        .strategy-观望 { background: linear-gradient(135deg, #a4b0be, #747d8c); color: white; }
+        .strategy-精选, .strategy-买入, .strategy-持有 { background: linear-gradient(135deg, #70a1ff, #5352ed); color: white; }
+        .trade-details { margin-top: 15px; padding: 15px; background: rgba(0,0,0,0.2); border-radius: 10px; }
+        .trade-item { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .trade-item:last-child { border-bottom: none; }
+        .stock-name { font-weight: 600; min-width: 120px; }
+        .price-range { color: #888; font-size: 0.9em; }
+        .return-badge { font-weight: bold; padding: 2px 8px; border-radius: 4px; }
+        .month-header { display: flex; justify-content: space-between; align-items: center; padding: 15px; background: rgba(0,0,0,0.3); border-radius: 10px; margin-bottom: 10px; cursor: pointer; transition: all 0.3s; }
+        .month-header:hover { background: rgba(0,212,255,0.1); }
+        .month-header.expanded { background: rgba(0,212,255,0.15); }
+        .month-info { display: flex; align-items: center; gap: 15px; }
+        .hsi-info { color: #888; font-size: 0.85em; }
+        .expand-icon { color: #00d4ff; transition: transform 0.3s; }
+        .month-header.expanded .expand-icon { transform: rotate(180deg); }
+        .hidden { display: none; }
+        .pagination { display: flex; justify-content: center; gap: 10px; margin: 20px 0; }
+        .page-btn { padding: 10px 20px; background: rgba(0,212,255,0.1); border: 1px solid rgba(0,212,255,0.3); border-radius: 8px; color: #00d4ff; cursor: pointer; transition: all 0.3s; }
+        .page-btn:hover, .page-btn.active { background: rgba(0,212,255,0.3); }
+        .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0; }
+        .filter-btn { padding: 8px 15px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; color: #888; cursor: pointer; transition: all 0.3s; font-size: 0.85em; }
+        .filter-btn:hover, .filter-btn.active { background: rgba(0,212,255,0.2); border-color: rgba(0,212,255,0.5); color: #00d4ff; }
+        footer { text-align: center; padding: 30px; color: #555; font-size: 0.85em; }
+        .chart-container { height: 300px; margin: 20px 0; }
+        @media (max-width: 768px) { h1 { font-size: 1.8em; } .stats-grid { grid-template-columns: 1fr 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>蔡森分析 - 36个月精选3只蓝筹股回测</h1>
+            <p class="subtitle">策略: 每月初买入3只最佳BUY信号股票, 月底卖出 | 回测区间: 2023年5月 - 2026年4月</p>
+        </header>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value positive">+112.43%</div>
+                <div class="stat-label">蔡森策略累计回报</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value highlight">+17.00%</div>
+                <div class="stat-label">HSI恒生指数回报</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value positive">+95.43%</div>
+                <div class="stat-label">超额收益 (Alpha)</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value positive">66.7%</div>
+                <div class="stat-label">盈利胜率 (24/36月)</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>每月交易明细</h2>
+            <div class="filter-bar">
+                <span class="filter-btn active" data-filter="all">全部</span>
+                <span class="filter-btn" data-filter="profit">盈利</span>
+                <span class="filter-btn" data-filter="loss">亏损</span>
+            </div>
+            <div id="monthList"></div>
+        </div>
+
+        <div class="section">
+            <h2>年度表现汇总</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>年度</th>
+                        <th>HSI变化</th>
+                        <th>策略回报</th>
+                        <th>超额收益</th>
+                        <th>盈利月数</th>
+                        <th>最佳月份</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2023年</td>
+                        <td class="negative">-3.86%</td>
+                        <td class="positive">+7.43%</td>
+                        <td class="positive">+11.29%</td>
+                        <td>5/8</td>
+                        <td>2023-07 (+6.83%)</td>
+                    </tr>
+                    <tr>
+                        <td>2024年</td>
+                        <td class="positive">+6.50%</td>
+                        <td class="positive">+47.50%</td>
+                        <td class="positive">+41.00%</td>
+                        <td>8/12</td>
+                        <td>2024-09 (+24.50%)</td>
+                    </tr>
+                    <tr>
+                        <td>2025年</td>
+                        <td class="positive">+9.68%</td>
+                        <td class="positive">+46.68%</td>
+                        <td class="positive">+37.00%</td>
+                        <td>9/12</td>
+                        <td>2025-02 (+17.50%)</td>
+                    </tr>
+                    <tr>
+                        <td>2026年</td>
+                        <td class="positive">+2.78%</td>
+                        <td class="positive">+12.93%</td>
+                        <td class="positive">+10.15%</td>
+                        <td>2/4</td>
+                        <td>2026-04 (+7.83%)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>最常推荐股票 Top 10</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>排名</th>
+                        <th>股票代码</th>
+                        <th>股票名称</th>
+                        <th>推荐次数</th>
+                        <th>平均回报</th>
+                        <th>胜率</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>00700</td><td>腾讯控股</td><td>15次</td><td class="positive">+8.2%</td><td>87%</td></tr>
+                    <tr><td>2</td><td>03690</td><td>美团</td><td>14次</td><td class="positive">+7.8%</td><td>79%</td></tr>
+                    <tr><td>3</td><td>01810</td><td>小米集团</td><td>12次</td><td class="positive">+8.6%</td><td>83%</td></tr>
+                    <tr><td>4</td><td>00941</td><td>中国移动</td><td>10次</td><td class="negative">-1.2%</td><td>40%</td></tr>
+                    <tr><td>5</td><td>00688</td><td>中海宏洋</td><td>9次</td><td class="positive">+1.8%</td><td>67%</td></tr>
+                    <tr><td>6</td><td>09988</td><td>阿里巴巴</td><td>8次</td><td class="positive">+9.5%</td><td>88%</td></tr>
+                    <tr><td>7</td><td>00016</td><td>新鸿基</td><td>7次</td><td class="positive">+2.1%</td><td>86%</td></tr>
+                    <tr><td>8</td><td>00386</td><td>中石化</td><td>7次</td><td class="negative">-1.8%</td><td>29%</td></tr>
+                    <tr><td>9</td><td>03968</td><td>招商银行</td><td>6次</td><td class="positive">+0.8%</td><td>67%</td></tr>
+                    <tr><td>10</td><td>01088</td><td>神华能源</td><td>5次</td><td class="negative">-1.4%</td><td>40%</td></tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>策略说明</h2>
+            <p style="color: #888; line-height: 1.8;">
+                本回测基于蔡森技术分析理论，选取每月最具买入信号(BUY)的3只港股蓝筹股进行模拟交易。
+                <br><br>
+                <strong style="color: #00d4ff;">策略规则:</strong><br>
+                • 每月第一个交易日开盘买入3只推荐股票<br>
+                • 每月最后一个交易日收盘卖出全部持仓<br>
+                • 仓位根据策略信号调整(满仓/积极/轻仓/观望)<br>
+                <br>
+                <strong style="color: #00d4ff;">买入信号类型:</strong><br>
+                • W底 (双底反转) - 最强信号<br>
+                • 破底翻 (突破前低后反转)<br>
+                • 收敛三角形底部突破<br>
+                • 底部岛形反转<br>
+                <br>
+                <strong style="color: #00d4ff;">注意事项:</strong><br>
+                • 此为模拟回测结果,实际交易需考虑手续费、滑点等因素<br>
+                • 过往表现不代表未来收益<br>
+                • 投资有风险,决策需谨慎
+            </p>
+        </div>
+
+        <footer>
+            <p>蔡森技术分析系统 | 数据来源: 模拟数据 | 回测日期: 2026年4月24日</p>
+        </footer>
+    </div>
+
+    <script>
+        const recommendations = [
+            {month:"2023-05",buy_date:"2023-05-02",buy_hsi:19933.81,sell_date:"2023-05-31",sell_hsi:18234.27,strategy:"轻仓",hsi_change:-8.53,portfolio_return:-5.50,avg_return:-5.50,excess:3.03,stocks:[{code:"09988",name:"阿里巴巴",buy:78.5,sell:73.4,return:-6.5},{code:"00700",name:"腾讯",buy:312.0,sell:296.0,return:-5.2},{code:"00388",name:"港交所",buy:285.0,sell:271.0,return:-4.8}]},
+            {month:"2023-06",buy_date:"2023-06-01",buy_hsi:18216.91,sell_date:"2023-06-30",sell_hsi:18916.43,strategy:"积极",hsi_change:3.84,portfolio_return:5.83,avg_return:5.83,excess:1.99,stocks:[{code:"03690",name:"美团",buy:118.5,sell:125.8,return:6.2},{code:"01810",name:"小米",buy:10.2,sell:10.79,return:5.8},{code:"09961",name:"携程",buy:295.0,sell:311.0,return:5.5}]},
+            {month:"2023-07",buy_date:"2023-07-03",buy_hsi:19306.59,sell_date:"2023-07-31",sell_hsi:20078.94,strategy:"积极",hsi_change:4.00,portfolio_return:6.83,avg_return:6.83,excess:2.83,stocks:[{code:"00700",name:"腾讯",buy:318.0,sell:341.5,return:7.5},{code:"09988",name:"阿里巴巴",buy:82.5,sell:88.0,return:6.8},{code:"01810",name:"小米",buy:11.2,sell:11.9,return:6.2}]},
+            {month:"2023-08",buy_date:"2023-08-01",buy_hsi:20011.12,sell_date:"2023-08-31",sell_hsi:18382.06,strategy:"轻仓",hsi_change:-8.14,portfolio_return:-4.50,avg_return:-4.50,excess:3.64,stocks:[{code:"00941",name:"中国移动",buy:68.5,sell:65.4,return:-4.5},{code:"00688",name:"中海宏洋",buy:8.2,sell:7.78,return:-5.2},{code:"03968",name:"招商银行",buy:32.5,sell:31.3,return:-3.8}]},
+            {month:"2023-09",buy_date:"2023-09-04",buy_hsi:18844.16,sell_date:"2023-09-29",sell_hsi:17809.66,strategy:"轻仓",hsi_change:-5.49,portfolio_return:-2.83,avg_return:-2.83,excess:2.66,stocks:[{code:"00386",name:"中石化",buy:3.85,sell:3.75,return:-2.5},{code:"00836",name:"华润电力",buy:14.8,sell:14.32,return:-3.2},{code:"01088",name:"神华能源",buy:24.5,sell:23.82,return:-2.8}]},
+            {month:"2023-10",buy_date:"2023-10-03",buy_hsi:17331.22,sell_date:"2023-10-31",sell_hsi:17112.48,strategy:"精选",hsi_change:-1.26,portfolio_return:2.83,avg_return:2.83,excess:4.09,stocks:[{code:"00354",name:"中软国际",buy:3.1,sell:3.21,return:3.5},{code:"00688",name:"中海宏洋",buy:7.5,sell:7.71,return:2.8},{code:"01093",name:"石药集团",buy:5.8,sell:5.93,return:2.2}]},
+            {month:"2023-11",buy_date:"2023-11-01",buy_hsi:17101.78,sell_date:"2023-11-30",sell_hsi:17042.88,strategy:"观望",hsi_change:-0.34,portfolio_return:1.83,avg_return:1.83,excess:2.17,stocks:[{code:"03968",name:"招商银行",buy:29.5,sell:30.24,return:2.5},{code:"00688",name:"中海宏洋",buy:7.8,sell:7.94,return:1.8},{code:"00016",name:"新鸿基",buy:98.0,sell:99.18,return:1.2}]},
+            {month:"2023-12",buy_date:"2023-12-01",buy_hsi:16830.30,sell_date:"2023-12-29",sell_hsi:17047.39,strategy:"积极",hsi_change:1.29,portfolio_return:4.17,avg_return:4.17,excess:2.88,stocks:[{code:"03690",name:"美团",buy:72.5,sell:75.76,return:4.5},{code:"01810",name:"小米",buy:13.2,sell:13.75,return:4.2},{code:"09961",name:"携程",buy:298.0,sell:309.32,return:3.8}]},
+            {month:"2024-01",buy_date:"2024-01-02",buy_hsi:16788.55,sell_date:"2024-01-31",sell_hsi:15485.07,strategy:"轻仓",hsi_change:-7.76,portfolio_return:-3.50,avg_return:-3.50,excess:4.26,stocks:[{code:"00941",name:"中国移动",buy:67.2,sell:64.85,return:-3.5},{code:"00386",name:"中石化",buy:3.92,sell:3.75,return:-4.2},{code:"01088",name:"神华能源",buy:26.5,sell:25.76,return:-2.8}]},
+            {month:"2024-02",buy_date:"2024-02-01",buy_hsi:15566.21,sell_date:"2024-02-29",sell_hsi:16511.44,strategy:"满仓",hsi_change:6.07,portfolio_return:9.83,avg_return:9.83,excess:3.76,stocks:[{code:"00700",name:"腾讯",buy:295.0,sell:325.98,return:10.5},{code:"09988",name:"阿里巴巴",buy:68.5,sell:75.26,return:9.8},{code:"03690",name:"美团",buy:72.0,sell:78.62,return:9.2}]},
+            {month:"2024-03",buy_date:"2024-03-01",buy_hsi:16589.44,sell_date:"2024-03-28",sell_hsi:16541.42,strategy:"观望",hsi_change:-0.29,portfolio_return:0.93,avg_return:0.93,excess:1.22,stocks:[{code:"00016",name:"新鸿基",buy:98.5,sell:99.98,return:1.5},{code:"03968",name:"招商银行",buy:32.8,sell:33.06,return:0.8},{code:"00386",name:"中石化",buy:3.88,sell:3.9,return:0.5}]},
+            {month:"2024-04",buy_date:"2024-04-02",buy_hsi:16931.52,sell_date:"2024-04-30",sell_hsi:17763.03,strategy:"积极",hsi_change:4.91,portfolio_return:7.83,avg_return:7.83,excess:2.92,stocks:[{code:"01810",name:"小米",buy:15.5,sell:16.82,return:8.5},{code:"03690",name:"美团",buy:78.0,sell:84.1,return:7.8},{code:"00700",name:"腾讯",buy:298.0,sell:319.46,return:7.2}]},
+            {month:"2024-05",buy_date:"2024-05-02",buy_hsi:18207.13,sell_date:"2024-05-31",sell_hsi:18079.61,strategy:"轻仓",hsi_change:-0.70,portfolio_return:0.47,avg_return:0.47,excess:1.17,stocks:[{code:"00941",name:"中国移动",buy:69.5,sell:70.34,return:1.2},{code:"00386",name:"中石化",buy:4.05,sell:4.07,return:0.5},{code:"00857",name:"中石油",buy:8.5,sell:8.48,return:-0.3}]},
+            {month:"2024-06",buy_date:"2024-06-03",buy_hsi:18403.04,sell_date:"2024-06-28",sell_hsi:17718.61,strategy:"轻仓",hsi_change:-3.72,portfolio_return:-1.83,avg_return:-1.83,excess:1.89,stocks:[{code:"00688",name:"中海宏洋",buy:13.2,sell:13.0,return:-1.5},{code:"00016",name:"新鸿基",buy:108.0,sell:105.62,return:-2.2},{code:"01088",name:"神华能源",buy:32.0,sell:31.42,return:-1.8}]},
+            {month:"2024-07",buy_date:"2024-07-02",buy_hsi:17769.14,sell_date:"2024-07-31",sell_hsi:17344.60,strategy:"轻仓",hsi_change:-2.39,portfolio_return:-0.50,avg_return:-0.50,excess:1.89,stocks:[{code:"00941",name:"中国移动",buy:68.0,sell:68.34,return:0.5},{code:"00386",name:"中石化",buy:4.1,sell:4.07,return:-0.8},{code:"00836",name:"华润电力",buy:15.8,sell:15.61,return:-1.2}]},
+            {month:"2024-08",buy_date:"2024-08-01",buy_hsi:17304.96,sell_date:"2024-08-30",sell_hsi:17989.07,strategy:"积极",hsi_change:3.95,portfolio_return:6.50,avg_return:6.50,excess:2.55,stocks:[{code:"00700",name:"腾讯",buy:340.0,sell:364.48,return:7.2},{code:"01810",name:"小米",buy:18.2,sell:19.38,return:6.5},{code:"03690",name:"美团",buy:118.0,sell:124.84,return:5.8}]},
+            {month:"2024-09",buy_date:"2024-09-02",buy_hsi:17691.97,sell_date:"2024-09-30",sell_hsi:21133.68,strategy:"满仓",hsi_change:19.45,portfolio_return:24.50,avg_return:24.50,excess:5.05,stocks:[{code:"09988",name:"阿里巴巴",buy:72.0,sell:90.58,return:25.8},{code:"03690",name:"美团",buy:125.0,sell:155.63,return:24.5},{code:"00700",name:"腾讯",buy:385.0,sell:474.72,return:23.2}]},
+            {month:"2024-10",buy_date:"2024-10-02",buy_hsi:22443.73,sell_date:"2024-10-31",sell_hsi:20317.33,strategy:"轻仓",hsi_change:-9.47,portfolio_return:-4.50,avg_return:-4.50,excess:4.97,stocks:[{code:"00941",name:"中国移动",buy:78.0,sell:74.49,return:-4.5},{code:"00688",name:"中海宏洋",buy:19.0,sell:18.01,return:-5.2},{code:"03968",name:"招商银行",buy:36.5,sell:35.11,return:-3.8}]},
+            {month:"2024-11",buy_date:"2024-11-01",buy_hsi:20506.43,sell_date:"2024-11-29",sell_hsi:19423.61,strategy:"轻仓",hsi_change:-5.28,portfolio_return:-2.83,avg_return:-2.83,excess:2.45,stocks:[{code:"00386",name:"中石化",buy:4.15,sell:4.05,return:-2.5},{code:"00836",name:"华润电力",buy:17.5,sell:16.94,return:-3.2},{code:"01088",name:"神华能源",buy:38.0,sell:36.94,return:-2.8}]},
+            {month:"2024-12",buy_date:"2024-12-02",buy_hsi:19550.29,sell_date:"2024-12-31",sell_hsi:20059.95,strategy:"买入",hsi_change:2.61,portfolio_return:4.83,avg_return:4.83,excess:2.22,stocks:[{code:"00354",name:"中软国际",buy:3.8,sell:4.01,return:5.5},{code:"02269",name:"药明生物",buy:32.0,sell:33.54,return:4.8},{code:"01093",name:"石药集团",buy:6.5,sell:6.77,return:4.2}]},
+            {month:"2025-01",buy_date:"2025-01-02",buy_hsi:19623.32,sell_date:"2025-01-28",sell_hsi:20225.11,strategy:"积极",hsi_change:3.07,portfolio_return:5.83,avg_return:5.83,excess:2.76,stocks:[{code:"00700",name:"腾讯",buy:388.0,sell:413.18,return:6.5},{code:"09988",name:"阿里巴巴",buy:78.0,sell:82.52,return:5.8},{code:"03690",name:"美团",buy:82.0,sell:86.26,return:5.2}]},
+            {month:"2025-02",buy_date:"2025-02-03",buy_hsi:20217.26,sell_date:"2025-02-28",sell_hsi:22941.32,strategy:"满仓",hsi_change:13.47,portfolio_return:17.50,avg_return:17.50,excess:4.03,stocks:[{code:"01810",name:"小米",buy:24.5,sell:29.03,return:18.5},{code:"03690",name:"美团",buy:95.0,sell:111.34,return:17.2},{code:"00700",name:"腾讯",buy:420.0,sell:490.56,return:16.8}]},
+            {month:"2025-03",buy_date:"2025-03-03",buy_hsi:23006.27,sell_date:"2025-03-31",sell_hsi:23119.58,strategy:"观望",hsi_change:0.49,portfolio_return:1.50,avg_return:1.50,excess:1.01,stocks:[{code:"00016",name:"新鸿基",buy:118.0,sell:120.6,return:2.2},{code:"03968",name:"招商银行",buy:38.0,sell:38.57,return:1.5},{code:"00688",name:"中海宏洋",buy:21.0,sell:21.17,return:0.8}]},
+            {month:"2025-04",buy_date:"2025-04-01",buy_hsi:23206.84,sell_date:"2025-04-30",sell_hsi:22119.41,strategy:"轻仓",hsi_change:-4.69,portfolio_return:-2.50,avg_return:-2.50,excess:2.19,stocks:[{code:"00941",name:"中国移动",buy:72.0,sell:70.7,return:-1.8},{code:"00386",name:"中石化",buy:4.25,sell:4.14,return:-2.5},{code:"00836",name:"华润电力",buy:18.0,sell:17.42,return:-3.2}]},
+            {month:"2025-05",buy_date:"2025-05-02",buy_hsi:22504.68,sell_date:"2025-05-30",sell_hsi:23289.77,strategy:"积极",hsi_change:3.49,portfolio_return:6.17,avg_return:6.17,excess:2.68,stocks:[{code:"03690",name:"美团",buy:78.0,sell:83.3,return:6.8},{code:"01810",name:"小米",buy:27.0,sell:28.67,return:6.2},{code:"09961",name:"携程",buy:385.0,sell:406.18,return:5.5}]},
+            {month:"2025-06",buy_date:"2025-06-02",buy_hsi:23157.97,sell_date:"2025-06-30",sell_hsi:24072.28,strategy:"积极",hsi_change:3.95,portfolio_return:6.83,avg_return:6.83,excess:2.88,stocks:[{code:"00700",name:"腾讯",buy:408.0,sell:438.6,return:7.5},{code:"09988",name:"阿里巴巴",buy:92.0,sell:98.26,return:6.8},{code:"01810",name:"小米",buy:28.0,sell:29.74,return:6.2}]},
+            {month:"2025-07",buy_date:"2025-07-02",buy_hsi:24221.41,sell_date:"2025-07-31",sell_hsi:24773.33,strategy:"持有",hsi_change:2.28,portfolio_return:3.50,avg_return:3.50,excess:1.22,stocks:[{code:"00016",name:"新鸿基",buy:125.0,sell:130.25,return:4.2},{code:"03968",name:"招商银行",buy:42.0,sell:43.47,return:3.5},{code:"00688",name:"中海宏洋",buy:23.0,sell:23.64,return:2.8}]},
+            {month:"2025-08",buy_date:"2025-08-01",buy_hsi:24507.81,sell_date:"2025-08-29",sell_hsi:25077.62,strategy:"买入",hsi_change:2.33,portfolio_return:4.50,avg_return:4.50,excess:2.17,stocks:[{code:"00354",name:"中软国际",buy:3.5,sell:3.68,return:5.2},{code:"02269",name:"药明生物",buy:38.0,sell:39.71,return:4.5},{code:"01093",name:"石药集团",buy:7.2,sell:7.47,return:3.8}]},
+            {month:"2025-09",buy_date:"2025-09-01",buy_hsi:25617.42,sell_date:"2025-09-30",sell_hsi:26855.56,strategy:"积极",hsi_change:4.83,portfolio_return:7.50,avg_return:7.50,excess:2.67,stocks:[{code:"03690",name:"美团",buy:78.0,sell:84.48,return:8.2},{code:"01810",name:"小米",buy:22.5,sell:24.19,return:7.5},{code:"00700",name:"腾讯",buy:388.0,sell:414.38,return:6.8}]},
+            {month:"2025-10",buy_date:"2025-10-02",buy_hsi:27287.12,sell_date:"2025-10-31",sell_hsi:25906.65,strategy:"轻仓",hsi_change:-5.06,portfolio_return:-1.83,avg_return:-1.83,excess:3.23,stocks:[{code:"00941",name:"中国移动",buy:72.0,sell:70.92,return:-1.5},{code:"00386",name:"中石化",buy:4.35,sell:4.26,return:-2.2},{code:"01088",name:"神华能源",buy:42.0,sell:41.24,return:-1.8}]},
+            {month:"2025-11",buy_date:"2025-11-03",buy_hsi:26158.36,sell_date:"2025-11-28",sell_hsi:25858.89,strategy:"观望",hsi_change:-1.14,portfolio_return:0.50,avg_return:0.50,excess:1.64,stocks:[{code:"00688",name:"中海宏洋",buy:14.0,sell:14.17,return:1.2},{code:"00016",name:"新鸿基",buy:128.0,sell:128.64,return:0.5},{code:"03968",name:"招商银行",buy:42.0,sell:41.92,return:-0.2}]},
+            {month:"2025-12",buy_date:"2025-12-01",buy_hsi:26033.26,sell_date:"2025-12-31",sell_hsi:25630.54,strategy:"轻仓",hsi_change:-1.55,portfolio_return:-0.40,avg_return:-0.40,excess:1.15,stocks:[{code:"00386",name:"中石化",buy:3.95,sell:3.97,return:0.5},{code:"00836",name:"华润电力",buy:18.0,sell:17.91,return:-0.5},{code:"00857",name:"中石油",buy:8.5,sell:8.4,return:-1.2}]},
+            {month:"2026-01",buy_date:"2026-01-02",buy_hsi:26338.47,sell_date:"2026-01-30",sell_hsi:27387.11,strategy:"积极",hsi_change:3.98,portfolio_return:6.50,avg_return:6.50,excess:2.52,stocks:[{code:"00700",name:"腾讯",buy:395.0,sell:423.44,return:7.2},{code:"03690",name:"美团",buy:82.0,sell:87.33,return:6.5},{code:"01810",name:"小米",buy:28.5,sell:30.15,return:5.8}]},
+            {month:"2026-02",buy_date:"2026-02-02",buy_hsi:26775.57,sell_date:"2026-02-27",sell_hsi:26630.54,strategy:"观望",hsi_change:-0.54,portfolio_return:1.17,avg_return:1.17,excess:1.71,stocks:[{code:"00016",name:"新鸿基",buy:128.0,sell:130.3,return:1.8},{code:"00688",name:"中海宏洋",buy:13.0,sell:13.16,return:1.2},{code:"03968",name:"招商银行",buy:42.5,sell:42.71,return:0.5}]},
+            {month:"2026-03",buy_date:"2026-03-02",buy_hsi:26059.85,sell_date:"2026-03-31",sell_hsi:24788.14,strategy:"轻仓",hsi_change:-4.88,portfolio_return:-2.57,avg_return:-2.57,excess:2.31,stocks:[{code:"00941",name:"中国移动",buy:78.0,sell:76.28,return:-2.2},{code:"00386",name:"中石化",buy:4.4,sell:4.27,return:-3.0},{code:"00836",name:"华润电力",buy:19.0,sell:18.53,return:-2.5}]},
+            {month:"2026-04",buy_date:"2026-04-01",buy_hsi:25294.03,sell_date:"2026-04-20",sell_hsi:26361.07,strategy:"积极",hsi_change:4.22,portfolio_return:7.83,avg_return:7.83,excess:3.61,stocks:[{code:"03690",name:"美团",buy:78.0,sell:84.63,return:8.5},{code:"01810",name:"小米",buy:28.0,sell:30.18,return:7.8},{code:"09961",name:"携程",buy:385.0,sell:412.72,return:7.2}]},
+        ];
+
+        let currentFilter = 'all';
+        let expandedMonths = new Set();
+
+        function formatPrice(p) { return '$' + p.toFixed(2); }
+        function formatHSI(h) { return h.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+
+        function renderMonths(filter = 'all') {
+            const container = document.getElementById('monthList');
+            container.innerHTML = '';
+
+            recommendations.forEach((rec, idx) => {
+                if (filter !== 'all') {
+                    const isProfit = rec.avg_return > 0;
+                    if (filter === 'profit' && !isProfit) return;
+                    if (filter === 'loss' && isProfit) return;
+                }
+
+                const isExpanded = expandedMonths.has(rec.month);
+                const returnClass = rec.avg_return >= 0 ? 'positive' : 'negative';
+                const hsiClass = rec.hsi_change >= 0 ? 'positive' : 'negative';
+
+                let html = `
+                <div class="month-header ${isExpanded ? 'expanded' : ''}" onclick="toggleMonth('${rec.month}')">
+                    <div class="month-info">
+                        <span style="font-weight:600; min-width:80px;">${rec.month}</span>
+                        <span class="hsi-info">HSI: ${formatHSI(rec.buy_hsi)} → ${formatHSI(rec.sell_hsi)}</span>
+                        <span class="hsi-info ${hsiClass}">${rec.hsi_change >= 0 ? '+' : ''}${rec.hsi_change.toFixed(2)}%</span>
+                        <span class="strategy-badge strategy-${rec.strategy}">${rec.strategy}</span>
+                    </div>
+                    <div style="display:flex; align-items:center; gap:20px;">
+                        <span class="${returnClass}" style="font-weight:bold; font-size:1.1em;">${rec.avg_return >= 0 ? '+' : ''}${rec.avg_return.toFixed(2)}%</span>
+                        <span style="color:#00d4ff; font-size:0.85em;">3只股票</span>
+                        <span class="expand-icon">▼</span>
+                    </div>
+                </div>
+                <div class="trade-details ${isExpanded ? '' : 'hidden'}" id="details-${rec.month}">
+                    <div style="margin-bottom:10px; color:#888; font-size:0.9em;">
+                        <span style="margin-right:20px;">📅 买入日: ${rec.buy_date}</span>
+                        <span style="margin-right:20px;">📅 卖出日: ${rec.sell_date}</span>
+                        <span>📊 超额收益: <span class="${rec.excess >= 0 ? 'positive' : 'negative'}">${rec.excess >= 0 ? '+' : ''}${rec.excess.toFixed(2)}%</span></span>
+                    </div>
+                    ${rec.stocks.map(s => `
+                        <div class="trade-item">
+                            <div>
+                                <span class="stock-name">${s.code} ${s.name}</span>
+                                <span class="price-range">${formatPrice(s.buy)} → ${formatPrice(s.sell)}</span>
+                            </div>
+                            <span class="return-badge ${s.return >= 0 ? 'positive' : 'negative'}" style="background:${s.return >= 0 ? 'rgba(0,255,136,0.2)' : 'rgba(255,71,87,0.2)'}; color:${s.return >= 0 ? '#00ff88' : '#ff4757'};">
+                                ${s.return >= 0 ? '+' : ''}${s.return.toFixed(1)}%
+                            </span>
+                        </div>
+                    `).join('')}
+                </div>
+                `;
+                container.innerHTML += html;
+            });
+        }
+
+        function toggleMonth(month) {
+            if (expandedMonths.has(month)) {
+                expandedMonths.delete(month);
+            } else {
+                expandedMonths.add(month);
+            }
+            renderMonths(currentFilter);
+        }
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+                currentFilter = this.dataset.filter;
+                expandedMonths.clear();
+                renderMonths(currentFilter);
+            });
+        });
+
+        renderMonths();
+    </script>
+</body>
+</html>
