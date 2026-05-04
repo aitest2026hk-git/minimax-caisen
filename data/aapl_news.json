@@ -1,0 +1,159 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "AAPL",
+    "simple_news": [
+      {
+        "title": "Seoul, Taipei hit records as Asian stocks track Wall St tech rally",
+        "publisher": "AFP",
+        "publish_date": "2026-05-04T07:32:04Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/seoul-taipei-hit-records-asian-032149912.html",
+        "uuid": "16944e52-ef47-3dde-bcc7-bceab38ec45d",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/afp.com/33475af5dba7dc0b957960b075b842b6",
+        "tickers": [
+          "^GSPC",
+          "AAPL",
+          "GOOG",
+          "MSFT",
+          "005930.KS"
+        ]
+      },
+      {
+        "title": "Will Bitcoin Ever Be More Valuable Than Apple? You Might Be Surprised at What Prediction Markets Say.",
+        "publisher": "Motley Fool",
+        "publish_date": "2026-05-04T06:50:00Z",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-ever-more-valuable-apple-065000636.html",
+        "uuid": "6c963fbe-8c7f-35a9-a069-8a7af42cbec0",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/motleyfool.com/e57f9b86efe15dc63dd172abc98f839e",
+        "tickers": [
+          "BTC-USD",
+          "AAPL",
+          "POLA.PVT"
+        ]
+      },
+      {
+        "title": "Zacks Value Investor Highlights: Apple, Amazon and Starbucks",
+        "publisher": "Zacks",
+        "publish_date": "2026-05-04T05:44:00Z",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-value-investor-highlights-apple-054400533.html",
+        "uuid": "c006aeec-e9cd-32cf-b2ac-46df34bc56e9",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/zacks.com/0fe6ab239880650f75fb7142e2647c18",
+        "tickers": [
+          "AAPL",
+          "SBUX",
+          "AMZN"
+        ]
+      },
+      {
+        "title": "Dow Jones Futures: Trump Says U.S. To 'Guide' Ships Through Hormuz",
+        "publisher": "Investor's Business Daily",
+        "publish_date": "2026-05-04T04:27:18Z",
+        "link": "",
+        "uuid": "cfdf164e-e24a-366b-9d8b-b0274f05ba94",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/ibd.com/ea08b6ef1e192b36cdd29244c6e970ea",
+        "tickers": [
+          "^GSPC",
+          "AVGO",
+          "GLW",
+          "^DJI",
+          "VIK",
+          "AAPL",
+          "GOOG",
+          "LITE",
+          "^IXIC",
+          "ALB",
+          "ANET",
+          "AMD",
+          " RKLB",
+          "ALAB"
+        ]
+      },
+      {
+        "title": "This Under‑the‑Radar Grid Infrastructure Powerhouse Could Be a Generational Wealth Builder for Patient Investors",
+        "publisher": "Motley Fool",
+        "publish_date": "2026-05-04T00:04:00Z",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/under-radar-grid-infrastructure-powerhouse-000400232.html",
+        "uuid": "8eceed08-59c6-3d3e-bebf-c2832b52da4f",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/motleyfool.com/e5b63fe35d1da7c6208d7fb9413f5db0",
+        "tickers": [
+          "PWR",
+          "NVDA",
+          "INTC",
+          "AAPL",
+          "AMZN"
+        ]
+      },
+      {
+        "title": "Apple Is Changing The Rules Right Before Tim Cook Exits",
+        "publisher": "Benzinga",
+        "publish_date": "2026-05-03T22:01:19Z",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/apple-changing-rules-tim-cook-220119030.html",
+        "uuid": "1d2e1ce4-d525-3991-89b5-c3d27ea9151c",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/Benzinga/ea7f777d137bedd3527c0fac946d995e",
+        "tickers": [
+          "AAPL"
+        ]
+      },
+      {
+        "title": "$9 Trillion Is Pouring Into American Manufacturing — And It’s Just Getting Started",
+        "publisher": "GlobeNewswire",
+        "publish_date": "2026-05-03T22:00:00Z",
+        "link": "https://finance.yahoo.com/economy/policy/articles/9-trillion-pouring-american-manufacturing-220000435.html",
+        "uuid": "2e3fe684-4b78-39ab-9c1b-78da6ca3112f",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "NVDA",
+          "TSM",
+          "AAPL",
+          "LLY"
+        ]
+      },
+      {
+        "title": "Is Apple Inc. (AAPL) A Good Stock To Buy Now?",
+        "publisher": "Insider Monkey",
+        "publish_date": "2026-05-03T18:11:19Z",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/apple-inc-aapl-good-stock-181119634.html",
+        "uuid": "a0e7b719-d52c-348d-ae91-e8478b4570f1",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/insidermonkey.com/8a74fc4c3492be9ae0501af0c6db7b53",
+        "tickers": [
+          "AAPL"
+        ]
+      },
+      {
+        "title": "Is It Too Late To Consider Apple (AAPL) After Its Strong Share Price Run?",
+        "publisher": "Simply Wall St.",
+        "publish_date": "2026-05-03T18:05:13Z",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/too-consider-apple-aapl-strong-180513085.html",
+        "uuid": "417aa338-463f-37cb-866c-e21de0186734",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/69084628647944e382f8e555f97913e8",
+        "tickers": [
+          "AAPL"
+        ]
+      },
+      {
+        "title": "Should You Dump Bitcoin for Stocks After the S&P 500 Hit a New Record on Apple’s $100 Billion Buyback?",
+        "publisher": "24/7 Wall St.",
+        "publish_date": "2026-05-03T17:59:18Z",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/dump-bitcoin-stocks-p-500-175918038.html",
+        "uuid": "940c9846-4c41-3558-9a0f-f7e66e2b4926",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/24_7_wall_st__718/24b97a9562df9d452206b1bc9252b2b2",
+        "tickers": [
+          "^GSPC",
+          "AAPL",
+          "BTC-USD",
+          "IBIT"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "AAPL",
+    "market_cap": 4110619508736.0,
+    "pe_ratio": 33.92857,
+    "forward_pe": 29.304062,
+    "dividend_yield": 0.0039,
+    "beta": 1.065,
+    "fifty_two_week": {
+      "low": 193.25,
+      "high": 288.62
+    },
+    "moving_averages": {
+      "fifty_day": 261.2186,
+      "two_hundred_day": 255.1833
+    },
+    "volume": {
+      "current": 79915442,
+      "average": 44124766
+    }
+  }
+}

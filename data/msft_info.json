@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "MSFT",
+    "market_cap": 3076820566016.0,
+    "pe_ratio": 24.68385,
+    "forward_pe": 21.445812,
+    "dividend_yield": 0.0088,
+    "beta": 1.093,
+    "fifty_two_week": {
+      "low": 356.28,
+      "high": 555.45
+    },
+    "moving_averages": {
+      "fifty_day": 396.1104,
+      "two_hundred_day": 468.0026
+    },
+    "volume": {
+      "current": 31372361,
+      "average": 35745641
+    }
+  }
+}
