@@ -1,0 +1,163 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "^HSI",
+    "simple_news": [
+      {
+        "title": "Wall Street Signals, Oil Outlook Damp Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-05-05T10:48:58Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/wall-street-signals-oil-outlook-104858753.html",
+        "uuid": "d4c61dcf-39e7-37cd-91d3-338ac3e27bbe",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI"
+        ]
+      },
+      {
+        "title": "AI-Tech Rallies Lift Asian Stock Markets in Holiday Thinned Trading",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-05-04T10:30:17Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-tech-rallies-lift-asian-103017082.html",
+        "uuid": "04d085de-a85f-3926-a784-4f2a0436141e",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "005930.KS",
+          "^HSI",
+          "TSM"
+        ]
+      },
+      {
+        "title": "Earnings, Wall Street Cues Lift Asian Stock Markets in Thin Holiday Trading",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-05-01T10:33:00Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/earnings-wall-street-cues-lift-103300652.html",
+        "uuid": "8f92a822-ccf9-3dfe-baff-af796578fc1c",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "6770.T"
+        ]
+      },
+      {
+        "title": "Oil Outlook, Interest Rates Dent Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-30T10:42:42Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/oil-outlook-interest-rates-dent-104242105.html",
+        "uuid": "b173ffbc-c506-30bc-838a-76ce583287fc",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^HSI",
+          "^SSEC"
+        ]
+      },
+      {
+        "title": "Property, Tech Sectors Undergird Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-29T10:35:20Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/property-tech-sectors-undergird-asian-103520794.html",
+        "uuid": "18fb8676-a6ce-3b86-ab43-8d8f43eeea88",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "0288.HK"
+        ]
+      },
+      {
+        "title": "Profit-Taking, Persian Gulf Views Blunt Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-28T10:57:59Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/profit-taking-persian-gulf-views-105759766.html",
+        "uuid": "684c1be2-597b-3a9f-88fe-53df586cacd8",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "9984.T"
+        ]
+      },
+      {
+        "title": "Earnings Season, Tehran Proposal Lift Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-27T10:37:37Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/earnings-season-tehran-proposal-lift-103737209.html",
+        "uuid": "08bd55ea-8aa5-397c-bc56-ce45bc4e5faf",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "6954.T",
+          "4519.T",
+          "^HSI"
+        ]
+      },
+      {
+        "title": "Tech, Oil Views Roil Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-24T10:40:31Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-oil-views-roil-asian-104031628.html",
+        "uuid": "5cb99df1-9f8a-36a4-81f2-7b0297a731ab",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^HSI",
+          "^SSEC",
+          "CL=F",
+          "4062.T",
+          "4902.T",
+          "TSM"
+        ]
+      },
+      {
+        "title": "Rising Crude Prices Lower Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-23T10:33:29Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/rising-crude-prices-lower-asian-103329688.html",
+        "uuid": "5ee4f266-4412-315e-b032-639512ab7dae",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "CL=F",
+          "6526.T"
+        ]
+      },
+      {
+        "title": "Persian Gulf Outlook Roils Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-22T10:41:05Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/persian-gulf-outlook-roils-asian-104105857.html",
+        "uuid": "4c105a25-178b-300f-af1d-a38ad652077b",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^HSI",
+          "^SSEC",
+          "^N225",
+          "CL=F",
+          "9984.T"
+        ]
+      }
+    ]
+  }
+}

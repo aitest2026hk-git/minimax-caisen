@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "0005.HK",
+    "market_cap": 2368167477248.0,
+    "pe_ratio": 14.567512,
+    "forward_pe": 9.6956415,
+    "dividend_yield": 0.0431,
+    "beta": 0.574,
+    "fifty_two_week": {
+      "low": 86.2,
+      "high": 148.0
+    },
+    "moving_averages": {
+      "fifty_day": 134.256,
+      "two_hundred_day": 118.438
+    },
+    "volume": {
+      "current": 9034953,
+      "average": 18789412
+    }
+  }
+}
