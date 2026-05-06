@@ -1,0 +1,244 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "^HSI",
+    "simple_news": [
+      {
+        "title": "Earnings, Wall Street Cues Lift Asian Stock Markets in Thin Holiday Trading",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-05-01T10:33:00Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/earnings-wall-street-cues-lift-103300652.html",
+        "uuid": "8f92a822-ccf9-3dfe-baff-af796578fc1c",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "6770.T"
+        ]
+      },
+      {
+        "title": "Oil Outlook, Interest Rates Dent Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-30T10:42:42Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/oil-outlook-interest-rates-dent-104242105.html",
+        "uuid": "b173ffbc-c506-30bc-838a-76ce583287fc",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^HSI",
+          "^SSEC"
+        ]
+      },
+      {
+        "title": "Property, Tech Sectors Undergird Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-29T10:35:20Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/property-tech-sectors-undergird-asian-103520794.html",
+        "uuid": "18fb8676-a6ce-3b86-ab43-8d8f43eeea88",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "0288.HK"
+        ]
+      },
+      {
+        "title": "Profit-Taking, Persian Gulf Views Blunt Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-28T10:57:59Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/profit-taking-persian-gulf-views-105759766.html",
+        "uuid": "684c1be2-597b-3a9f-88fe-53df586cacd8",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "9984.T"
+        ]
+      },
+      {
+        "title": "Earnings Season, Tehran Proposal Lift Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-27T10:37:37Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/earnings-season-tehran-proposal-lift-103737209.html",
+        "uuid": "08bd55ea-8aa5-397c-bc56-ce45bc4e5faf",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "6954.T",
+          "4519.T",
+          "^HSI"
+        ]
+      },
+      {
+        "title": "Tech, Oil Views Roil Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-24T10:40:31Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-oil-views-roil-asian-104031628.html",
+        "uuid": "5cb99df1-9f8a-36a4-81f2-7b0297a731ab",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^HSI",
+          "^SSEC",
+          "CL=F",
+          "4062.T",
+          "4902.T",
+          "TSM"
+        ]
+      },
+      {
+        "title": "Rising Crude Prices Lower Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-23T10:33:29Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/rising-crude-prices-lower-asian-103329688.html",
+        "uuid": "5ee4f266-4412-315e-b032-639512ab7dae",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "CL=F",
+          "6526.T"
+        ]
+      },
+      {
+        "title": "Persian Gulf Outlook Roils Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-22T10:41:05Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/persian-gulf-outlook-roils-asian-104105857.html",
+        "uuid": "4c105a25-178b-300f-af1d-a38ad652077b",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^HSI",
+          "^SSEC",
+          "^N225",
+          "CL=F",
+          "9984.T"
+        ]
+      },
+      {
+        "title": "Easing Crude Oil Prices Lift Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-21T10:33:20Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/easing-crude-oil-prices-lift-103320080.html",
+        "uuid": "e9d7a72c-f40f-3e57-b4ae-b275082abdec",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "CL=F",
+          "^SSEC",
+          "^N225",
+          "4062.T",
+          "^HSI"
+        ]
+      },
+      {
+        "title": "Geopolitics, Beijing Regulatory Changes Lift Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-20T10:40:17Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/geopolitics-beijing-regulatory-changes-lift-104017409.html",
+        "uuid": "ea36e368-0b7d-3054-9393-c1c218edb6d8",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^SSEC",
+          "^N225",
+          "6723.T",
+          "4506.T",
+          "^HSI"
+        ]
+      },
+      {
+        "title": "Profit-Taking, Geopolitics Dent Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-17T10:37:28Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/profit-taking-geopolitics-dent-asian-103728039.html",
+        "uuid": "7003bdff-8cbd-388f-87b7-19084dca3dd6",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^SSEC",
+          "^N225",
+          "3436.T",
+          "^HSI",
+          "CL=F"
+        ]
+      },
+      {
+        "title": "Tesla Supplier CATL’s Stock Jumps After Earnings. How It’s Defying Weak EV Sales.",
+        "publisher": "Barrons.com",
+        "publish_date": "2026-04-16T12:10:00Z",
+        "link": "",
+        "uuid": "7067791b-6227-311a-aa16-91c1e4ad549f",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/Barrons.com/0acee7aa52ba1c884e5546197fe38244",
+        "tickers": [
+          "300750.SZ",
+          "^HSI",
+          "300750",
+          "TSLA"
+        ]
+      },
+      {
+        "title": "Persian Gulf, China Economic Outlooks Lift Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-16T10:36:46Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/persian-gulf-china-economic-outlooks-103646440.html",
+        "uuid": "556d8b1e-406d-3408-aff3-42b173a552df",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "6762.T",
+          "6301.T",
+          "^HSI"
+        ]
+      },
+      {
+        "title": "New Region Launches \"New Region China Fund\": Leveraging 50 Years of Hong Kong Heritage to Seize Greater China Opportunities for Professional Investors",
+        "publisher": "PR Newswire",
+        "publish_date": "2026-04-16T10:31:00Z",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/region-launches-region-china-fund-103100773.html",
+        "uuid": "11b084a6-7886-3c67-a278-fe8b0cc8df98",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/prnewswire.com/667eb4a4262eebedcf4fa166f2f47f84",
+        "tickers": [
+          "^HSI"
+        ]
+      },
+      {
+        "title": "Exploring Three Undiscovered Gems in Asia with Promising Potential",
+        "publisher": "Simply Wall St.",
+        "publish_date": "2026-04-15T22:33:34Z",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/exploring-three-undiscovered-gems-asia-223334109.html",
+        "uuid": "bf90a674-e0a8-3eb0-9d71-f55c79aa8e54",
+        "content_type": "STORY",
+        "thumbnail": "https://media.zenfs.com/en/simply_wall_st__316/c9021a6b56b6d46879d8b105f9ba3ef8",
+        "tickers": [
+          "603890",
+          "3673",
+          "603293",
+          "8271.TW",
+          "^HSI",
+          "6192.TW",
+          "300493.SZ",
+          "TSC-R.BK",
+          "SUC-R.BK"
+        ]
+      }
+    ]
+  }
+}

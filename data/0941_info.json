@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "0941.HK",
+    "market_cap": 1818147028992.0,
+    "pe_ratio": 11.63435,
+    "forward_pe": 10.993162,
+    "dividend_yield": 0.0596,
+    "beta": 0.234,
+    "fifty_two_week": {
+      "low": 75.85,
+      "high": 90.6
+    },
+    "moving_averages": {
+      "fifty_day": 80.258,
+      "two_hundred_day": 83.5995
+    },
+    "volume": {
+      "current": 7590525,
+      "average": 20973133
+    }
+  }
+}

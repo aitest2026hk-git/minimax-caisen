@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "1299.HK",
+    "market_cap": 897545535488.0,
+    "pe_ratio": 18.60691,
+    "forward_pe": 12.886158,
+    "dividend_yield": 0.0227,
+    "beta": 0.641,
+    "fifty_two_week": {
+      "low": 59.85,
+      "high": 92.15
+    },
+    "moving_averages": {
+      "fifty_day": 84.712,
+      "two_hundred_day": 79.70775
+    },
+    "volume": {
+      "current": 14853220,
+      "average": 29396928
+    }
+  }
+}

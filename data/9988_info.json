@@ -1,0 +1,23 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "9988.HK",
+    "market_cap": 2533395529728.0,
+    "pe_ratio": 23.826715,
+    "forward_pe": 17.258856,
+    "dividend_yield": 0.0082,
+    "beta": 0.494,
+    "fifty_two_week": {
+      "low": 101.8,
+      "high": 186.2
+    },
+    "moving_averages": {
+      "fifty_day": 130.368,
+      "two_hundred_day": 145.6645
+    },
+    "volume": {
+      "current": 58848214,
+      "average": 83779884
+    }
+  }
+}
