@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "data": {
+    "symbol": "^HSI",
+    "simple_news": [
+      {
+        "title": "Falling Oil Prices, Middle East Views Lift Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-05-06T10:36:35Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/falling-oil-prices-middle-east-103635431.html",
+        "uuid": "1cd009f0-f5ed-3a40-bf8a-28a5adf618f8",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "CL=F",
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "005930.KS"
+        ]
+      },
+      {
+        "title": "Wall Street Signals, Oil Outlook Damp Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-05-05T10:48:58Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/wall-street-signals-oil-outlook-104858753.html",
+        "uuid": "d4c61dcf-39e7-37cd-91d3-338ac3e27bbe",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI"
+        ]
+      },
+      {
+        "title": "AI-Tech Rallies Lift Asian Stock Markets in Holiday Thinned Trading",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-05-04T10:30:17Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/ai-tech-rallies-lift-asian-103017082.html",
+        "uuid": "04d085de-a85f-3926-a784-4f2a0436141e",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "005930.KS",
+          "^HSI",
+          "TSM"
+        ]
+      },
+      {
+        "title": "Earnings, Wall Street Cues Lift Asian Stock Markets in Thin Holiday Trading",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-05-01T10:33:00Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/earnings-wall-street-cues-lift-103300652.html",
+        "uuid": "8f92a822-ccf9-3dfe-baff-af796578fc1c",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^SSEC",
+          "^HSI",
+          "6770.T"
+        ]
+      },
+      {
+        "title": "Oil Outlook, Interest Rates Dent Asian Stock Markets",
+        "publisher": "MT Newswires",
+        "publish_date": "2026-04-30T10:42:42Z",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/oil-outlook-interest-rates-dent-104242105.html",
+        "uuid": "b173ffbc-c506-30bc-838a-76ce583287fc",
+        "content_type": "STORY",
+        "thumbnail": "",
+        "tickers": [
+          "^N225",
+          "^HSI",
+          "^SSEC"
+        ]
+      }
+    ]
+  }
+}
