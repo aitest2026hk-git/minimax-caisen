@@ -1,0 +1,3436 @@
+[
+  {
+    "month": "2018-01",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 374.2737121582031,
+    "open_date": "2018-01-01",
+    "return_pct": 14.187194094421644,
+    "cumulative": 109.75150834316206
+  },
+  {
+    "month": "2018-01",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 427.3726501464844,
+    "return_pct": 14.187194094421644,
+    "cumulative": 109.75150834316206
+  },
+  {
+    "month": "2018-01",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 79.94999694824219,
+    "open_date": "2018-01-01",
+    "return_pct": 5.315822591902478,
+    "cumulative": 109.75150834316206
+  },
+  {
+    "month": "2018-01",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 84.19999694824219,
+    "return_pct": 5.315822591902478,
+    "cumulative": 109.75150834316206
+  },
+  {
+    "month": "2018-02",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 66.69999694824219,
+    "open_date": "2018-02-01",
+    "return_pct": -1.7241288592213073,
+    "cumulative": 105.19080899471825
+  },
+  {
+    "month": "2018-02",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 65.55000305175781,
+    "return_pct": -1.7241288592213073,
+    "cumulative": 105.19080899471825
+  },
+  {
+    "month": "2018-02",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 83.5,
+    "open_date": "2018-02-01",
+    "return_pct": -6.58682634730539,
+    "cumulative": 105.19080899471825
+  },
+  {
+    "month": "2018-02",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 78.0,
+    "return_pct": -6.58682634730539,
+    "cumulative": 105.19080899471825
+  },
+  {
+    "month": "2018-03",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 64.3499984741211,
+    "open_date": "2018-03-01",
+    "return_pct": 3.185708003679656,
+    "cumulative": 106.10983356384237
+  },
+  {
+    "month": "2018-03",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 66.4000015258789,
+    "return_pct": 3.185708003679656,
+    "cumulative": 106.10983356384237
+  },
+  {
+    "month": "2018-03",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 73.0,
+    "open_date": "2018-03-01",
+    "return_pct": -1.4383603448737157,
+    "cumulative": 106.10983356384237
+  },
+  {
+    "month": "2018-03",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 71.94999694824219,
+    "return_pct": -1.4383603448737157,
+    "cumulative": 106.10983356384237
+  },
+  {
+    "month": "2018-04",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 66.4000015258789,
+    "open_date": "2018-04-01",
+    "return_pct": 6.4758965716098515,
+    "cumulative": 112.91531708679695
+  },
+  {
+    "month": "2018-04",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 70.69999694824219,
+    "return_pct": 6.4758965716098515,
+    "cumulative": 112.91531708679695
+  },
+  {
+    "month": "2018-04",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 74.0,
+    "open_date": "2018-04-01",
+    "return_pct": 6.3513472273543075,
+    "cumulative": 112.91531708679695
+  },
+  {
+    "month": "2018-04",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 78.69999694824219,
+    "return_pct": 6.3513472273543075,
+    "cumulative": 112.91531708679695
+  },
+  {
+    "month": "2018-05",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 360.44586181640625,
+    "open_date": "2018-05-01",
+    "return_pct": 2.0971900137921224,
+    "cumulative": 115.13746213662746
+  },
+  {
+    "month": "2018-05",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 368.0050964355469,
+    "return_pct": 2.0971900137921224,
+    "cumulative": 115.13746213662746
+  },
+  {
+    "month": "2018-05",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 70.69999694824219,
+    "open_date": "2018-05-01",
+    "return_pct": 1.8387596999608278,
+    "cumulative": 115.13746213662746
+  },
+  {
+    "month": "2018-05",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 72.0,
+    "return_pct": 1.8387596999608278,
+    "cumulative": 115.13746213662746
+  },
+  {
+    "month": "2018-06",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 70.25,
+    "open_date": "2018-06-01",
+    "return_pct": -0.782922493605427,
+    "cumulative": 113.56862421662663
+  },
+  {
+    "month": "2018-06",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 69.69999694824219,
+    "return_pct": -0.782922493605427,
+    "cumulative": 113.56862421662663
+  },
+  {
+    "month": "2018-06",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 370.2175598144531,
+    "open_date": "2018-06-01",
+    "return_pct": -1.9422338384651456,
+    "cumulative": 113.56862421662663
+  },
+  {
+    "month": "2018-06",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 363.0270690917969,
+    "return_pct": -1.9422338384651456,
+    "cumulative": 113.56862421662663
+  },
+  {
+    "month": "2018-07",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 69.69999694824219,
+    "open_date": "2018-07-01",
+    "return_pct": 1.5782010784483498,
+    "cumulative": 115.23632083843735
+  },
+  {
+    "month": "2018-07",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 70.80000305175781,
+    "return_pct": 1.5782010784483498,
+    "cumulative": 115.23632083843735
+  },
+  {
+    "month": "2018-07",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 73.5999984741211,
+    "open_date": "2018-07-01",
+    "return_pct": 1.3586956803424604,
+    "cumulative": 115.23632083843735
+  },
+  {
+    "month": "2018-07",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 74.5999984741211,
+    "return_pct": 1.3586956803424604,
+    "cumulative": 115.23632083843735
+  },
+  {
+    "month": "2018-08",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 71.19999694824219,
+    "open_date": "2018-08-01",
+    "return_pct": 3.6516941221298955,
+    "cumulative": 116.05070892063398
+  },
+  {
+    "month": "2018-08",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 73.80000305175781,
+    "return_pct": 3.6516941221298955,
+    "cumulative": 116.05070892063398
+  },
+  {
+    "month": "2018-08",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 69.25,
+    "open_date": "2018-08-01",
+    "return_pct": -2.238271554884928,
+    "cumulative": 116.05070892063398
+  },
+  {
+    "month": "2018-08",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 67.69999694824219,
+    "return_pct": -2.238271554884928,
+    "cumulative": 116.05070892063398
+  },
+  {
+    "month": "2018-09",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 73.75,
+    "open_date": "2018-09-01",
+    "return_pct": 4.610171560513772,
+    "cumulative": 120.17216107254211
+  },
+  {
+    "month": "2018-09",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 77.1500015258789,
+    "return_pct": 4.610171560513772,
+    "cumulative": 120.17216107254211
+  },
+  {
+    "month": "2018-09",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 68.19999694824219,
+    "open_date": "2018-09-01",
+    "return_pct": 2.492675445318382,
+    "cumulative": 120.17216107254211
+  },
+  {
+    "month": "2018-09",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 69.9000015258789,
+    "return_pct": 2.492675445318382,
+    "cumulative": 120.17216107254211
+  },
+  {
+    "month": "2018-10",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 77.1500015258789,
+    "open_date": "2018-10-01",
+    "return_pct": -4.990276601394058,
+    "cumulative": 113.00588263055359
+  },
+  {
+    "month": "2018-10",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 73.30000305175781,
+    "return_pct": -4.990276601394058,
+    "cumulative": 113.00588263055359
+  },
+  {
+    "month": "2018-10",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 69.19999694824219,
+    "open_date": "2018-10-01",
+    "return_pct": -6.9364098757886,
+    "cumulative": 113.00588263055359
+  },
+  {
+    "month": "2018-10",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 64.4000015258789,
+    "return_pct": -6.9364098757886,
+    "cumulative": 113.00588263055359
+  },
+  {
+    "month": "2018-11",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 253.51052856445312,
+    "open_date": "2018-11-01",
+    "return_pct": 13.454539063465862,
+    "cumulative": 123.73676677966819
+  },
+  {
+    "month": "2018-11",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 287.61920166015625,
+    "return_pct": 13.454539063465862,
+    "cumulative": 123.73676677966819
+  },
+  {
+    "month": "2018-11",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 60.5,
+    "open_date": "2018-11-01",
+    "return_pct": 5.537187560530733,
+    "cumulative": 123.73676677966819
+  },
+  {
+    "month": "2018-11",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 63.849998474121094,
+    "return_pct": 5.537187560530733,
+    "cumulative": 123.73676677966819
+  },
+  {
+    "month": "2018-12",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 65.0,
+    "open_date": "2018-12-01",
+    "return_pct": 0.0,
+    "cumulative": 121.2541489187556
+  },
+  {
+    "month": "2018-12",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 65.0,
+    "return_pct": 0.0,
+    "cumulative": 121.2541489187556
+  },
+  {
+    "month": "2018-12",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 78.5,
+    "open_date": "2018-12-01",
+    "return_pct": -4.01274079729797,
+    "cumulative": 121.2541489187556
+  },
+  {
+    "month": "2018-12",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 75.3499984741211,
+    "return_pct": -4.01274079729797,
+    "cumulative": 121.2541489187556
+  },
+  {
+    "month": "2019-01",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 289.4629211425781,
+    "open_date": "2019-01-01",
+    "return_pct": 10.191087704627067,
+    "cumulative": 133.0247238860789
+  },
+  {
+    "month": "2019-01",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 318.96234130859375,
+    "return_pct": 10.191087704627067,
+    "cumulative": 133.0247238860789
+  },
+  {
+    "month": "2019-01",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 75.3499984741211,
+    "open_date": "2019-01-01",
+    "return_pct": 9.22362935418465,
+    "cumulative": 133.0247238860789
+  },
+  {
+    "month": "2019-01",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 82.30000305175781,
+    "return_pct": 9.22362935418465,
+    "cumulative": 133.0247238860789
+  },
+  {
+    "month": "2019-02",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 71.19999694824219,
+    "open_date": "2019-02-01",
+    "return_pct": 10.252813714394462,
+    "cumulative": 138.73557187921318
+  },
+  {
+    "month": "2019-02",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 78.5,
+    "return_pct": 10.252813714394462,
+    "cumulative": 138.73557187921318
+  },
+  {
+    "month": "2019-02",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 84.0,
+    "open_date": "2019-02-01",
+    "return_pct": -1.666668483189174,
+    "cumulative": 138.73557187921318
+  },
+  {
+    "month": "2019-02",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 82.5999984741211,
+    "return_pct": -1.666668483189174,
+    "cumulative": 138.73557187921318
+  },
+  {
+    "month": "2019-03",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 311.03436279296875,
+    "open_date": "2019-03-01",
+    "return_pct": 6.994670512307037,
+    "cumulative": 143.5876199473711
+  },
+  {
+    "month": "2019-03",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 332.7901916503906,
+    "return_pct": 6.994670512307037,
+    "cumulative": 143.5876199473711
+  },
+  {
+    "month": "2019-03",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 63.900001525878906,
+    "open_date": "2019-03-01",
+    "return_pct": 0.0,
+    "cumulative": 143.5876199473711
+  },
+  {
+    "month": "2019-03",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 63.900001525878906,
+    "return_pct": 0.0,
+    "cumulative": 143.5876199473711
+  },
+  {
+    "month": "2019-04",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 64.1500015258789,
+    "open_date": "2019-04-01",
+    "return_pct": 5.53389764290367,
+    "cumulative": 151.50361257653935
+  },
+  {
+    "month": "2019-04",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 67.69999694824219,
+    "return_pct": 5.53389764290367,
+    "cumulative": 151.50361257653935
+  },
+  {
+    "month": "2019-04",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 339.0588073730469,
+    "open_date": "2019-04-01",
+    "return_pct": 5.492112304290468,
+    "cumulative": 151.50361257653935
+  },
+  {
+    "month": "2019-04",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 357.6802978515625,
+    "return_pct": 5.492112304290468,
+    "cumulative": 151.50361257653935
+  },
+  {
+    "month": "2019-05",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 67.69999694824219,
+    "open_date": "2019-05-01",
+    "return_pct": -5.391424019228329,
+    "cumulative": 141.4503301205995
+  },
+  {
+    "month": "2019-05",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 64.05000305175781,
+    "return_pct": -5.391424019228329,
+    "cumulative": 141.4503301205995
+  },
+  {
+    "month": "2019-05",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 79.94999694824219,
+    "open_date": "2019-05-01",
+    "return_pct": -7.8799195282543355,
+    "cumulative": 141.4503301205995
+  },
+  {
+    "month": "2019-05",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 73.6500015258789,
+    "return_pct": -7.8799195282543355,
+    "cumulative": 141.4503301205995
+  },
+  {
+    "month": "2019-06",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 73.5,
+    "open_date": "2019-06-01",
+    "return_pct": 14.625850340136054,
+    "cumulative": 156.68391228055722
+  },
+  {
+    "month": "2019-06",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 84.25,
+    "return_pct": 14.625850340136054,
+    "cumulative": 156.68391228055722
+  },
+  {
+    "month": "2019-06",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 304.02825927734375,
+    "open_date": "2019-06-01",
+    "return_pct": 6.913275297774693,
+    "cumulative": 156.68391228055722
+  },
+  {
+    "month": "2019-06",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 325.04656982421875,
+    "return_pct": 6.913275297774693,
+    "cumulative": 156.68391228055722
+  },
+  {
+    "month": "2019-07",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 325.04656982421875,
+    "open_date": "2019-07-01",
+    "return_pct": 4.424283404402502,
+    "cumulative": 158.3969548263206
+  },
+  {
+    "month": "2019-07",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 339.42755126953125,
+    "return_pct": 4.424283404402502,
+    "cumulative": 158.3969548263206
+  },
+  {
+    "month": "2019-07",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 64.80000305175781,
+    "open_date": "2019-07-01",
+    "return_pct": -2.2376612798591293,
+    "cumulative": 158.3969548263206
+  },
+  {
+    "month": "2019-07",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 63.349998474121094,
+    "return_pct": -2.2376612798591293,
+    "cumulative": 158.3969548263206
+  },
+  {
+    "month": "2019-08",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 67.4000015258789,
+    "open_date": "2019-08-01",
+    "return_pct": -3.6350215462473168,
+    "cumulative": 152.56813275859847
+  },
+  {
+    "month": "2019-08",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 64.94999694824219,
+    "return_pct": -3.6350215462473168,
+    "cumulative": 152.56813275859847
+  },
+  {
+    "month": "2019-08",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 79.19999694824219,
+    "open_date": "2019-08-01",
+    "return_pct": -3.7247437650408415,
+    "cumulative": 152.56813275859847
+  },
+  {
+    "month": "2019-08",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 76.25,
+    "return_pct": -3.7247437650408415,
+    "cumulative": 152.56813275859847
+  },
+  {
+    "month": "2019-09",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 56.150001525878906,
+    "open_date": "2019-09-01",
+    "return_pct": 7.569011370447109,
+    "cumulative": 158.94750980190855
+  },
+  {
+    "month": "2019-09",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 60.400001525878906,
+    "return_pct": 7.569011370447109,
+    "cumulative": 158.94750980190855
+  },
+  {
+    "month": "2019-09",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 302.00018310546875,
+    "open_date": "2019-09-01",
+    "return_pct": 0.7936485480614175,
+    "cumulative": 158.94750980190855
+  },
+  {
+    "month": "2019-09",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 304.3970031738281,
+    "return_pct": 0.7936485480614175,
+    "cumulative": 158.94750980190855
+  },
+  {
+    "month": "2019-10",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 74.05000305175781,
+    "open_date": "2019-10-01",
+    "return_pct": 5.941922640312339,
+    "cumulative": 162.48556528000418
+  },
+  {
+    "month": "2019-10",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 78.44999694824219,
+    "return_pct": 5.941922640312339,
+    "cumulative": 162.48556528000418
+  },
+  {
+    "month": "2019-10",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 60.400001525878906,
+    "open_date": "2019-10-01",
+    "return_pct": -1.4900687138116921,
+    "cumulative": 162.48556528000418
+  },
+  {
+    "month": "2019-10",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 59.5,
+    "return_pct": -1.4900687138116921,
+    "cumulative": 162.48556528000418
+  },
+  {
+    "month": "2019-11",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 187.0,
+    "open_date": "2019-11-01",
+    "return_pct": 6.096253420579879,
+    "cumulative": 170.53958715494898
+  },
+  {
+    "month": "2019-11",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 198.39999389648438,
+    "return_pct": 6.096253420579879,
+    "cumulative": 170.53958715494898
+  },
+  {
+    "month": "2019-11",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 294.6253356933594,
+    "open_date": "2019-11-01",
+    "return_pct": 3.8172694958289495,
+    "cumulative": 170.53958715494898
+  },
+  {
+    "month": "2019-11",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 305.8719787597656,
+    "return_pct": 3.8172694958289495,
+    "cumulative": 170.53958715494898
+  },
+  {
+    "month": "2019-12",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 308.8218994140625,
+    "open_date": "2019-12-01",
+    "return_pct": 12.119402229917833,
+    "cumulative": 189.07965613588448
+  },
+  {
+    "month": "2019-12",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 346.249267578125,
+    "return_pct": 12.119402229917833,
+    "cumulative": 189.07965613588448
+  },
+  {
+    "month": "2019-12",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 59.75,
+    "open_date": "2019-12-01",
+    "return_pct": 9.623430962343097,
+    "cumulative": 189.07965613588448
+  },
+  {
+    "month": "2019-12",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 65.5,
+    "return_pct": 9.623430962343097,
+    "cumulative": 189.07965613588448
+  },
+  {
+    "month": "2020-01",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 346.249267578125,
+    "open_date": "2020-01-01",
+    "return_pct": -0.6922238666739057,
+    "cumulative": 186.54886147789054
+  },
+  {
+    "month": "2020-01",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 343.8524475097656,
+    "return_pct": -0.6922238666739057,
+    "cumulative": 186.54886147789054
+  },
+  {
+    "month": "2020-01",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 65.5,
+    "open_date": "2020-01-01",
+    "return_pct": -1.9847374835997138,
+    "cumulative": 186.54886147789054
+  },
+  {
+    "month": "2020-01",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 64.19999694824219,
+    "return_pct": -1.9847374835997138,
+    "cumulative": 186.54886147789054
+  },
+  {
+    "month": "2020-02",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 348.46173095703125,
+    "open_date": "2020-02-01",
+    "return_pct": 2.11640095796309,
+    "cumulative": 187.96661509787108
+  },
+  {
+    "month": "2020-02",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 355.8365783691406,
+    "return_pct": 2.11640095796309,
+    "cumulative": 187.96661509787108
+  },
+  {
+    "month": "2020-02",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 201.1999969482422,
+    "open_date": "2020-02-01",
+    "return_pct": -0.5964199634410936,
+    "cumulative": 187.96661509787108
+  },
+  {
+    "month": "2020-02",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 200.0,
+    "return_pct": -0.5964199634410936,
+    "cumulative": 187.96661509787108
+  },
+  {
+    "month": "2020-03",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 354.5459899902344,
+    "open_date": "2020-03-01",
+    "return_pct": -1.1440498484949297,
+    "cumulative": 182.16901020336422
+  },
+  {
+    "month": "2020-03",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 350.48980712890625,
+    "return_pct": -1.1440498484949297,
+    "cumulative": 182.16901020336422
+  },
+  {
+    "month": "2020-03",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 60.70000076293945,
+    "open_date": "2020-03-01",
+    "return_pct": -5.024710376812272,
+    "cumulative": 182.16901020336422
+  },
+  {
+    "month": "2020-03",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 57.650001525878906,
+    "return_pct": -5.024710376812272,
+    "cumulative": 182.16901020336422
+  },
+  {
+    "month": "2020-04",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 57.099998474121094,
+    "open_date": "2020-04-01",
+    "return_pct": 9.369531404178744,
+    "cumulative": 198.63391757436142
+  },
+  {
+    "month": "2020-04",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 62.45000076293945,
+    "return_pct": 9.369531404178744,
+    "cumulative": 198.63391757436142
+  },
+  {
+    "month": "2020-04",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 353.6241455078125,
+    "open_date": "2020-04-01",
+    "return_pct": 8.706987047139188,
+    "cumulative": 198.63391757436142
+  },
+  {
+    "month": "2020-04",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 384.4141540527344,
+    "return_pct": 8.706987047139188,
+    "cumulative": 198.63391757436142
+  },
+  {
+    "month": "2020-05",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 197.0,
+    "open_date": "2020-05-01",
+    "return_pct": -1.370556826518877,
+    "cumulative": 195.70079751616117
+  },
+  {
+    "month": "2020-05",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 194.3000030517578,
+    "return_pct": -1.370556826518877,
+    "cumulative": 195.70079751616117
+  },
+  {
+    "month": "2020-05",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 384.4141540527344,
+    "open_date": "2020-05-01",
+    "return_pct": -1.5827354349622826,
+    "cumulative": 195.70079751616117
+  },
+  {
+    "month": "2020-05",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 378.32989501953125,
+    "return_pct": -1.5827354349622826,
+    "cumulative": 195.70079751616117
+  },
+  {
+    "month": "2020-06",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 386.6265869140625,
+    "open_date": "2020-06-01",
+    "return_pct": 18.88412484667274,
+    "cumulative": 225.16834605059972
+  },
+  {
+    "month": "2020-06",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 459.63763427734375,
+    "return_pct": 18.88412484667274,
+    "cumulative": 225.16834605059972
+  },
+  {
+    "month": "2020-06",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 65.0,
+    "open_date": "2020-06-01",
+    "return_pct": 11.23077392578125,
+    "cumulative": 225.16834605059972
+  },
+  {
+    "month": "2020-06",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 72.30000305175781,
+    "return_pct": 11.23077392578125,
+    "cumulative": 225.16834605059972
+  },
+  {
+    "month": "2020-07",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 209.60000610351562,
+    "open_date": "2020-07-01",
+    "return_pct": 17.366408796051005,
+    "cumulative": 252.71350933806903
+  },
+  {
+    "month": "2020-07",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 246.0,
+    "return_pct": 17.366408796051005,
+    "cumulative": 252.71350933806903
+  },
+  {
+    "month": "2020-07",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 459.63763427734375,
+    "open_date": "2020-07-01",
+    "return_pct": 7.0998750050294115,
+    "cumulative": 252.71350933806903
+  },
+  {
+    "month": "2020-07",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 492.2713317871094,
+    "return_pct": 7.0998750050294115,
+    "cumulative": 252.71350933806903
+  },
+  {
+    "month": "2020-08",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 244.8000030517578,
+    "open_date": "2020-08-01",
+    "return_pct": 15.522869390314769,
+    "cumulative": 289.30100732460096
+  },
+  {
+    "month": "2020-08",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 282.79998779296875,
+    "return_pct": 15.522869390314769,
+    "cumulative": 289.30100732460096
+  },
+  {
+    "month": "2020-08",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 70.3499984741211,
+    "open_date": "2020-08-01",
+    "return_pct": 13.432842619197768,
+    "cumulative": 289.30100732460096
+  },
+  {
+    "month": "2020-08",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 79.80000305175781,
+    "return_pct": 13.432842619197768,
+    "cumulative": 289.30100732460096
+  },
+  {
+    "month": "2020-09",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 279.0,
+    "open_date": "2020-09-01",
+    "return_pct": -1.2186358051915323,
+    "cumulative": 280.5411984999046
+  },
+  {
+    "month": "2020-09",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 275.6000061035156,
+    "return_pct": -1.2186358051915323,
+    "cumulative": 280.5411984999046
+  },
+  {
+    "month": "2020-09",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 495.4978332519531,
+    "open_date": "2020-09-01",
+    "return_pct": -4.837208179387235,
+    "cumulative": 280.5411984999046
+  },
+  {
+    "month": "2020-09",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 471.5295715332031,
+    "return_pct": -4.837208179387235,
+    "cumulative": 280.5411984999046
+  },
+  {
+    "month": "2020-10",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 471.5295715332031,
+    "open_date": "2020-10-01",
+    "return_pct": 15.542517704748295,
+    "cumulative": 313.169032213378
+  },
+  {
+    "month": "2020-10",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 544.817138671875,
+    "return_pct": 15.542517704748295,
+    "cumulative": 313.169032213378
+  },
+  {
+    "month": "2020-10",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 29.799999237060547,
+    "open_date": "2020-10-01",
+    "return_pct": 7.718118442768851,
+    "cumulative": 313.169032213378
+  },
+  {
+    "month": "2020-10",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 32.099998474121094,
+    "return_pct": 7.718118442768851,
+    "cumulative": 313.169032213378
+  },
+  {
+    "month": "2020-11",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 32.150001525878906,
+    "open_date": "2020-11-01",
+    "return_pct": 29.082420001115338,
+    "cumulative": 381.15206818912645
+  },
+  {
+    "month": "2020-11",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 41.5,
+    "return_pct": 29.082420001115338,
+    "cumulative": 381.15206818912645
+  },
+  {
+    "month": "2020-11",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 74.30000305175781,
+    "open_date": "2020-11-01",
+    "return_pct": 14.333773161577836,
+    "cumulative": 381.15206818912645
+  },
+  {
+    "month": "2020-11",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 84.94999694824219,
+    "return_pct": 14.333773161577836,
+    "cumulative": 381.15206818912645
+  },
+  {
+    "month": "2020-12",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 86.75,
+    "open_date": "2020-12-01",
+    "return_pct": 10.028814925927595,
+    "cumulative": 400.0304666264553
+  },
+  {
+    "month": "2020-12",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 95.44999694824219,
+    "return_pct": 10.028814925927595,
+    "cumulative": 400.0304666264553
+  },
+  {
+    "month": "2020-12",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 40.70000076293945,
+    "open_date": "2020-12-01",
+    "return_pct": -0.12284824600316742,
+    "cumulative": 400.0304666264553
+  },
+  {
+    "month": "2020-12",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 40.650001525878906,
+    "return_pct": -0.12284824600316742,
+    "cumulative": 400.0304666264553
+  },
+  {
+    "month": "2021-01",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 521.770751953125,
+    "open_date": "2021-01-01",
+    "return_pct": 20.40636158139748,
+    "cumulative": 454.1505849646965
+  },
+  {
+    "month": "2021-01",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 628.2451782226562,
+    "return_pct": 20.40636158139748,
+    "cumulative": 454.1505849646965
+  },
+  {
+    "month": "2021-01",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 44.349998474121094,
+    "open_date": "2021-01-01",
+    "return_pct": 6.651636672909525,
+    "cumulative": 454.1505849646965
+  },
+  {
+    "month": "2021-01",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 47.29999923706055,
+    "return_pct": 6.651636672909525,
+    "cumulative": 454.1505849646965
+  },
+  {
+    "month": "2021-02",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 40.599998474121094,
+    "open_date": "2021-02-01",
+    "return_pct": 16.50246555356427,
+    "cumulative": 521.2629118690463
+  },
+  {
+    "month": "2021-02",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 47.29999923706055,
+    "return_pct": 16.50246555356427,
+    "cumulative": 521.2629118690463
+  },
+  {
+    "month": "2021-02",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 47.5,
+    "open_date": "2021-02-01",
+    "return_pct": 13.05263318513569,
+    "cumulative": 521.2629118690463
+  },
+  {
+    "month": "2021-02",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 53.70000076293945,
+    "return_pct": 13.05263318513569,
+    "cumulative": 521.2629118690463
+  },
+  {
+    "month": "2021-03",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 46.5,
+    "open_date": "2021-03-01",
+    "return_pct": -2.1505376344086025,
+    "cumulative": 500.8019492876403
+  },
+  {
+    "month": "2021-03",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 45.5,
+    "return_pct": -2.1505376344086025,
+    "cumulative": 500.8019492876403
+  },
+  {
+    "month": "2021-03",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 100.0,
+    "open_date": "2021-03-01",
+    "return_pct": -5.6999969482421875,
+    "cumulative": 500.8019492876403
+  },
+  {
+    "month": "2021-03",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 94.30000305175781,
+    "return_pct": -5.6999969482421875,
+    "cumulative": 500.8019492876403
+  },
+  {
+    "month": "2021-04",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 45.5,
+    "open_date": "2021-04-01",
+    "return_pct": 7.362634009057349,
+    "cumulative": 535.2669645594273
+  },
+  {
+    "month": "2021-04",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 48.849998474121094,
+    "return_pct": 7.362634009057349,
+    "cumulative": 535.2669645594273
+  },
+  {
+    "month": "2021-04",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 92.94999694824219,
+    "open_date": "2021-04-01",
+    "return_pct": 6.4012961516823825,
+    "cumulative": 535.2669645594273
+  },
+  {
+    "month": "2021-04",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 98.9000015258789,
+    "return_pct": 6.4012961516823825,
+    "cumulative": 535.2669645594273
+  },
+  {
+    "month": "2021-05",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 48.45000076293945,
+    "open_date": "2021-05-01",
+    "return_pct": 1.754382787897245,
+    "cumulative": 540.2323402493093
+  },
+  {
+    "month": "2021-05",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 49.29999923706055,
+    "return_pct": 1.754382787897245,
+    "cumulative": 540.2323402493093
+  },
+  {
+    "month": "2021-05",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 99.0999984741211,
+    "open_date": "2021-05-01",
+    "return_pct": 0.10090663537921979,
+    "cumulative": 540.2323402493093
+  },
+  {
+    "month": "2021-05",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 99.19999694824219,
+    "return_pct": 0.10090663537921979,
+    "cumulative": 540.2323402493093
+  },
+  {
+    "month": "2021-06",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 213.60000610351562,
+    "open_date": "2021-06-01",
+    "return_pct": 2.9962517385803755,
+    "cumulative": 550.0051751996978
+  },
+  {
+    "month": "2021-06",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 220.0,
+    "return_pct": 2.9962517385803755,
+    "cumulative": 550.0051751996978
+  },
+  {
+    "month": "2021-06",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 48.25,
+    "open_date": "2021-06-01",
+    "return_pct": 0.6217600768094236,
+    "cumulative": 550.0051751996978
+  },
+  {
+    "month": "2021-06",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 48.54999923706055,
+    "return_pct": 0.6217600768094236,
+    "cumulative": 550.0051751996978
+  },
+  {
+    "month": "2021-07",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 48.54999923706055,
+    "open_date": "2021-07-01",
+    "return_pct": -1.44181415847502,
+    "cumulative": 536.3509342668044
+  },
+  {
+    "month": "2021-07",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 47.849998474121094,
+    "return_pct": -1.44181415847502,
+    "cumulative": 536.3509342668044
+  },
+  {
+    "month": "2021-07",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 96.5,
+    "open_date": "2021-07-01",
+    "return_pct": -3.52331764339783,
+    "cumulative": 536.3509342668044
+  },
+  {
+    "month": "2021-07",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 93.0999984741211,
+    "return_pct": -3.52331764339783,
+    "cumulative": 536.3509342668044
+  },
+  {
+    "month": "2021-08",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 438.8036804199219,
+    "open_date": "2021-08-01",
+    "return_pct": 1.0924338948413972,
+    "cumulative": 536.8503951138985
+  },
+  {
+    "month": "2021-08",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 443.5973205566406,
+    "return_pct": 1.0924338948413972,
+    "cumulative": 536.8503951138985
+  },
+  {
+    "month": "2021-08",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 93.80000305175781,
+    "open_date": "2021-08-01",
+    "return_pct": -0.906189846333588,
+    "cumulative": 536.8503951138985
+  },
+  {
+    "month": "2021-08",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 92.94999694824219,
+    "return_pct": -0.906189846333588,
+    "cumulative": 536.8503951138985
+  },
+  {
+    "month": "2021-09",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 47.150001525878906,
+    "open_date": "2021-09-01",
+    "return_pct": -0.4241797592088731,
+    "cumulative": 534.40716661477
+  },
+  {
+    "month": "2021-09",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 46.95000076293945,
+    "return_pct": -0.4241797592088731,
+    "cumulative": 534.40716661477
+  },
+  {
+    "month": "2021-09",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 41.150001525878906,
+    "open_date": "2021-09-01",
+    "return_pct": -0.48602856749269924,
+    "cumulative": 534.40716661477
+  },
+  {
+    "month": "2021-09",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 40.95000076293945,
+    "return_pct": -0.48602856749269924,
+    "cumulative": 534.40716661477
+  },
+  {
+    "month": "2021-10",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 40.95000076293945,
+    "open_date": "2021-10-01",
+    "return_pct": 15.140416721434043,
+    "cumulative": 613.9475402276754
+  },
+  {
+    "month": "2021-10",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 47.150001525878906,
+    "return_pct": 15.140416721434043,
+    "cumulative": 613.9475402276754
+  },
+  {
+    "month": "2021-10",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 142.1999969482422,
+    "open_date": "2021-10-01",
+    "return_pct": 14.627287973380602,
+    "cumulative": 613.9475402276754
+  },
+  {
+    "month": "2021-10",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 163.0,
+    "return_pct": 14.627287973380602,
+    "cumulative": 613.9475402276754
+  },
+  {
+    "month": "2021-11",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 439.17242431640625,
+    "open_date": "2021-11-01",
+    "return_pct": -3.5684321137904615,
+    "cumulative": 591.5769907581011
+  },
+  {
+    "month": "2021-11",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 423.5008544921875,
+    "return_pct": -3.5684321137904615,
+    "cumulative": 591.5769907581011
+  },
+  {
+    "month": "2021-11",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 48.400001525878906,
+    "open_date": "2021-11-01",
+    "return_pct": -3.719014452500321,
+    "cumulative": 591.5769907581011
+  },
+  {
+    "month": "2021-11",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 46.599998474121094,
+    "return_pct": -3.719014452500321,
+    "cumulative": 591.5769907581011
+  },
+  {
+    "month": "2021-12",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 43.29999923706055,
+    "open_date": "2021-12-01",
+    "return_pct": 8.314093192262947,
+    "cumulative": 616.8024923167056
+  },
+  {
+    "month": "2021-12",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 46.900001525878906,
+    "return_pct": 8.314093192262947,
+    "cumulative": 616.8024923167056
+  },
+  {
+    "month": "2021-12",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 46.70000076293945,
+    "open_date": "2021-12-01",
+    "return_pct": 0.21412949140774173,
+    "cumulative": 616.8024923167056
+  },
+  {
+    "month": "2021-12",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 46.79999923706055,
+    "return_pct": 0.21412949140774173,
+    "cumulative": 616.8024923167056
+  },
+  {
+    "month": "2022-01",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 47.0,
+    "open_date": "2022-01-01",
+    "return_pct": 17.234039306640625,
+    "cumulative": 707.6824239913914
+  },
+  {
+    "month": "2022-01",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 55.099998474121094,
+    "return_pct": 17.234039306640625,
+    "cumulative": 707.6824239913914
+  },
+  {
+    "month": "2022-01",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 47.0,
+    "open_date": "2022-01-01",
+    "return_pct": 12.23404255319149,
+    "cumulative": 707.6824239913914
+  },
+  {
+    "month": "2022-01",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 52.75,
+    "return_pct": 12.23404255319149,
+    "cumulative": 707.6824239913914
+  },
+  {
+    "month": "2022-02",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 81.0,
+    "open_date": "2022-02-01",
+    "return_pct": 0.30864197530864196,
+    "cumulative": 709.1099158935768
+  },
+  {
+    "month": "2022-02",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 81.25,
+    "return_pct": 0.30864197530864196,
+    "cumulative": 709.1099158935768
+  },
+  {
+    "month": "2022-02",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 52.75,
+    "open_date": "2022-02-01",
+    "return_pct": 0.09478528352710308,
+    "cumulative": 709.1099158935768
+  },
+  {
+    "month": "2022-02",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 52.79999923706055,
+    "return_pct": 0.09478528352710308,
+    "cumulative": 709.1099158935768
+  },
+  {
+    "month": "2022-03",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 102.19999694824219,
+    "open_date": "2022-03-01",
+    "return_pct": 9.68689023630072,
+    "cumulative": 754.250484383312
+  },
+  {
+    "month": "2022-03",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 112.0999984741211,
+    "return_pct": 9.68689023630072,
+    "cumulative": 754.250484383312
+  },
+  {
+    "month": "2022-03",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 52.54999923706055,
+    "open_date": "2022-03-01",
+    "return_pct": 3.0447237146484447,
+    "cumulative": 754.250484383312
+  },
+  {
+    "month": "2022-03",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 54.150001525878906,
+    "return_pct": 3.0447237146484447,
+    "cumulative": 754.250484383312
+  },
+  {
+    "month": "2022-04",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 348.5687255859375,
+    "open_date": "2022-04-01",
+    "return_pct": 2.8337929766501193,
+    "cumulative": 755.8077771408117
+  },
+  {
+    "month": "2022-04",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 358.4464416503906,
+    "return_pct": 2.8337929766501193,
+    "cumulative": 755.8077771408117
+  },
+  {
+    "month": "2022-04",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 53.70000076293945,
+    "open_date": "2022-04-01",
+    "return_pct": -2.4208551556627333,
+    "cumulative": 755.8077771408117
+  },
+  {
+    "month": "2022-04",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 52.400001525878906,
+    "return_pct": -2.4208551556627333,
+    "cumulative": 755.8077771408117
+  },
+  {
+    "month": "2022-05",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 48.54999923706055,
+    "open_date": "2022-05-01",
+    "return_pct": 7.312047977027901,
+    "cumulative": 798.7508737464664
+  },
+  {
+    "month": "2022-05",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 52.099998474121094,
+    "return_pct": 7.312047977027901,
+    "cumulative": 798.7508737464664
+  },
+  {
+    "month": "2022-05",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 77.75,
+    "open_date": "2022-05-01",
+    "return_pct": 4.051448907882838,
+    "cumulative": 798.7508737464664
+  },
+  {
+    "month": "2022-05",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 80.9000015258789,
+    "return_pct": 4.051448907882838,
+    "cumulative": 798.7508737464664
+  },
+  {
+    "month": "2022-06",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 96.0,
+    "open_date": "2022-06-01",
+    "return_pct": 16.56250158945719,
+    "cumulative": 879.752269768698
+  },
+  {
+    "month": "2022-06",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 111.9000015258789,
+    "return_pct": 16.56250158945719,
+    "cumulative": 879.752269768698
+  },
+  {
+    "month": "2022-06",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 82.0,
+    "open_date": "2022-06-01",
+    "return_pct": 3.71951591677782,
+    "cumulative": 879.752269768698
+  },
+  {
+    "month": "2022-06",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 85.05000305175781,
+    "return_pct": 3.71951591677782,
+    "cumulative": 879.752269768698
+  },
+  {
+    "month": "2022-07",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 49.0,
+    "open_date": "2022-07-01",
+    "return_pct": 1.3265337262834822,
+    "cumulative": 866.4252981060072
+  },
+  {
+    "month": "2022-07",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 49.650001525878906,
+    "return_pct": 1.3265337262834822,
+    "cumulative": 866.4252981060072
+  },
+  {
+    "month": "2022-07",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 51.650001525878906,
+    "open_date": "2022-07-01",
+    "return_pct": -4.356243820966108,
+    "cumulative": 866.4252981060072
+  },
+  {
+    "month": "2022-07",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 49.400001525878906,
+    "return_pct": -4.356243820966108,
+    "cumulative": 866.4252981060072
+  },
+  {
+    "month": "2022-08",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 286.8331298828125,
+    "open_date": "2022-08-01",
+    "return_pct": 8.344370029496918,
+    "cumulative": 933.0613433741306
+  },
+  {
+    "month": "2022-08",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 310.7675476074219,
+    "return_pct": 8.344370029496918,
+    "cumulative": 933.0613433741306
+  },
+  {
+    "month": "2022-08",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 88.0999984741211,
+    "open_date": "2022-08-01",
+    "return_pct": 7.037462752576479,
+    "cumulative": 933.0613433741306
+  },
+  {
+    "month": "2022-08",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 94.30000305175781,
+    "return_pct": 7.037462752576479,
+    "cumulative": 933.0613433741306
+  },
+  {
+    "month": "2022-09",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 52.400001525878906,
+    "open_date": "2022-09-01",
+    "return_pct": -4.770992227481749,
+    "cumulative": 853.3070964345096
+  },
+  {
+    "month": "2022-09",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 49.900001525878906,
+    "return_pct": -4.770992227481749,
+    "cumulative": 853.3070964345096
+  },
+  {
+    "month": "2022-09",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 74.6500015258789,
+    "open_date": "2022-09-01",
+    "return_pct": -12.32418538457411,
+    "cumulative": 853.3070964345096
+  },
+  {
+    "month": "2022-09",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 65.44999694824219,
+    "return_pct": -12.32418538457411,
+    "cumulative": 853.3070964345096
+  },
+  {
+    "month": "2022-10",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 40.20000076293945,
+    "open_date": "2022-10-01",
+    "return_pct": 0.1243762092329147,
+    "cumulative": 836.511719529426
+  },
+  {
+    "month": "2022-10",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 40.25,
+    "return_pct": 0.1243762092329147,
+    "cumulative": 836.511719529426
+  },
+  {
+    "month": "2022-10",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 49.25,
+    "open_date": "2022-10-01",
+    "return_pct": -4.060913705583756,
+    "cumulative": 836.511719529426
+  },
+  {
+    "month": "2022-10",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 47.25,
+    "return_pct": -4.060913705583756,
+    "cumulative": 836.511719529426
+  },
+  {
+    "month": "2022-11",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 197.36398315429688,
+    "open_date": "2022-11-01",
+    "return_pct": 38.20981586687207,
+    "cumulative": 1127.1189046435895
+  },
+  {
+    "month": "2022-11",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 272.7763977050781,
+    "return_pct": 38.20981586687207,
+    "cumulative": 1127.1189046435895
+  },
+  {
+    "month": "2022-11",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 59.79999923706055,
+    "open_date": "2022-11-01",
+    "return_pct": 31.270904684811914,
+    "cumulative": 1127.1189046435895
+  },
+  {
+    "month": "2022-11",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 78.5,
+    "return_pct": 31.270904684811914,
+    "cumulative": 1127.1189046435895
+  },
+  {
+    "month": "2022-12",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 283.03399658203125,
+    "open_date": "2022-12-01",
+    "return_pct": 12.0805442215599,
+    "cumulative": 1238.927407792388
+  },
+  {
+    "month": "2022-12",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 317.2260437011719,
+    "return_pct": 12.0805442215599,
+    "cumulative": 1238.927407792388
+  },
+  {
+    "month": "2022-12",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 80.55000305175781,
+    "open_date": "2022-12-01",
+    "return_pct": 7.759155509881273,
+    "cumulative": 1238.927407792388
+  },
+  {
+    "month": "2022-12",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 86.80000305175781,
+    "return_pct": 7.759155509881273,
+    "cumulative": 1238.927407792388
+  },
+  {
+    "month": "2023-01",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 86.25,
+    "open_date": "2023-01-01",
+    "return_pct": 24.753621419270832,
+    "cumulative": 1519.1451369325655
+  },
+  {
+    "month": "2023-01",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 107.5999984741211,
+    "return_pct": 24.753621419270832,
+    "cumulative": 1519.1451369325655
+  },
+  {
+    "month": "2023-01",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 317.2260437011719,
+    "open_date": "2023-01-01",
+    "return_pct": 20.481914961265,
+    "cumulative": 1519.1451369325655
+  },
+  {
+    "month": "2023-01",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 382.20001220703125,
+    "return_pct": 20.481914961265,
+    "cumulative": 1519.1451369325655
+  },
+  {
+    "month": "2023-02",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 56.150001525878906,
+    "open_date": "2023-02-01",
+    "return_pct": 4.719497131198271,
+    "cumulative": 1578.7710563147257
+  },
+  {
+    "month": "2023-02",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 58.79999923706055,
+    "return_pct": 4.719497131198271,
+    "cumulative": 1578.7710563147257
+  },
+  {
+    "month": "2023-02",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 57.5,
+    "open_date": "2023-02-01",
+    "return_pct": 3.1304334557574727,
+    "cumulative": 1578.7710563147257
+  },
+  {
+    "month": "2023-02",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 59.29999923706055,
+    "return_pct": 3.1304334557574727,
+    "cumulative": 1578.7710563147257
+  },
+  {
+    "month": "2023-03",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 86.69999694824219,
+    "open_date": "2023-03-01",
+    "return_pct": 15.801620599612354,
+    "cumulative": 1790.7617999510867
+  },
+  {
+    "month": "2023-03",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 100.4000015258789,
+    "return_pct": 15.801620599612354,
+    "cumulative": 1790.7617999510867
+  },
+  {
+    "month": "2023-03",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 347.3999938964844,
+    "open_date": "2023-03-01",
+    "return_pct": 11.053539024507444,
+    "cumulative": 1790.7617999510867
+  },
+  {
+    "month": "2023-03",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 385.79998779296875,
+    "return_pct": 11.053539024507444,
+    "cumulative": 1790.7617999510867
+  },
+  {
+    "month": "2023-04",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 63.099998474121094,
+    "open_date": "2023-04-01",
+    "return_pct": 7.210781555920138,
+    "cumulative": 1911.234176781763
+  },
+  {
+    "month": "2023-04",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 67.6500015258789,
+    "return_pct": 7.210781555920138,
+    "cumulative": 1911.234176781763
+  },
+  {
+    "month": "2023-04",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 52.849998474121094,
+    "open_date": "2023-04-01",
+    "return_pct": 6.2440929934439175,
+    "cumulative": 1911.234176781763
+  },
+  {
+    "month": "2023-04",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 56.150001525878906,
+    "return_pct": 6.2440929934439175,
+    "cumulative": 1911.234176781763
+  },
+  {
+    "month": "2023-05",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 56.150001525878906,
+    "open_date": "2023-05-01",
+    "return_pct": 2.760461611646029,
+    "cumulative": 1889.2795279185978
+  },
+  {
+    "month": "2023-05",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 57.70000076293945,
+    "return_pct": 2.760461611646029,
+    "cumulative": 1889.2795279185978
+  },
+  {
+    "month": "2023-05",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 82.05000305175781,
+    "open_date": "2023-05-01",
+    "return_pct": -5.057893201126454,
+    "cumulative": 1889.2795279185978
+  },
+  {
+    "month": "2023-05",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 77.9000015258789,
+    "return_pct": -5.057893201126454,
+    "cumulative": 1889.2795279185978
+  },
+  {
+    "month": "2023-06",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 57.400001525878906,
+    "open_date": "2023-06-01",
+    "return_pct": 6.271774178434521,
+    "cumulative": 2005.9409242096276
+  },
+  {
+    "month": "2023-06",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 61.0,
+    "return_pct": 6.271774178434521,
+    "cumulative": 2005.9409242096276
+  },
+  {
+    "month": "2023-06",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 312.6000061035156,
+    "open_date": "2023-06-01",
+    "return_pct": 6.0780549037188,
+    "cumulative": 2005.9409242096276
+  },
+  {
+    "month": "2023-06",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 331.6000061035156,
+    "return_pct": 6.0780549037188,
+    "cumulative": 2005.9409242096276
+  },
+  {
+    "month": "2023-07",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 82.0,
+    "open_date": "2023-07-01",
+    "return_pct": 18.902439024390244,
+    "cumulative": 2263.842474522365
+  },
+  {
+    "month": "2023-07",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 97.5,
+    "return_pct": 18.902439024390244,
+    "cumulative": 2263.842474522365
+  },
+  {
+    "month": "2023-07",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 331.79998779296875,
+    "open_date": "2023-07-01",
+    "return_pct": 6.811334217895516,
+    "cumulative": 2263.842474522365
+  },
+  {
+    "month": "2023-07",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 354.3999938964844,
+    "return_pct": 6.811334217895516,
+    "cumulative": 2263.842474522365
+  },
+  {
+    "month": "2023-08",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 64.0999984741211,
+    "open_date": "2023-08-01",
+    "return_pct": 4.680187318898582,
+    "cumulative": 2220.1290019527564
+  },
+  {
+    "month": "2023-08",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 67.0999984741211,
+    "return_pct": 4.680187318898582,
+    "cumulative": 2220.1290019527564
+  },
+  {
+    "month": "2023-08",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 77.8499984741211,
+    "open_date": "2023-08-01",
+    "return_pct": -8.54207020709127,
+    "cumulative": 2220.1290019527564
+  },
+  {
+    "month": "2023-08",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 71.19999694824219,
+    "return_pct": -8.54207020709127,
+    "cumulative": 2220.1290019527564
+  },
+  {
+    "month": "2023-09",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 58.849998474121094,
+    "open_date": "2023-09-01",
+    "return_pct": 4.842824745478335,
+    "cumulative": 2250.7266452665344
+  },
+  {
+    "month": "2023-09",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 61.70000076293945,
+    "return_pct": 4.842824745478335,
+    "cumulative": 2250.7266452665344
+  },
+  {
+    "month": "2023-09",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 67.0999984741211,
+    "open_date": "2023-09-01",
+    "return_pct": -2.0864404734954713,
+    "cumulative": 2250.7266452665344
+  },
+  {
+    "month": "2023-09",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 65.69999694824219,
+    "return_pct": -2.0864404734954713,
+    "cumulative": 2250.7266452665344
+  },
+  {
+    "month": "2023-10",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 63.849998474121094,
+    "open_date": "2023-10-01",
+    "return_pct": 6.264683000143267,
+    "cumulative": 2258.7477441049
+  },
+  {
+    "month": "2023-10",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 67.8499984741211,
+    "return_pct": 6.264683000143267,
+    "cumulative": 2258.7477441049
+  },
+  {
+    "month": "2023-10",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 306.20001220703125,
+    "open_date": "2023-10-01",
+    "return_pct": -5.5519266238649845,
+    "cumulative": 2258.7477441049
+  },
+  {
+    "month": "2023-10",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 289.20001220703125,
+    "return_pct": -5.5519266238649845,
+    "cumulative": 2258.7477441049
+  },
+  {
+    "month": "2023-11",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 288.79998779296875,
+    "open_date": "2023-11-01",
+    "return_pct": 13.227151600302555,
+    "cumulative": 2460.0111505115574
+  },
+  {
+    "month": "2023-11",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 327.0,
+    "return_pct": 13.227151600302555,
+    "cumulative": 2460.0111505115574
+  },
+  {
+    "month": "2023-11",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 56.599998474121094,
+    "open_date": "2023-11-01",
+    "return_pct": 4.593643743660424,
+    "cumulative": 2460.0111505115574
+  },
+  {
+    "month": "2023-11",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 59.20000076293945,
+    "return_pct": 4.593643743660424,
+    "cumulative": 2460.0111505115574
+  },
+  {
+    "month": "2023-12",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 59.20000076293945,
+    "open_date": "2023-12-01",
+    "return_pct": 6.418917547446103,
+    "cumulative": 2589.7908719479333
+  },
+  {
+    "month": "2023-12",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 63.0,
+    "return_pct": 6.418917547446103,
+    "cumulative": 2589.7908719479333
+  },
+  {
+    "month": "2023-12",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 72.5999984741211,
+    "open_date": "2023-12-01",
+    "return_pct": 4.132231491808332,
+    "cumulative": 2589.7908719479333
+  },
+  {
+    "month": "2023-12",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 75.5999984741211,
+    "return_pct": 4.132231491808332,
+    "cumulative": 2589.7908719479333
+  },
+  {
+    "month": "2024-01",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 64.80000305175781,
+    "open_date": "2024-01-01",
+    "return_pct": 2.546286757373256,
+    "cumulative": 2586.7933052900257
+  },
+  {
+    "month": "2024-01",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 66.44999694824219,
+    "return_pct": 2.546286757373256,
+    "cumulative": 2586.7933052900257
+  },
+  {
+    "month": "2024-01",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 63.0,
+    "open_date": "2024-01-01",
+    "return_pct": -2.7777777777777777,
+    "cumulative": 2586.7933052900257
+  },
+  {
+    "month": "2024-01",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 61.25,
+    "return_pct": -2.7777777777777777,
+    "cumulative": 2586.7933052900257
+  },
+  {
+    "month": "2024-02",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 70.19999694824219,
+    "open_date": "2024-02-01",
+    "return_pct": 3.8461605342054463,
+    "cumulative": 2681.792465036557
+  },
+  {
+    "month": "2024-02",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 72.9000015258789,
+    "return_pct": 3.8461605342054463,
+    "cumulative": 2681.792465036557
+  },
+  {
+    "month": "2024-02",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 61.45000076293945,
+    "open_date": "2024-02-01",
+    "return_pct": 3.498775727401302,
+    "cumulative": 2681.792465036557
+  },
+  {
+    "month": "2024-02",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 63.599998474121094,
+    "return_pct": 3.498775727401302,
+    "cumulative": 2681.792465036557
+  },
+  {
+    "month": "2024-03",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 273.0,
+    "open_date": "2024-03-01",
+    "return_pct": 11.282046810611265,
+    "cumulative": 2858.6041595428946
+  },
+  {
+    "month": "2024-03",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 303.79998779296875,
+    "return_pct": 11.282046810611265,
+    "cumulative": 2858.6041595428946
+  },
+  {
+    "month": "2024-03",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 65.6500015258789,
+    "open_date": "2024-03-01",
+    "return_pct": 1.904036513247081,
+    "cumulative": 2858.6041595428946
+  },
+  {
+    "month": "2024-03",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 66.9000015258789,
+    "return_pct": 1.904036513247081,
+    "cumulative": 2858.6041595428946
+  },
+  {
+    "month": "2024-04",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 309.0,
+    "open_date": "2024-04-01",
+    "return_pct": 12.362463497421118,
+    "cumulative": 3172.0372444148065
+  },
+  {
+    "month": "2024-04",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 347.20001220703125,
+    "return_pct": 12.362463497421118,
+    "cumulative": 3172.0372444148065
+  },
+  {
+    "month": "2024-04",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 61.150001525878906,
+    "open_date": "2024-04-01",
+    "return_pct": 9.566636677262148,
+    "cumulative": 3172.0372444148065
+  },
+  {
+    "month": "2024-04",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 67.0,
+    "return_pct": 9.566636677262148,
+    "cumulative": 3172.0372444148065
+  },
+  {
+    "month": "2024-05",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 70.0,
+    "open_date": "2024-05-01",
+    "return_pct": 7.285712105887276,
+    "cumulative": 3360.3054246624774
+  },
+  {
+    "month": "2024-05",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 75.0999984741211,
+    "return_pct": 7.285712105887276,
+    "cumulative": 3360.3054246624774
+  },
+  {
+    "month": "2024-05",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 57.79999923706055,
+    "open_date": "2024-05-01",
+    "return_pct": 4.5847777869515305,
+    "cumulative": 3360.3054246624774
+  },
+  {
+    "month": "2024-05",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 60.45000076293945,
+    "return_pct": 4.5847777869515305,
+    "cumulative": 3360.3054246624774
+  },
+  {
+    "month": "2024-06",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 75.19999694824219,
+    "open_date": "2024-06-01",
+    "return_pct": 2.3936211766028377,
+    "cumulative": 3426.1731310431514
+  },
+  {
+    "month": "2024-06",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 77.0,
+    "return_pct": 2.3936211766028377,
+    "cumulative": 3426.1731310431514
+  },
+  {
+    "month": "2024-06",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 366.79998779296875,
+    "open_date": "2024-06-01",
+    "return_pct": 1.5267192720509062,
+    "cumulative": 3426.1731310431514
+  },
+  {
+    "month": "2024-06",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 372.3999938964844,
+    "return_pct": 1.5267192720509062,
+    "cumulative": 3426.1731310431514
+  },
+  {
+    "month": "2024-07",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 70.5,
+    "open_date": "2024-07-01",
+    "return_pct": 9.645394399656473,
+    "cumulative": 3640.5322863252622
+  },
+  {
+    "month": "2024-07",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 77.30000305175781,
+    "return_pct": 9.645394399656473,
+    "cumulative": 3640.5322863252622
+  },
+  {
+    "month": "2024-07",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 68.0,
+    "open_date": "2024-07-01",
+    "return_pct": 2.867642570944393,
+    "cumulative": 3640.5322863252622
+  },
+  {
+    "month": "2024-07",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 69.94999694824219,
+    "return_pct": 2.867642570944393,
+    "cumulative": 3640.5322863252622
+  },
+  {
+    "month": "2024-08",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 52.20000076293945,
+    "open_date": "2024-08-01",
+    "return_pct": 6.226053548848623,
+    "cumulative": 3854.0719872733243
+  },
+  {
+    "month": "2024-08",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 55.45000076293945,
+    "return_pct": 6.226053548848623,
+    "cumulative": 3854.0719872733243
+  },
+  {
+    "month": "2024-08",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 77.19999694824219,
+    "open_date": "2024-08-01",
+    "return_pct": 5.505181564773068,
+    "cumulative": 3854.0719872733243
+  },
+  {
+    "month": "2024-08",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 81.44999694824219,
+    "return_pct": 5.505181564773068,
+    "cumulative": 3854.0719872733243
+  },
+  {
+    "month": "2024-09",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 81.3499984741211,
+    "open_date": "2024-09-01",
+    "return_pct": 35.21819552952172,
+    "cumulative": 5021.870025803592
+  },
+  {
+    "month": "2024-09",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 110.0,
+    "return_pct": 35.21819552952172,
+    "cumulative": 5021.870025803592
+  },
+  {
+    "month": "2024-09",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 55.54999923706055,
+    "open_date": "2024-09-01",
+    "return_pct": 25.382542722721496,
+    "cumulative": 5021.870025803592
+  },
+  {
+    "month": "2024-09",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 69.6500015258789,
+    "return_pct": 25.382542722721496,
+    "cumulative": 5021.870025803592
+  },
+  {
+    "month": "2024-10",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 69.3499984741211,
+    "open_date": "2024-10-01",
+    "return_pct": 3.9653930216396476,
+    "cumulative": 5066.441736873493
+  },
+  {
+    "month": "2024-10",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 72.0999984741211,
+    "return_pct": 3.9653930216396476,
+    "cumulative": 5066.441736873493
+  },
+  {
+    "month": "2024-10",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 73.05000305175781,
+    "open_date": "2024-10-01",
+    "return_pct": -2.1902888934610716,
+    "cumulative": 5066.441736873493
+  },
+  {
+    "month": "2024-10",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 71.44999694824219,
+    "return_pct": -2.1902888934610716,
+    "cumulative": 5066.441736873493
+  },
+  {
+    "month": "2024-11",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 71.5,
+    "open_date": "2024-11-01",
+    "return_pct": 1.3986013986013985,
+    "cumulative": 5126.637687663259
+  },
+  {
+    "month": "2024-11",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 72.5,
+    "return_pct": 1.3986013986013985,
+    "cumulative": 5126.637687663259
+  },
+  {
+    "month": "2024-11",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 71.5999984741211,
+    "open_date": "2024-11-01",
+    "return_pct": 0.9776600454673564,
+    "cumulative": 5126.637687663259
+  },
+  {
+    "month": "2024-11",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 72.30000305175781,
+    "return_pct": 0.9776600454673564,
+    "cumulative": 5126.637687663259
+  },
+  {
+    "month": "2024-12",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 72.5,
+    "open_date": "2024-12-01",
+    "return_pct": 5.517241379310345,
+    "cumulative": 5408.464988425471
+  },
+  {
+    "month": "2024-12",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 76.5,
+    "return_pct": 5.517241379310345,
+    "cumulative": 5408.464988425471
+  },
+  {
+    "month": "2024-12",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 398.0,
+    "open_date": "2024-12-01",
+    "return_pct": 5.477383867580087,
+    "cumulative": 5408.464988425471
+  },
+  {
+    "month": "2024-12",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 419.79998779296875,
+    "return_pct": 5.477383867580087,
+    "cumulative": 5408.464988425471
+  },
+  {
+    "month": "2025-01",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 82.8499984741211,
+    "open_date": "2025-01-01",
+    "return_pct": 6.638503441515418,
+    "cumulative": 5736.040277174852
+  },
+  {
+    "month": "2025-01",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 88.3499984741211,
+    "return_pct": 6.638503441515418,
+    "cumulative": 5736.040277174852
+  },
+  {
+    "month": "2025-01",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 75.80000305175781,
+    "open_date": "2025-01-01",
+    "return_pct": 5.474925764383774,
+    "cumulative": 5736.040277174852
+  },
+  {
+    "month": "2025-01",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 79.94999694824219,
+    "return_pct": 5.474925764383774,
+    "cumulative": 5736.040277174852
+  },
+  {
+    "month": "2025-02",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 92.55000305175781,
+    "open_date": "2025-02-01",
+    "return_pct": 37.76336660809908,
+    "cumulative": 7382.667237498677
+  },
+  {
+    "month": "2025-02",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 127.5,
+    "return_pct": 37.76336660809908,
+    "cumulative": 7382.667237498677
+  },
+  {
+    "month": "2025-02",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 400.0,
+    "open_date": "2025-02-01",
+    "return_pct": 19.650001525878906,
+    "cumulative": 7382.667237498677
+  },
+  {
+    "month": "2025-02",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 478.6000061035156,
+    "return_pct": 19.650001525878906,
+    "cumulative": 7382.667237498677
+  },
+  {
+    "month": "2025-03",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 79.0,
+    "open_date": "2025-03-01",
+    "return_pct": 6.07595323007318,
+    "cumulative": 7709.233504471132
+  },
+  {
+    "month": "2025-03",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 83.80000305175781,
+    "return_pct": 6.07595323007318,
+    "cumulative": 7709.233504471132
+  },
+  {
+    "month": "2025-03",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 483.6000061035156,
+    "open_date": "2025-03-01",
+    "return_pct": 2.7708837318782162,
+    "cumulative": 7709.233504471132
+  },
+  {
+    "month": "2025-03",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 497.0,
+    "return_pct": 2.7708837318782162,
+    "cumulative": 7709.233504471132
+  },
+  {
+    "month": "2025-04",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 58.29999923706055,
+    "open_date": "2025-04-01",
+    "return_pct": -0.34305448637521635,
+    "cumulative": 7641.473894197181
+  },
+  {
+    "month": "2025-04",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 58.099998474121094,
+    "return_pct": -0.34305448637521635,
+    "cumulative": 7641.473894197181
+  },
+  {
+    "month": "2025-04",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 88.3499984741211,
+    "open_date": "2025-04-01",
+    "return_pct": -1.4148274154935518,
+    "cumulative": 7641.473894197181
+  },
+  {
+    "month": "2025-04",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 87.0999984741211,
+    "return_pct": -1.4148274154935518,
+    "cumulative": 7641.473894197181
+  },
+  {
+    "month": "2025-05",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 59.5,
+    "open_date": "2025-05-01",
+    "return_pct": 10.336137018283877,
+    "cumulative": 8376.852051149317
+  },
+  {
+    "month": "2025-05",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 65.6500015258789,
+    "return_pct": 10.336137018283877,
+    "cumulative": 8376.852051149317
+  },
+  {
+    "month": "2025-05",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 80.80000305175781,
+    "open_date": "2025-05-01",
+    "return_pct": 8.910886975623141,
+    "cumulative": 8376.852051149317
+  },
+  {
+    "month": "2025-05",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 88.0,
+    "return_pct": 8.910886975623141,
+    "cumulative": 8376.852051149317
+  },
+  {
+    "month": "2025-06",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 65.6500015258789,
+    "open_date": "2025-06-01",
+    "return_pct": 7.235338750338907,
+    "cumulative": 8828.343628340861
+  },
+  {
+    "month": "2025-06",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 70.4000015258789,
+    "return_pct": 7.235338750338907,
+    "cumulative": 8828.343628340861
+  },
+  {
+    "month": "2025-06",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 91.69999694824219,
+    "open_date": "2025-06-01",
+    "return_pct": 3.544165875855353,
+    "cumulative": 8828.343628340861
+  },
+  {
+    "month": "2025-06",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 94.94999694824219,
+    "return_pct": 3.544165875855353,
+    "cumulative": 8828.343628340861
+  },
+  {
+    "month": "2025-07",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 508.0,
+    "open_date": "2025-07-01",
+    "return_pct": 8.267716535433072,
+    "cumulative": 9430.485970993665
+  },
+  {
+    "month": "2025-07",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 550.0,
+    "return_pct": 8.267716535433072,
+    "cumulative": 9430.485970993665
+  },
+  {
+    "month": "2025-07",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 109.80000305175781,
+    "open_date": "2025-07-01",
+    "return_pct": 5.373400484973776,
+    "cumulative": 9430.485970993665
+  },
+  {
+    "month": "2025-07",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 115.69999694824219,
+    "return_pct": 5.373400484973776,
+    "cumulative": 9430.485970993665
+  },
+  {
+    "month": "2025-08",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 551.5,
+    "open_date": "2025-08-01",
+    "return_pct": 8.159564823209429,
+    "cumulative": 10025.069935389749
+  },
+  {
+    "month": "2025-08",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 596.5,
+    "return_pct": 8.159564823209429,
+    "cumulative": 10025.069935389749
+  },
+  {
+    "month": "2025-08",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 95.5,
+    "open_date": "2025-08-01",
+    "return_pct": 4.450261780104712,
+    "cumulative": 10025.069935389749
+  },
+  {
+    "month": "2025-08",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 99.75,
+    "return_pct": 4.450261780104712,
+    "cumulative": 10025.069935389749
+  },
+  {
+    "month": "2025-09",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 133.0,
+    "open_date": "2025-09-01",
+    "return_pct": 33.08270676691729,
+    "cumulative": 12168.274186223913
+  },
+  {
+    "month": "2025-09",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 177.0,
+    "return_pct": 33.08270676691729,
+    "cumulative": 12168.274186223913
+  },
+  {
+    "month": "2025-09",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 99.75,
+    "open_date": "2025-09-01",
+    "return_pct": 9.674186993362312,
+    "cumulative": 12168.274186223913
+  },
+  {
+    "month": "2025-09",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 109.4000015258789,
+    "return_pct": 9.674186993362312,
+    "cumulative": 12168.274186223913
+  },
+  {
+    "month": "2025-10",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 74.19999694824219,
+    "open_date": "2025-10-01",
+    "return_pct": 1.684636187885467,
+    "cumulative": 12299.451719749351
+  },
+  {
+    "month": "2025-10",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 75.44999694824219,
+    "return_pct": 1.684636187885467,
+    "cumulative": 12299.451719749351
+  },
+  {
+    "month": "2025-10",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 84.8499984741211,
+    "open_date": "2025-10-01",
+    "return_pct": 0.471421960014419,
+    "cumulative": 12299.451719749351
+  },
+  {
+    "month": "2025-10",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 85.25,
+    "return_pct": 0.471421960014419,
+    "cumulative": 12299.451719749351
+  },
+  {
+    "month": "2025-11",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 77.44999694824219,
+    "open_date": "2025-11-01",
+    "return_pct": 4.067142220785328,
+    "cumulative": 12686.390522850052
+  },
+  {
+    "month": "2025-11",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 80.5999984741211,
+    "return_pct": 4.067142220785328,
+    "cumulative": 12686.390522850052
+  },
+  {
+    "month": "2025-11",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 85.4000015258789,
+    "open_date": "2025-11-01",
+    "return_pct": 2.224826102963412,
+    "cumulative": 12686.390522850052
+  },
+  {
+    "month": "2025-11",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 87.30000305175781,
+    "return_pct": 2.224826102963412,
+    "cumulative": 12686.390522850052
+  },
+  {
+    "month": "2025-12",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 109.30000305175781,
+    "open_date": "2025-12-01",
+    "return_pct": 11.802372860296925,
+    "cumulative": 13329.902360691616
+  },
+  {
+    "month": "2025-12",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 122.19999694824219,
+    "return_pct": 11.802372860296925,
+    "cumulative": 13329.902360691616
+  },
+  {
+    "month": "2025-12",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 81.44999694824219,
+    "open_date": "2025-12-01",
+    "return_pct": -1.6574567522439039,
+    "cumulative": 13329.902360691616
+  },
+  {
+    "month": "2025-12",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 80.0999984741211,
+    "return_pct": -1.6574567522439039,
+    "cumulative": 13329.902360691616
+  },
+  {
+    "month": "2026-01",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 142.8000030517578,
+    "open_date": "2026-01-01",
+    "return_pct": 18.487390288721286,
+    "cumulative": 15371.940749657915
+  },
+  {
+    "month": "2026-01",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 169.1999969482422,
+    "return_pct": 18.487390288721286,
+    "cumulative": 15371.940749657915
+  },
+  {
+    "month": "2026-01",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 121.80000305175781,
+    "open_date": "2026-01-01",
+    "return_pct": 12.151069524578489,
+    "cumulative": 15371.940749657915
+  },
+  {
+    "month": "2026-01",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 136.60000610351562,
+    "return_pct": 12.151069524578489,
+    "cumulative": 15371.940749657915
+  },
+  {
+    "month": "2026-02",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 135.8000030517578,
+    "open_date": "2026-02-01",
+    "return_pct": 8.468335597619223,
+    "cumulative": 16150.914321893535
+  },
+  {
+    "month": "2026-02",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 147.3000030517578,
+    "return_pct": 8.468335597619223,
+    "cumulative": 16150.914321893535
+  },
+  {
+    "month": "2026-02",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 78.0,
+    "open_date": "2026-02-01",
+    "return_pct": 1.6666705791766827,
+    "cumulative": 16150.914321893535
+  },
+  {
+    "month": "2026-02",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 79.30000305175781,
+    "return_pct": 1.6666705791766827,
+    "cumulative": 16150.914321893535
+  },
+  {
+    "month": "2026-03",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 78.55000305175781,
+    "open_date": "2026-03-01",
+    "return_pct": 0.7638427126804126,
+    "cumulative": 16076.91503719945
+  },
+  {
+    "month": "2026-03",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 79.1500015258789,
+    "return_pct": 0.7638427126804126,
+    "cumulative": 16076.91503719945
+  },
+  {
+    "month": "2026-03",
+    "action": "BUY",
+    "stock": "友邦",
+    "open_price": 86.30000305175781,
+    "open_date": "2026-03-01",
+    "return_pct": -1.6801906446829311,
+    "cumulative": 16076.91503719945
+  },
+  {
+    "month": "2026-03",
+    "action": "SELL",
+    "stock": "友邦",
+    "close_price": 84.8499984741211,
+    "return_pct": -1.6801906446829311,
+    "cumulative": 16076.91503719945
+  },
+  {
+    "month": "2026-04",
+    "action": "BUY",
+    "stock": "汇丰",
+    "open_price": 129.1999969482422,
+    "open_date": "2026-04-01",
+    "return_pct": 8.513932089647513,
+    "cumulative": 17255.512830247135
+  },
+  {
+    "month": "2026-04",
+    "action": "SELL",
+    "stock": "汇丰",
+    "close_price": 140.1999969482422,
+    "return_pct": 8.513932089647513,
+    "cumulative": 17255.512830247135
+  },
+  {
+    "month": "2026-04",
+    "action": "BUY",
+    "stock": "中移动",
+    "open_price": 79.69999694824219,
+    "open_date": "2026-04-01",
+    "return_pct": 6.148057356967035,
+    "cumulative": 17255.512830247135
+  },
+  {
+    "month": "2026-04",
+    "action": "SELL",
+    "stock": "中移动",
+    "close_price": 84.5999984741211,
+    "return_pct": 6.148057356967035,
+    "cumulative": 17255.512830247135
+  },
+  {
+    "month": "2026-05",
+    "action": "BUY",
+    "stock": "阿里",
+    "open_price": 128.8000030517578,
+    "open_date": "2026-05-01",
+    "return_pct": 1.8633492543629413,
+    "cumulative": 17460.353898565132
+  },
+  {
+    "month": "2026-05",
+    "action": "SELL",
+    "stock": "阿里",
+    "close_price": 131.1999969482422,
+    "return_pct": 1.8633492543629413,
+    "cumulative": 17460.353898565132
+  },
+  {
+    "month": "2026-05",
+    "action": "BUY",
+    "stock": "腾讯",
+    "open_price": 469.79998779296875,
+    "open_date": "2026-05-01",
+    "return_pct": 0.5108608932361534,
+    "cumulative": 17460.353898565132
+  },
+  {
+    "month": "2026-05",
+    "action": "SELL",
+    "stock": "腾讯",
+    "close_price": 472.20001220703125,
+    "return_pct": 0.5108608932361534,
+    "cumulative": 17460.353898565132
+  }
+]
