@@ -1,0 +1,4 @@
+{
+  "success": false,
+  "error": "HTTP request error: 500, message='Internal Server Error', url='http://10.138.255.202:8080/llm/external-api/stock/v3/get-chart?symbol=0857.HK&period1=1514736000&period2=1780156800&interval=1mo&region=US&includePrePost=false&useYfid=true&includeAdjustedClose=true'"
+}

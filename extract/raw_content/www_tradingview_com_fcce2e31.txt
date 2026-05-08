@@ -1,0 +1,365 @@
+# Source URL: https://www.tradingview.com/symbols/HSI-HSI/components/
+# Content Length: 8265 characters
+# Extracted at: 2026-05-07 10:41:30
+#============================================================
+
+
+
+ Hang Seng Index Components – HSI:HSI Stocks — TradingView
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+Search
+
+
+ 
+
+* [Products](/chart/)
+* [Community](/ideas/)
+* [Markets](/markets/)
+* [Brokers](/brokers/)
+* [More](/support/)
+
+ 
+
+EN
+
+
+![]()
+
+
+[Get started](/pricing/?source=header_go_pro_button&feature=start_free_trial)
+
+
+
+
+
+
+
+
+
+
+
+
+* [Markets](/markets/)
+* /[Hong Kong, China](/markets/hong-kong/)
+* /[Indices](/markets/indices/quotes-major/)
+* /[HSI](/symbols/HSI-HSI/)
+* /[Components](/symbols/HSI-HSI/components/)
+![]()![]()![]()
+
+Hang Seng Index
+---------------
+
+HSI![]()Hang Seng IndexesHSI![]()Hang Seng IndexesHSI![]()Hang Seng IndexesHSI![]()Hang Seng IndexesMarket closedNo trades[Overview](/symbols/HSI-HSI/)[News](/symbols/HSI-HSI/news/)[Community](/symbols/HSI-HSI/ideas/)[Technicals](/symbols/HSI-HSI/technicals/)[Seasonals](/symbols/HSI-HSI/seasonals/)[Components](/symbols/HSI-HSI/components/)More
+
+Index companies
+===============
+
+See the list of companies included in the index, sorted by market cap. Explore their income statement and balance sheet and sort by various metrics including price, change, and more.OverviewOverviewPerformancePerformanceValuationValuationDividendsDividendsProfitabilityProfitabilityIncome statementIncome statementBalance sheetBalance sheetCash flowCash flowTechnicalsTechnicalsMoreMore
+
+| Symbol | Market cap | Price | Change % | Volume | Rel Volume | P/E | EPS dilTTM | EPS dil growthTTM YoY | Div yield %TTM | Sector | Analyst Rating |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [700](/symbols/HKEX-700/)[Tencent Holdings Ltd](/symbols/HKEX-700/) | 544.77 B USD | 473.0 HKD | +2.16% | 13.75 M | 0.50 | 18.01 | 3.37 USD | +17.86% | 0.95% | [Technology services](/markets/stocks-hong-kong/sectorandindustry-sector/technology-services/) | Strong buy |
+| [1398](/symbols/HKEX-1398/)[Industrial and Commercial Bank of China Limited Class H](/symbols/HKEX-1398/) | 370.26 B USD | 6.98 HKD | +0.43% | 71.7 M | 0.30 | — | — | — | 4.87% | [Finance](/markets/stocks-hong-kong/sectorandindustry-sector/finance/) | Strong buy |
+| [9988](/symbols/HKEX-9988/)[Alibaba Group Holding Limited](/symbols/HKEX-9988/) | 321.25 B USD | 140.2 HKD | +4.47% | 51.09 M | 0.76 | 26.73 | 0.67 USD | −22.21% | 0.79% | [Retail trade](/markets/stocks-hong-kong/sectorandindustry-sector/retail-trade/) | Strong buy |
+| [857](/symbols/HKEX-857/)[PetroChina Co., Ltd. Class H](/symbols/HKEX-857/) | 320.92 B USD | 11.26 HKD | −3.60% | 99.99 M | 0.71 | 11.78 | 0.12 USD | −2.26% | 4.40% | [Energy minerals](/markets/stocks-hong-kong/sectorandindustry-sector/energy-minerals/) | Buy |
+| [3750](/symbols/HKEX-3750/)[Contemporary Amperex Technology Co., Limited Class H](/symbols/HKEX-3750/) | 300.29 B USD | 654.5 HKD | −2.17% | 2.42 M | 0.29 | 33.95 | 2.46 USD | — | 0.00% | [Producer manufacturing](/markets/stocks-hong-kong/sectorandindustry-sector/producer-manufacturing/) | Strong buy |
+| [939](/symbols/HKEX-939/)[China Construction Bank Corporation Class H](/symbols/HKEX-939/) | 300.14 B USD | 8.89 HKD | −0.45% | 106.61 M | 0.43 | 5.98 | 0.19 USD | +3.62% | 4.86% | [Finance](/markets/stocks-hong-kong/sectorandindustry-sector/finance/) | Strong buy |
+| [5](/symbols/HKEX-5/)[HSBC Holdings Plc](/symbols/HKEX-5/) | 297.74 B USD | 141.8 HKD | +0.93% | 3.35 M | 0.24 | 15.16 | 1.19 USD | +9.66% | 4.39% | [Finance](/markets/stocks-hong-kong/sectorandindustry-sector/finance/) | Buy |
+| [3988](/symbols/HKEX-3988/)[Bank of China Limited Class H](/symbols/HKEX-3988/) | 249.1 B USD | 5.14 HKD | −0.19% | 21.95 M | 0.13 | 5.62 | 0.12 USD | +5.64% | 4.98% | [Finance](/markets/stocks-hong-kong/sectorandindustry-sector/finance/) | Strong buy |
+| [941](/symbols/HKEX-941/)[China Mobile Limited](/symbols/HKEX-941/) | 232.75 B USD | 85.10 HKD | +0.47% | 2.44 M | 0.12 | 12.46 | 0.87 USD | −2.14% | 6.25% | [Communications](/markets/stocks-hong-kong/sectorandindustry-sector/communications/) | Buy |
+| [883](/symbols/HKEX-883/)[CNOOC Limited](/symbols/HKEX-883/) | 179.45 B USD | 26.96 HKD | −3.85% | 65.09 M | 0.77 | 9.69 | 0.36 USD | −11.54% | 4.87% | [Energy minerals](/markets/stocks-hong-kong/sectorandindustry-sector/energy-minerals/) | Buy |
+
+Log in or create a free account to see all componentsLet's go
+
+
+---
+
+EnglishEnglish
+
+Select market data provided by [ICE Data Services](https://www.theice.com/market-data). Select reference data provided by FactSet. Copyright © 2026 FactSet Research Systems Inc.Copyright © 2026, American Bankers Association. CUSIP Database provided by FactSet Research Systems Inc. All rights reserved. SEC fillings and other documents provided by [Quartr](https://www.quartr.com).© 2026 TradingView, Inc. 
+
+More than a product
+
+* [Supercharts](/chart/)
+Screeners
+
+* [Stocks](/screener/)
+* [ETFs](/etf-screener/)
+* [Bonds](/bond-screener/)
+* [Crypto coins](/crypto-coins-screener/)
+* [CEX pairs](/cex-screener/)
+* [DEX pairs](/dex-screener/)
+* [Pine](/pine-screener/)
+Heatmaps
+
+* [Stocks](/heatmap/stock/)
+* [ETFs](/heatmap/etf/)
+* [Crypto coins](/heatmap/crypto/)
+Calendars
+
+* [Economic](/economic-calendar/)
+* [Earnings](/earnings-calendar/)
+* [Dividends](/dividend-calendar/)
+More products
+
+* [Yield Curves](/yield-curves/)
+* [Options](/options/)
+* [Macro Maps](/macro-maps/)
+* [News Flow](/news-flow/)
+* [Pine Script®](https://www.tradingview.com/pine-script-docs/)
+Apps
+
+* [Mobile](/mobile/)
+* [Desktop](/desktop/)
+Community
+
+* [Social network](/social-network/)
+* [Wall of Love](/wall-of-love/)
+* [Refer a friend](/share-your-love/?source=footer&feature=refer_friend)
+* [House Rules](/house-rules/)
+* [Moderators](/moderators/)
+Ideas
+
+* [Trading](/ideas/)
+* [Education](/ideas/?type=education)
+* [Editors' picks](/ideas/editors-picks/)
+Pine Script
+
+* [Indicators & strategies](/scripts/)
+* [Wizards](/pine-wizards/)
+* [Freelancers](/pine-script-freelancers/)
+* [Paid Spaces](/spaces/)
+Tools & subscriptions
+
+* [Features](/features/)
+* [Pricing](/pricing/?source=footer&feature=pricing)
+* [Market data](/data-coverage/)
+* [Gift plans](/gifts/)
+Trading
+
+* [Overview](/trading/)
+* [Top brokers](/brokers/)
+* [Brokers comparison](/brokers/compare/)
+Special offers
+
+* [CME Group futures](/cme/)
+* [Eurex futures](/eurex/)
+* [US stocks bundle](/us-markets-bundle/)
+About company
+
+* [Who we are](/about/)
+* [Space mission](/space-mission/)
+* [Blog](https://www.tradingview.com/blog/en/)
+* [Careers](/careers/)
+* [Media kit](/media-kit/)
+Merch
+
+* [TradingView store](https://tradingviewstore.com/)
+* [Tarot cards for traders](/tarot-reading/)
+* [The C63 TradeTime](/tradetime/)
+Policies & security
+
+* [Terms of Use](/policies/)
+* [Disclaimer](/disclaimer/)
+* [Privacy Policy](/privacy-policy/)
+* [Cookies Policy](/cookies-policy/)
+* [Accessibility Statement](/accessibility/)
+* [Security tips](/security/)
+* [Bug Bounty program](/bounty/)
+* [Status page](https://status.tradingview.com/)
+Business solutions
+
+* [Widgets](/widget/)
+* [Charting libraries](/free-charting-libraries/)
+* [Lightweight Charts™](/lightweight-charts/)
+* [Advanced Charts](/advanced-charts/)
+* [Trading Platform](/trading-platform/)
+Growth opportunities
+
+* [Advertising](/advertising-info/)
+* [Brokerage integration](/brokerage-integration/)
+* [Partner program](/partner-program/)
+* [Education program](/students/)
+Community
+
+* [Social network](/social-network/)
+* [Wall of Love](/wall-of-love/)
+* [Refer a friend](/share-your-love/?source=footer&feature=refer_friend)
+* [House Rules](/house-rules/)
+* [Moderators](/moderators/)
+Ideas
+
+* [Trading](/ideas/)
+* [Education](/ideas/?type=education)
+* [Editors' picks](/ideas/editors-picks/)
+Pine Script
+
+* [Indicators & strategies](/scripts/)
+* [Wizards](/pine-wizards/)
+* [Freelancers](/pine-script-freelancers/)
+* [Paid Spaces](/spaces/)
+Business solutions
+
+* [Widgets](/widget/)
+* [Charting libraries](/free-charting-libraries/)
+* [Lightweight Charts™](/lightweight-charts/)
+* [Advanced Charts](/advanced-charts/)
+* [Trading Platform](/trading-platform/)
+Growth opportunities
+
+* [Advertising](/advertising-info/)
+* [Brokerage integration](/brokerage-integration/)
+* [Partner program](/partner-program/)
+* [Education program](/students/)
+![]()![]()
+ 
+
+
+
+
+
+
