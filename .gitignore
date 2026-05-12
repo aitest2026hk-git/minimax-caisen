@@ -886,16 +886,19 @@
 **/*.tar
 **/*.zip
 
-# ==============================================================================
-# PROJECT SPECIFIC
-# ==============================================================================
-# Add your project-specific ignores here
-# workspace/
-# data/
-# uploads/
-# downloads/
-**/.minimax
-**/.expert
+# Project specific
+# Include dist for dashboard HTML
+!dist/
+dist/index.html
+
+# Data files (only key ones)
+!data/extended_transactions.json
+!data/extended_backtest_results.json
+
+# Code files (include all)
+!code/
+
+# Ignore large data files
 
 # Claude Agent SDK debug files
 **/.claude/debug/
