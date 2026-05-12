@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HSI Blue Chip Rotation Backtest (2018–2026)</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0f0f23;color:#e0e0e0;min-height:100vh;padding:24px}
+.container{max-width:1400px;margin:0 auto}
+.header{text-align:center;padding:36px;background:linear-gradient(135deg,rgba(78,205,196,.12),rgba(255,215,0,.08));border-radius:16px;border:1px solid rgba(78,205,196,.25);margin-bottom:28px}
+.header h1{color:#4ecdc4;font-size:2.4em;margin-bottom:6px}
+.header .sub{color:#aaa;font-size:1em}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-bottom:28px}
+.stat-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:20px;text-align:center}
+.stat-card .label{color:#888;font-size:.85em;margin-bottom:6px}
+.stat-card .value{font-size:1.8em;font-weight:700}
+.stat-card .value.green{color:#4ecdc4}
+.stat-card .value.gold{color:#ffd700}
+.stat-card .value.red{color:#ff6b6b}
+.section{margin-bottom:28px}
+.section h2{color:#4ecdc4;font-size:1.4em;margin-bottom:16px;padding-bottom:8px;border-bottom:1px solid rgba(78,205,196,.2)}
+.chart-wrap{background:rgba(255,255,255,.03);border-radius:12px;padding:20px;border:1px solid rgba(255,255,255,.06);margin-bottom:20px}
+table{width:100%;border-collapse:collapse;font-size:.88em}
+th{background:rgba(78,205,196,.1);color:#4ecdc4;padding:10px 12px;text-align:left;font-weight:600;position:sticky;top:0}
+td{padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.05)}
+tr:hover{background:rgba(78,205,196,.04)}
+.pos{color:#4ecdc4;font-weight:600}
+.neg{color:#ff6b6b;font-weight:600}
+.highlight-row{background:rgba(255,215,0,.06)!important}
+.table-scroll{max-height:600px;overflow-y:auto;border-radius:12px;border:1px solid rgba(255,255,255,.06)}
+.yearly-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.yearly-card{background:rgba(255,255,255,.04);border-radius:10px;padding:14px;text-align:center;border:1px solid rgba(255,255,255,.06)}
+.yearly-card .year{font-size:1.1em;font-weight:700;margin-bottom:4px}
+.yearly-card .ret{font-size:1.3em;font-weight:700}
+.leaderboard{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.lb-item{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:rgba(255,255,255,.03);border-radius:8px;border:1px solid rgba(255,255,255,.05)}
+.lb-item .name{font-weight:600}
+.lb-item .rank{color:#888;margin-right:8px;font-size:.85em}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>📈 HSI Blue Chip Monthly Rotation</h1>
+<div class="sub">Strategy: Buy previous month's top 2 performers → Sell at month end &nbsp;|&nbsp; 25 HSI Blue Chips &nbsp;|&nbsp; 2018-01 → 2026-05</div>
+</div>
+
+<div class="stats-grid" id="statsGrid"></div>
+
+<div class="section">
+<h2>📊 Cumulative Performance (2018–2026)</h2>
+<div class="chart-wrap"><canvas id="cumChart" height="100"></canvas></div>
+</div>
+
+<div class="section">
+<h2>📅 Yearly Returns</h2>
+<div class="yearly-grid" id="yearlyGrid"></div>
+<div class="chart-wrap" style="margin-top:16px"><canvas id="yearlyChart" height="80"></canvas></div>
+</div>
+
+<div class="section">
+<h2>🏆 Stock Leaderboard (Buy & Hold from Jan 2018)</h2>
+<div class="leaderboard" id="leaderboard"></div>
+</div>
+
+<div class="section">
+<h2>📋 Monthly Transaction Log</h2>
+<div class="table-scroll">
+<table id="txTable">
+<thead><tr><th>Month</th><th>Top 1</th><th>Buy</th><th>Sell</th><th>Return</th><th>Top 2</th><th>Buy</th><th>Sell</th><th>Return</th><th>Portfolio</th><th>Cumulative</th></tr></thead>
+<tbody id="txBody"></tbody>
+</table>
+</div>
+</div>
+</div>
+
+<script>
+// ===== DATA =====
+const allData = [{"month": "2018-01", "top1": "建行", "top1_ret": 25.28, "top1_buy": 7.2, "top1_sell": 9.02, "top2": "港交所", "top2_ret": 23.6, "top2_buy": 239.8, "top2_sell": 296.4, "port_ret": 24.44, "cumulative": 346193978480.33}, {"month": "2018-02", "top1": "中石化", "top1_ret": 12.4, "top1_buy": 6.13, "top1_sell": 6.89, "top2": "安踏", "top2_ret": 3.8, "top2_buy": 38.15, "top2_sell": 39.6, "port_ret": 8.1, "cumulative": 374233663397.51}, {"month": "2018-03", "top1": "安踏", "top1_ret": 14.02, "top1_buy": 39.6, "top1_sell": 45.15, "top2": "中石化", "top2_ret": 11.32, "top2_buy": 6.89, "top2_sell": 7.67, "port_ret": 12.67, "cumulative": 421641408421.25}, {"month": "2018-04", "top1": "中海油", "top1_ret": 13.84, "top1_buy": 11.56, "top1_sell": 13.16, "top2": "中石油", "top2_ret": 12.09, "top2_buy": 5.79, "top2_sell": 6.49, "port_ret": 12.97, "cumulative": 476308555765.78}, {"month": "2018-05", "top1": "吉利", "top1_ret": 5.95, "top1_buy": 21.0, "top1_sell": 22.25, "top2": "腾讯", "top2_ret": 2.1, "top2_buy": 360.45, "top2_sell": 368.01, "port_ret": 4.02, "cumulative": 495478953372.94}, {"month": "2018-06", "top1": "中石化", "top1_ret": 7.99, "top1_buy": 7.01, "top1_sell": 7.57, "top2": "中海油", "top2_ret": 1.8, "top2_buy": 13.3, "top2_sell": 13.54, "port_ret": 4.9, "cumulative": 519740321284.22}, {"month": "2018-07", "top1": "创科", "top1_ret": 11.37, "top1_buy": 43.1, "top1_sell": 48.0, "top2": "小米", "top2_ret": 6.02, "top2_buy": 16.6, "top2_sell": 17.6, "port_ret": 8.7, "cumulative": 564939553292.89}, {"month": "2018-08", "top1": "比亚迪", "top1_ret": 22.17, "top1_buy": 15.33, "top1_sell": 18.73, "top2": "中石油", "top2_ret": 9.31, "top2_buy": 5.8, "top2_sell": 6.34, "port_ret": 15.74, "cumulative": 653873202342.55}, {"month": "2018-09", "top1": "中海油", "top1_ret": 12.32, "top1_buy": 13.8, "top1_sell": 15.5, "top2": "平保", "top2_ret": 4.74, "top2_buy": 75.9, "top2_sell": 79.5, "port_ret": 8.53, "cumulative": 709654863441.64}, {"month": "2018-10", "top1": "比亚迪", "top1_ret": 15.45, "top1_buy": 16.93, "top1_sell": 19.55, "top2": "创科", "top2_ret": 11.82, "top2_buy": 37.65, "top2_sell": 42.1, "port_ret": 13.64, "cumulative": 806424721591.22}, {"month": "2018-11", "top1": "小米", "top1_ret": 15.16, "top1_buy": 12.4, "top1_sell": 14.28, "top2": "腾讯", "top2_ret": 13.45, "top2_buy": 253.51, "top2_sell": 287.62, "port_ret": 14.31, "cumulative": 921807288421.89}, {"month": "2018-12", "top1": "中石化", "top1_ret": 17.53, "top1_buy": 5.59, "top1_sell": 6.57, "top2": "国寿", "top2_ret": 16.23, "top2_buy": 16.64, "top2_sell": 19.34, "port_ret": 16.88, "cumulative": 1077395764247.46}, {"month": "2019-01", "top1": "美团", "top1_ret": 21.41, "top1_buy": 43.9, "top1_sell": 53.3, "top2": "新鸿基", "top2_ret": 17.56, "top2_buy": 111.6, "top2_sell": 131.2, "port_ret": 19.49, "cumulative": 1287353358683.91}, {"month": "2019-02", "top1": "小米", "top1_ret": 20.81, "top1_buy": 9.9, "top1_sell": 11.96, "top2": "安踏", "top2_ret": 18.67, "top2_buy": 45.0, "top2_sell": 53.4, "port_ret": 19.74, "cumulative": 1541443134851.45}, {"month": "2019-03", "top1": "比亚迪", "top1_ret": 11.25, "top1_buy": 16.0, "top1_sell": 17.8, "top2": "长实", "top2_ret": 8.64, "top2_buy": 64.25, "top2_sell": 69.8, "port_ret": 9.94, "cumulative": 1694725296420.59}, {"month": "2019-04", "top1": "银娱", "top1_ret": 8.61, "top1_buy": 54.0, "top1_sell": 58.65, "top2": "平保", "top2_ret": 6.37, "top2_buy": 88.7, "top2_sell": 94.35, "port_ret": 7.49, "cumulative": 1821667861546.19}, {"month": "2019-05", "top1": "创科", "top1_ret": 17.49, "top1_buy": 50.9, "top1_sell": 59.8, "top2": "安踏", "top2_ret": 8.38, "top2_buy": 49.5, "top2_sell": 53.65, "port_ret": 12.93, "cumulative": 2057292434810.84}, {"month": "2019-06", "top1": "友邦", "top1_ret": 14.63, "top1_buy": 73.5, "top1_sell": 84.25, "top2": "美团", "top2_ret": 13.79, "top2_buy": 60.2, "top2_sell": 68.5, "port_ret": 14.21, "cumulative": 2349563991952.97}, {"month": "2019-07", "top1": "安踏", "top1_ret": 11.3, "top1_buy": 58.4, "top1_sell": 65.0, "top2": "腾讯", "top2_ret": 4.42, "top2_buy": 325.05, "top2_sell": 339.43, "port_ret": 7.86, "cumulative": 2534306135288.26}, {"month": "2019-08", "top1": "美团", "top1_ret": 16.26, "top1_buy": 63.95, "top1_sell": 74.35, "top2": "工行", "top2_ret": 7.14, "top2_buy": 4.9, "top2_sell": 5.25, "port_ret": 11.7, "cumulative": 2830890389191.72}, {"month": "2019-09", "top1": "安踏", "top1_ret": 18.43, "top1_buy": 64.85, "top1_sell": 76.8, "top2": "创科", "top2_ret": 12.74, "top2_buy": 54.55, "top2_sell": 61.5, "port_ret": 15.58, "cumulative": 3272052731014.88}, {"month": "2019-10", "top1": "美团", "top1_ret": 16.92, "top1_buy": 80.1, "top1_sell": 93.65, "top2": "吉利", "top2_ret": 12.03, "top2_buy": 13.3, "top2_sell": 14.9, "port_ret": 14.47, "cumulative": 3745624021116.12}, {"month": "2019-11", "top1": "美团", "top1_ret": 9.61, "top1_buy": 94.15, "top1_sell": 103.2, "top2": "国寿", "top2_ret": 8.36, "top2_buy": 19.98, "top2_sell": 21.65, "port_ret": 8.99, "cumulative": 4082180964137.34}, {"month": "2019-12", "top1": "小米", "top1_ret": 20.18, "top1_buy": 8.97, "top1_sell": 10.78, "top2": "中海油", "top2_ret": 13.68, "top2_buy": 11.4, "top2_sell": 12.96, "port_ret": 16.93, "cumulative": 4773346870947.27}, {"month": "2020-01", "top1": "比亚迪", "top1_ret": 18.66, "top1_buy": 13.4, "top1_sell": 15.9, "top2": "小米", "top2_ret": 6.86, "top2_buy": 10.78, "top2_sell": 11.52, "port_ret": 12.76, "cumulative": 5382456655777.51}, {"month": "2020-02", "top1": "小米", "top1_ret": 11.15, "top1_buy": 11.3, "top1_sell": 12.56, "top2": "吉利", "top2_ret": 10.88, "top2_buy": 12.5, "top2_sell": 13.86, "port_ret": 11.02, "cumulative": 5975346213947.09}, {"month": "2020-03", "top1": "比亚迪", "top1_ret": 18.3, "top1_buy": 13.75, "top1_sell": 16.27, "top2": "安踏", "top2_ret": 18.14, "top2_buy": 55.4, "top2_sell": 65.45, "port_ret": 18.22, "cumulative": 7064175801332.52}, {"month": "2020-04", "top1": "银娱", "top1_ret": 23.05, "top1_buy": 41.0, "top1_sell": 50.45, "top2": "长实", "top2_ret": 16.25, "top2_buy": 42.15, "top2_sell": 49.0, "port_ret": 19.65, "cumulative": 8452295562914.63}, {"month": "2020-05", "top1": "美团", "top1_ret": 41.33, "top1_buy": 103.8, "top1_sell": 146.7, "top2": "比亚迪", "top2_ret": 34.19, "top2_buy": 14.87, "top2_sell": 19.95, "port_ret": 37.76, "cumulative": 11643966759653.76}, {"month": "2020-06", "top1": "比亚迪", "top1_ret": 23.73, "top1_buy": 19.95, "top1_sell": 24.68, "top2": "腾讯", "top2_ret": 18.88, "top2_buy": 386.63, "top2_sell": 459.64, "port_ret": 21.3, "cumulative": 14124710348687.12}, {"month": "2020-07", "top1": "吉利", "top1_ret": 33.61, "top1_buy": 12.2, "top1_sell": 16.3, "top2": "创科", "top2_ret": 24.32, "top2_buy": 79.15, "top2_sell": 98.4, "port_ret": 28.96, "cumulative": 18215753814711.05}, {"month": "2020-08", "top1": "小米", "top1_ret": 57.3, "top1_buy": 14.94, "top1_sell": 23.5, "top2": "比亚迪", "top2_ret": 52.04, "top2_buy": 26.62, "top2_sell": 40.47, "port_ret": 54.67, "cumulative": 28173473515991.98}, {"month": "2020-09", "top1": "比亚迪", "top1_ret": 26.94, "top1_buy": 40.47, "top1_sell": 51.37, "top2": "工行", "top2_ret": 8.46, "top2_buy": 4.02, "top2_sell": 4.36, "port_ret": 17.7, "cumulative": 33159254075455.61}, {"month": "2020-10", "top1": "安踏", "top1_ret": 23.56, "top1_buy": 85.3, "top1_sell": 105.4, "top2": "美团", "top2_ret": 19.19, "top2_buy": 241.8, "top2_sell": 288.2, "port_ret": 21.38, "cumulative": 40247593158988.0}, {"month": "2020-11", "top1": "吉利", "top1_ret": 34.18, "top1_buy": 16.06, "top1_sell": 21.55, "top2": "汇丰", "top2_ret": 29.08, "top2_buy": 32.15, "top2_sell": 41.5, "port_ret": 31.63, "cumulative": 52979260973845.02}, {"month": "2020-12", "top1": "小米", "top1_ret": 23.55, "top1_buy": 26.75, "top1_sell": 33.05, "top2": "吉利", "top2_ret": 21.38, "top2_buy": 21.75, "top2_sell": 26.4, "port_ret": 22.47, "cumulative": 64881239858959.16}, {"month": "2021-01", "top1": "美团", "top1_ret": 21.02, "top1_buy": 294.0, "top1_sell": 355.8, "top2": "腾讯", "top2_ret": 20.41, "top2_buy": 521.77, "top2_sell": 628.25, "port_ret": 20.71, "cumulative": 78320339433934.62}, {"month": "2021-02", "top1": "银娱", "top1_ret": 21.09, "top1_buy": 58.55, "top1_sell": 70.9, "top2": "中海油", "top2_ret": 20.44, "top2_buy": 7.68, "top2_sell": 9.25, "port_ret": 20.77, "cumulative": 94585828441514.38}, {"month": "2021-03", "top1": "安踏", "top1_ret": 8.56, "top1_buy": 128.5, "top1_sell": 139.5, "top2": "电能", "top2_ret": 6.0, "top2_buy": 43.3, "top2_sell": 45.9, "port_ret": 7.28, "cumulative": 101474010947490.03}, {"month": "2021-04", "top1": "安踏", "top1_ret": 13.71, "top1_buy": 139.3, "top1_sell": 158.4, "top2": "中石油", "top2_ret": 12.81, "top2_buy": 2.81, "top2_sell": 3.17, "port_ret": 13.26, "cumulative": 114930886508004.19}, {"month": "2021-05", "top1": "比亚迪", "top1_ret": 28.29, "top1_buy": 60.33, "top1_sell": 77.4, "top2": "中石油", "top2_ret": 19.24, "top2_buy": 3.17, "top2_sell": 3.78, "port_ret": 23.77, "cumulative": 142244364488898.84}, {"month": "2021-06", "top1": "吉利", "top1_ret": 24.24, "top1_buy": 19.68, "top1_sell": 24.45, "top2": "美团", "top2_ret": 8.17, "top2_buy": 296.2, "top2_sell": 320.4, "port_ret": 16.2, "cumulative": 165293608352656.2}, {"month": "2021-07", "top1": "创科", "top1_ret": 23.21, "top1_buy": 140.0, "top1_sell": 172.5, "top2": "港交所", "top2_ret": 7.17, "top2_buy": 462.8, "top2_sell": 496.0, "port_ret": 15.19, "cumulative": 190408330522092.9}, {"month": "2021-08", "top1": "美团", "top1_ret": 14.75, "top1_buy": 217.0, "top1_sell": 249.0, "top2": "中石油", "top2_ret": 8.21, "top2_buy": 3.41, "top2_sell": 3.69, "port_ret": 11.48, "cumulative": 212265005244779.72}, {"month": "2021-09", "top1": "比亚迪", "top1_ret": 22.06, "top1_buy": 81.0, "top1_sell": 98.87, "top2": "中海油", "top2_ret": 11.83, "top2_buy": 7.78, "top2_sell": 8.7, "port_ret": 16.94, "cumulative": 248225713053636.7}, {"month": "2021-10", "top1": "吉利", "top1_ret": 21.03, "top1_buy": 22.35, "top1_sell": 27.05, "top2": "汇丰", "top2_ret": 15.14, "top2_buy": 40.95, "top2_sell": 47.15, "port_ret": 18.08, "cumulative": 293116712068934.06}, {"month": "2021-11", "top1": "中石化", "top1_ret": 5.83, "top1_buy": 3.43, "top1_sell": 3.63, "top2": "工行", "top2_ret": 5.52, "top2_buy": 4.17, "top2_sell": 4.4, "port_ret": 5.67, "cumulative": 309745943215212.56}, {"month": "2021-12", "top1": "中石油", "top1_ret": 11.82, "top1_buy": 3.47, "top1_sell": 3.88, "top2": "中石化", "top2_ret": 11.17, "top2_buy": 3.67, "top2_sell": 4.08, "port_ret": 11.49, "cumulative": 345346940245743.4}, {"month": "2022-01", "top1": "汇丰", "top1_ret": 17.23, "top1_buy": 47.0, "top1_sell": 55.1, "top2": "中海油", "top2_ret": 16.69, "top2_buy": 8.03, "top2_sell": 9.37, "port_ret": 16.96, "cumulative": 403920309127838.06}, {"month": "2022-02", "top1": "中海油", "top1_ret": 6.4, "top1_buy": 9.37, "top1_sell": 9.97, "top2": "中行", "top2_ret": 4.3, "top2_buy": 3.02, "top2_sell": 3.15, "port_ret": 5.35, "cumulative": 425546313689373.44}, {"month": "2022-03", "top1": "阿里", "top1_ret": 9.69, "top1_buy": 102.2, "top1_sell": 112.1, "top2": "长实", "top2_ret": 8.81, "top2_buy": 49.35, "top2_sell": 53.7, "port_ret": 9.25, "cumulative": 464912506987914.94}, {"month": "2022-04", "top1": "比亚迪", "top1_ret": 18.74, "top1_buy": 78.6, "top1_sell": 93.33, "top2": "美团", "top2_ret": 15.9, "top2_buy": 148.4, "top2_sell": 172.0, "port_ret": 17.32, "cumulative": 545453080812056.4}, {"month": "2022-05", "top1": "吉利", "top1_ret": 20.58, "top1_buy": 12.44, "top1_sell": 15.0, "top2": "国寿", "top2_ret": 13.46, "top2_buy": 12.04, "top2_sell": 13.66, "port_ret": 17.02, "cumulative": 638272634219945.0}, {"month": "2022-06", "top1": "吉利", "top1_ret": 17.37, "top1_buy": 15.2, "top1_sell": 17.84, "top2": "阿里", "top2_ret": 16.56, "top2_buy": 96.0, "top2_sell": 111.9, "port_ret": 16.97, "cumulative": 746558531101341.0}, {"month": "2022-07", "top1": "安踏", "top1_ret": 10.54, "top1_buy": 85.85, "top1_sell": 94.9, "top2": "创科", "top2_ret": 5.79, "top2_buy": 88.1, "top2_sell": 93.2, "port_ret": 8.17, "cumulative": 807516971277565.9}, {"month": "2022-08", "top1": "腾讯", "top1_ret": 8.34, "top1_buy": 286.83, "top1_sell": 310.77, "top2": "美团", "top2_ret": 7.05, "top2_buy": 177.3, "top2_sell": 189.8, "port_ret": 7.7, "cumulative": 869673843133897.1}, {"month": "2022-09", "top1": "银娱", "top1_ret": 6.79, "top1_buy": 43.45, "top1_sell": 46.4, "top2": "创科", "top2_ret": -1.0, "top2_buy": 75.1, "top2_sell": 74.35, "port_ret": 2.9, "cumulative": 894854146137691.0}, {"month": "2022-10", "top1": "国寿", "top1_ret": 37.43, "top1_buy": 8.63, "top1_sell": 11.86, "top2": "安踏", "top2_ret": 33.97, "top2_buy": 67.85, "top2_sell": 90.9, "port_ret": 35.7, "cumulative": 1214315175942213.0}, {"month": "2022-11", "top1": "平保", "top1_ret": 50.16, "top1_buy": 31.8, "top1_sell": 47.75, "top2": "港交所", "top2_ret": 46.27, "top2_buy": 209.2, "top2_sell": 306.0, "port_ret": 48.21, "cumulative": 1799789642220071.0}, {"month": "2022-12", "top1": "比亚迪", "top1_ret": 27.21, "top1_buy": 64.2, "top1_sell": 81.67, "top2": "中石油", "top2_ret": 16.81, "top2_buy": 3.57, "top2_sell": 4.17, "port_ret": 22.01, "cumulative": 2195864133968457.2}, {"month": "2023-01", "top1": "阿里", "top1_ret": 24.75, "top1_buy": 86.25, "top1_sell": 107.6, "top2": "腾讯", "top2_ret": 20.48, "top2_buy": 317.23, "top2_sell": 382.2, "port_ret": 22.62, "cumulative": 2692519593562677.0}, {"month": "2023-02", "top1": "中石化", "top1_ret": 15.71, "top1_buy": 4.01, "top1_sell": 4.64, "top2": "中石油", "top2_ret": 15.38, "top2_buy": 4.03, "top2_sell": 4.65, "port_ret": 15.55, "cumulative": 3111143635492957.5}, {"month": "2023-03", "top1": "阿里", "top1_ret": 15.8, "top1_buy": 86.7, "top1_sell": 100.4, "top2": "国寿", "top2_ret": 15.36, "top2_buy": 13.02, "top2_sell": 15.02, "port_ret": 15.58, "cumulative": 3595900316365549.5}, {"month": "2023-04", "top1": "平保", "top1_ret": 10.42, "top1_buy": 51.35, "top1_sell": 56.7, "top2": "长和", "top2_ret": 7.8, "top2_buy": 48.7, "top2_sell": 52.5, "port_ret": 9.11, "cumulative": 3923515117844672.5}, {"month": "2023-05", "top1": "创科", "top1_ret": 17.21, "top1_buy": 72.65, "top1_sell": 85.15, "top2": "中石油", "top2_ret": 7.11, "top2_buy": 5.06, "top2_sell": 5.42, "port_ret": 12.16, "cumulative": 4400622514012591.5}, {"month": "2023-06", "top1": "安踏", "top1_ret": 13.28, "top1_buy": 80.6, "top1_sell": 91.3, "top2": "美团", "top2_ret": 10.28, "top2_buy": 110.9, "top2_sell": 122.3, "port_ret": 11.78, "cumulative": 4918905095404969.0}, {"month": "2023-07", "top1": "阿里", "top1_ret": 18.9, "top1_buy": 82.0, "top1_sell": 97.5, "top2": "美团", "top2_ret": 18.08, "top2_buy": 123.9, "top2_sell": 146.3, "port_ret": 18.49, "cumulative": 5828448426666591.0}, {"month": "2023-08", "top1": "中海油", "top1_ret": 5.19, "top1_buy": 12.72, "top1_sell": 13.38, "top2": "工行", "top2_ret": 4.72, "top2_buy": 3.6, "top2_sell": 3.77, "port_ret": 4.96, "cumulative": 6117274278859162.0}, {"month": "2023-09", "top1": "建行", "top1_ret": 5.24, "top1_buy": 4.2, "top1_sell": 4.42, "top2": "汇丰", "top2_ret": 4.84, "top2_buy": 58.85, "top2_sell": 61.7, "port_ret": 5.04, "cumulative": 6425613243211666.0}, {"month": "2023-10", "top1": "小米", "top1_ret": 13.61, "top1_buy": 12.34, "top1_sell": 14.02, "top2": "创科", "top2_ret": 10.45, "top2_buy": 71.8, "top2_sell": 79.3, "port_ret": 12.03, "cumulative": 7198612823759030.0}, {"month": "2023-11", "top1": "创科", "top1_ret": 17.49, "top1_buy": 79.2, "top1_sell": 93.05, "top2": "腾讯", "top2_ret": 13.23, "top2_buy": 288.8, "top2_sell": 327.0, "port_ret": 15.36, "cumulative": 8304122703616371.0}, {"month": "2023-12", "top1": "电能", "top1_ret": 11.32, "top1_buy": 40.65, "top1_sell": 45.25, "top2": "新鸿基", "top2_ret": 10.18, "top2_buy": 76.65, "top2_sell": 84.45, "port_ret": 10.75, "cumulative": 9196493198229682.0}, {"month": "2024-01", "top1": "安踏", "top1_ret": 19.92, "top1_buy": 64.0, "top1_sell": 76.75, "top2": "中海油", "top2_ret": 11.23, "top2_buy": 13.0, "top2_sell": 14.46, "port_ret": 15.58, "cumulative": 1.0628968615598388e+16}, {"month": "2024-02", "top1": "创科", "top1_ret": 26.84, "top1_buy": 83.65, "top1_sell": 106.1, "top2": "美团", "top2_ret": 26.77, "top2_buy": 62.95, "top2_sell": 79.8, "port_ret": 26.8, "cumulative": 1.3477813578251378e+16}, {"month": "2024-03", "top1": "美团", "top1_ret": 22.53, "top1_buy": 79.0, "top1_sell": 96.8, "top2": "小米", "top2_ret": 14.92, "top2_buy": 13.0, "top2_sell": 14.94, "port_ret": 18.73, "cumulative": 1.6001852457963032e+16}, {"month": "2024-04", "top1": "腾讯", "top1_ret": 12.36, "top1_buy": 309.0, "top1_sell": 347.2, "top2": "中海油", "top2_ret": 12.03, "top2_buy": 18.12, "top2_sell": 20.3, "port_ret": 12.2, "cumulative": 1.795354713036173e+16}, {"month": "2024-05", "top1": "平保", "top1_ret": 10.63, "top1_buy": 35.75, "top1_sell": 39.55, "top2": "建行", "top2_ret": 8.41, "top2_buy": 5.11, "top2_sell": 5.54, "port_ret": 9.52, "cumulative": 1.9663105227209148e+16}, {"month": "2024-06", "top1": "创科", "top1_ret": 12.22, "top1_buy": 89.2, "top1_sell": 100.1, "top2": "中海油", "top2_ret": 7.18, "top2_buy": 20.9, "top2_sell": 22.4, "port_ret": 9.7, "cumulative": 2.1570108340805572e+16}, {"month": "2024-07", "top1": "电能", "top1_ret": 17.04, "top1_buy": 42.55, "top1_sell": 49.8, "top2": "长和", "top2_ret": 10.96, "top2_buy": 36.95, "top2_sell": 41.0, "port_ret": 14.0, "cumulative": 2.4589873218192028e+16}, {"month": "2024-08", "top1": "国寿", "top1_ret": 30.6, "top1_buy": 11.96, "top1_sell": 15.62, "top2": "安踏", "top2_ret": 23.38, "top2_buy": 76.55, "top2_sell": 94.45, "port_ret": 26.99, "cumulative": 3.122734592123873e+16}, {"month": "2024-09", "top1": "美团", "top1_ret": 45.15, "top1_buy": 118.5, "top1_sell": 172.0, "top2": "吉利", "top2_ret": 39.68, "top2_buy": 8.72, "top2_sell": 12.18, "port_ret": 42.41, "cumulative": 4.4471890457463416e+16}, {"month": "2024-10", "top1": "小米", "top1_ret": 18.67, "top1_buy": 22.5, "top1_sell": 26.7, "top2": "吉利", "top2_ret": 10.16, "top2_buy": 12.4, "top2_sell": 13.66, "port_ret": 14.41, "cumulative": 5.088205993814055e+16}, {"month": "2024-11", "top1": "工行", "top1_ret": 14.22, "top1_buy": 4.57, "top1_sell": 5.22, "top2": "中石油", "top2_ret": 11.27, "top2_buy": 5.5, "top2_sell": 6.12, "port_ret": 12.75, "cumulative": 5.7368485100415864e+16}, {"month": "2024-12", "top1": "小米", "top1_ret": 22.65, "top1_buy": 28.25, "top1_sell": 34.65, "top2": "中海油", "top2_ret": 11.18, "top2_buy": 17.18, "top2_sell": 19.1, "port_ret": 16.92, "cumulative": 6.70725532985388e+16}, {"month": "2025-01", "top1": "比亚迪", "top1_ret": 36.82, "top1_buy": 90.53, "top1_sell": 123.87, "top2": "中行", "top2_ret": 12.21, "top2_buy": 3.93, "top2_sell": 4.41, "port_ret": 24.52, "cumulative": 8.351628814428824e+16}, {"month": "2025-02", "top1": "阿里", "top1_ret": 37.76, "top1_buy": 92.55, "top1_sell": 127.5, "top2": "小米", "top2_ret": 33.29, "top2_buy": 38.9, "top2_sell": 51.85, "port_ret": 35.53, "cumulative": 1.131870554794154e+17}, {"month": "2025-03", "top1": "长和", "top1_ret": 12.04, "top1_buy": 39.05, "top1_sell": 43.75, "top2": "安踏", "top2_ret": 6.73, "top2_buy": 86.15, "top2_sell": 91.95, "port_ret": 9.38, "cumulative": 1.2380869689027405e+17}, {"month": "2025-04", "top1": "国寿", "top1_ret": 11.9, "top1_buy": 14.28, "top1_sell": 15.98, "top2": "中石油", "top2_ret": 10.76, "top2_buy": 5.95, "top2_sell": 6.59, "port_ret": 11.33, "cumulative": 1.3783688117377989e+17}, {"month": "2025-05", "top1": "国寿", "top1_ret": 19.7, "top1_buy": 15.74, "top1_sell": 18.84, "top2": "银娱", "top2_ret": 17.19, "top2_buy": 28.5, "top2_sell": 33.4, "port_ret": 18.44, "cumulative": 1.632595377862621e+17}, {"month": "2025-06", "top1": "国寿", "top1_ret": 23.64, "top1_buy": 18.4, "top1_sell": 22.75, "top2": "小米", "top2_ret": 19.9, "top2_buy": 50.0, "top2_sell": 59.95, "port_ret": 21.77, "cumulative": 1.9880220514401878e+17}, {"month": "2025-07", "top1": "腾讯", "top1_ret": 8.27, "top1_buy": 508.0, "top1_sell": 550.0, "top2": "安踏", "top2_ret": 6.73, "top2_buy": 89.95, "top2_sell": 96.0, "port_ret": 7.5, "cumulative": 2.1370608380914787e+17}, {"month": "2025-08", "top1": "吉利", "top1_ret": 11.01, "top1_buy": 17.62, "top1_sell": 19.56, "top2": "腾讯", "top2_ret": 8.16, "top2_buy": 551.5, "top2_sell": 596.5, "port_ret": 9.58, "cumulative": 2.3418957738618e+17}, {"month": "2025-09", "top1": "阿里", "top1_ret": 33.08, "top1_buy": 133.0, "top1_sell": 177.0, "top2": "中石油", "top2_ret": 12.96, "top2_buy": 7.1, "top2_sell": 8.02, "port_ret": 23.02, "cumulative": 2.8810054882767933e+17}, {"month": "2025-10", "top1": "国寿", "top1_ret": 8.48, "top1_buy": 24.76, "top1_sell": 26.86, "top2": "中石油", "top2_ret": 7.16, "top2_buy": 8.1, "top2_sell": 8.68, "port_ret": 7.82, "cumulative": 3.1063277099296826e+17}, {"month": "2025-11", "top1": "长和", "top1_ret": 6.7, "top1_buy": 51.5, "top1_sell": 54.95, "top2": "建行", "top2_ret": 6.1, "top2_buy": 7.7, "top2_sell": 8.17, "port_ret": 6.4, "cumulative": 3.305178196201675e+17}, {"month": "2025-12", "top1": "国寿", "top1_ret": 27.58, "top1_buy": 27.34, "top1_sell": 34.88, "top2": "创科", "top2_ret": 18.46, "top2_buy": 89.9, "top2_sell": 106.5, "port_ret": 23.02, "cumulative": 4.0660897171835904e+17}, {"month": "2026-01", "top1": "新鸿基", "top1_ret": 32.46, "top1_buy": 94.9, "top1_sell": 125.7, "top2": "创科", "top2_ret": 19.81, "top2_buy": 106.5, "top2_sell": 127.6, "port_ret": 26.13, "cumulative": 5.1287097561844256e+17}, {"month": "2026-02", "top1": "新鸿基", "top1_ret": 17.46, "top1_buy": 124.3, "top1_sell": 146.0, "top2": "比亚迪", "top2_ret": 13.76, "top2_buy": 93.0, "top2_sell": 105.8, "port_ret": 15.61, "cumulative": 5.92933215861541e+17}, {"month": "2026-03", "top1": "吉利", "top1_ret": 31.16, "top1_buy": 15.95, "top1_sell": 20.92, "top2": "中石油", "top2_ret": 13.49, "top2_buy": 10.6, "top2_sell": 12.03, "port_ret": 22.33, "cumulative": 7.253068626705422e+17}, {"month": "2026-04", "top1": "汇丰", "top1_ret": 8.51, "top1_buy": 129.2, "top1_sell": 140.2, "top2": "创科", "top2_ret": 8.26, "top2_buy": 112.6, "top2_sell": 121.9, "port_ret": 8.39, "cumulative": 7.861356552138717e+17}, {"month": "2026-05", "top1": "中石油", "top1_ret": 2.59, "top1_buy": 10.8, "top1_sell": 11.08, "top2": "平保", "top2_ret": 1.7, "top2_buy": 64.55, "top2_sell": 65.65, "port_ret": 2.15, "cumulative": 8.030245828465014e+17}];
+
+// Filter 2018+
+const data = allData.filter(r => r.month >= '2018-01');
+
+// Recalculate cumulative from $100k at Jan 2018
+let cum = 100000;
+const processed = data.map(r => {
+  cum *= (1 + r.port_ret / 100);
+  return { ...r, cum: cum };
+});
+
+// ===== STATS =====
+const totalRet = (processed[processed.length - 1].cum / 100000 - 1) * 100;
+const nYears = processed.length / 12;
+const annRet = (Math.pow(processed[processed.length - 1].cum / 100000, 1 / nYears) - 1) * 100;
+const wins = processed.filter(r => r.port_ret > 0).length;
+const best = processed.reduce((a, b) => a.port_ret > b.port_ret ? a : b);
+const worst = processed.reduce((a, b) => a.port_ret < b.port_ret ? a : b);
+
+const statsHTML = [
+  { label: 'Initial Investment', value: '$100,000', cls: '' },
+  { label: 'Final Value', value: '$' + Math.round(processed[processed.length - 1].cum).toLocaleString(), cls: 'gold' },
+  { label: 'Total Return', value: (totalRet / 1000).toFixed(1) + 'x (' + totalRet.toFixed(0) + '%)', cls: 'green' },
+  { label: 'Annualized Return', value: annRet.toFixed(1) + '%', cls: 'green' },
+  { label: 'Win Rate', value: wins + '/' + processed.length + ' (' + (wins / processed.length * 100).toFixed(1) + '%)', cls: 'green' },
+  { label: 'Best Month', value: best.month + ' (+' + best.port_ret.toFixed(1) + '%)', cls: 'green' },
+  { label: 'Worst Month', value: worst.month + ' (' + worst.port_ret.toFixed(1) + '%)', cls: 'red' },
+  { label: 'Stocks Tracked', value: '25 HSI Blue Chips', cls: '' },
+].map(s => `<div class="stat-card"><div class="label">${s.label}</div><div class="value ${s.cls}">${s.value}</div></div>`).join('');
+document.getElementById('statsGrid').innerHTML = statsHTML;
+
+// ===== CUMULATIVE CHART =====
+new Chart(document.getElementById('cumChart'), {
+  type: 'line',
+  data: {
+    labels: processed.map(r => r.month),
+    datasets: [{
+      label: 'Portfolio Value ($)',
+      data: processed.map(r => r.cum),
+      borderColor: '#4ecdc4',
+      backgroundColor: 'rgba(78,205,196,.08)',
+      fill: true,
+      tension: 0.3,
+      pointRadius: 0,
+      borderWidth: 2
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { ticks: { color: '#666', maxTicksLimit: 16 }, grid: { color: 'rgba(255,255,255,.04)' } },
+      y: {
+        ticks: { color: '#666', callback: v => '$' + (v >= 1e6 ? (v / 1e6).toFixed(1) + 'M' : v >= 1e3 ? (v / 1e3).toFixed(0) + 'K' : v) },
+        grid: { color: 'rgba(255,255,255,.04)' }
+      }
+    }
+  }
+});
+
+// ===== YEARLY =====
+const years = {};
+processed.forEach(r => {
+  const y = r.month.slice(0, 4);
+  if (!years[y]) years[y] = [];
+  years[y].push(r);
+});
+
+const yearlyRet = {};
+let prevEnd = 100000;
+Object.keys(years).sort().forEach(y => {
+  const yd = years[y];
+  const start = yd[0].cum / (1 + yd[0].port_ret / 100);
+  const end = yd[yd.length - 1].cum;
+  yearlyRet[y] = (end / start - 1) * 100;
+  prevEnd = end;
+});
+
+document.getElementById('yearlyGrid').innerHTML = Object.entries(yearlyRet).map(([y, r]) => {
+  const cls = r >= 0 ? 'pos' : 'neg';
+  return `<div class="yearly-card"><div class="year">${y}</div><div class="ret ${cls}">${r >= 0 ? '+' : ''}${r.toFixed(1)}%</div></div>`;
+}).join('');
+
+new Chart(document.getElementById('yearlyChart'), {
+  type: 'bar',
+  data: {
+    labels: Object.keys(yearlyRet),
+    datasets: [{
+      data: Object.values(yearlyRet),
+      backgroundColor: Object.values(yearlyRet).map(v => v >= 0 ? 'rgba(78,205,196,.6)' : 'rgba(255,107,107,.6)'),
+      borderRadius: 4
+    }]
+  },
+  options: {
+    responsive: true,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { ticks: { color: '#888' }, grid: { display: false } },
+      y: { ticks: { color: '#666', callback: v => v + '%' }, grid: { color: 'rgba(255,255,255,.04)' } }
+    }
+  }
+});
+
+// ===== LEADERBOARD =====
+const stockTotals = {"腾讯": -19.77, "阿里": -46.31, "美团": -18.31, "小米": 19.08, "中移动": 16.34, "中海油": 134.84, "中石油": 371.15, "中石化": 187.41, "建行": 19.7, "工行": 177.38, "中行": 73.14, "平保": -32.29, "友邦": -13.48, "汇丰": 121.91, "港交所": 41.01, "国寿": 413.29, "新鸿基": -0.27, "长实": -33.48, "长和": -30.88, "电能": -1.28, "银娱": -60.84, "创科": 453.05, "比亚迪": 5191.99, "安踏": 566.71, "吉利": 3568.46};
+const lbSorted = Object.entries(stockTotals).sort((a, b) => b[1] - a[1]);
+document.getElementById('leaderboard').innerHTML = lbSorted.map(([name, ret], i) => {
+  const cls = ret >= 0 ? 'pos' : 'neg';
+  const medal = i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : (i + 1) + '.';
+  return `<div class="lb-item"><span><span class="rank">${medal}</span><span class="name">${name}</span></span><span class="${cls}">${ret >= 0 ? '+' : ''}${ret.toFixed(1)}%</span></div>`;
+}).join('');
+
+// ===== TABLE =====
+document.getElementById('txBody').innerHTML = processed.map(r => {
+  const isOct24 = r.month === '2024-10';
+  const cls = isOct24 ? 'highlight-row' : '';
+  const p1 = r.top1_ret >= 0 ? 'pos' : 'neg';
+  const p2 = r.top2_ret >= 0 ? 'pos' : 'neg';
+  const pp = r.port_ret >= 0 ? 'pos' : 'neg';
+  return `<tr class="${cls}">
+    <td>${r.month}</td>
+    <td>${r.top1}</td><td>$${r.top1_buy.toFixed(2)}</td><td>$${r.top1_sell.toFixed(2)}</td><td class="${p1}">${r.top1_ret >= 0 ? '+' : ''}${r.top1_ret.toFixed(2)}%</td>
+    <td>${r.top2}</td><td>$${r.top2_buy.toFixed(2)}</td><td>$${r.top2_sell.toFixed(2)}</td><td class="${p2}">${r.top2_ret >= 0 ? '+' : ''}${r.top2_ret.toFixed(2)}%</td>
+    <td class="${pp}">${r.port_ret >= 0 ? '+' : ''}${r.port_ret.toFixed(2)}%</td>
+    <td>$${Math.round(r.cum).toLocaleString()}</td>
+  </tr>`;
+}).join('');
+</script>
+</body>
+</html>
