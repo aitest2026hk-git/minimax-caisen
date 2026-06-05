@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>HSI Blue Chip Momentum Rotation Backtest</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#0f172a;--s:#1e293b;--s2:#334155;--b:#475569;--t:#e2e8f0;--t2:#94a3b8;--a:#3b82f6;--g:#22c55e;--r:#ef4444}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--t);font-family:'Inter',-apple-system,sans-serif;padding:24px}
+.c{max-width:1400px;margin:0 auto}
+h1{font-size:28px;margin-bottom:4px}.sub{color:var(--t2);margin-bottom:32px;font-size:14px}
+.g{display:grid;gap:16px;margin-bottom:24px}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:900px){.g4{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.g4,.g2{grid-template-columns:1fr}}
+.cd{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:20px}
+.cd h3{color:var(--t2);font-size:12px;text-transform:uppercase;letter-spacing:1px;margin-bottom:8px}
+.cd .v{font-size:32px;font-weight:800}.cd .d{color:var(--t2);font-size:13px;margin-top:4px}
+.p{color:var(--g)}.n{color:var(--r)}
+.cc{background:var(--s);border:1px solid var(--b);border-radius:12px;padding:24px;margin-bottom:24px}
+.cc h2{font-size:18px;margin-bottom:16px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--s2);color:var(--t2);text-transform:uppercase;font-size:11px;letter-spacing:1px;padding:10px 12px;text-align:left;position:sticky;top:0}
+td{padding:8px 12px;border-bottom:1px solid var(--b)}tr:hover td{background:rgba(59,130,246,.05)}
+.tw{max-height:600px;overflow-y:auto;border-radius:8px;border:1px solid var(--b)}
+.sb{background:var(--s);border:1px solid var(--a);border-radius:12px;padding:20px;margin-bottom:24px}
+.sb h2{color:var(--a);margin-bottom:8px}.sb p{color:var(--t2);line-height:1.7}
+.ft{text-align:center;color:var(--t2);font-size:12px;margin-top:40px;padding-top:20px;border-top:1px solid var(--b)}
+canvas{max-height:400px}
+</style></head><body><div class="c">
+
+<h1>📊 HSI Blue Chip Momentum Rotation Backtest</h1>
+<p class="sub">Select top 2 by <strong>previous month's return</strong> → buy open → sell close | 2020-01 → 2026-06 | 26 stocks | Unadjusted prices</p>
+
+<div class="sb"><h2>📐 Strategy Rules</h2><p>
+<strong>Universe:</strong> 26 HSI blue chip constituents<br>
+<strong>Signal:</strong> Rank all stocks by previous month's return (open→close)<br>
+<strong>Selection:</strong> Pick the top 2 performers from the <em>previous</em> month<br>
+<strong>Execution:</strong> Buy both at equal weight at this month's open, sell at this month's close<br>
+<strong>Rebalance:</strong> Monthly rotation — no transaction costs or slippage</p></div>
+
+<div class="g g4">
+<div class="cd"><h3>Total Return</h3><div class="v p">+228.2%</div><div class="d">$100 → $328.2</div></div>
+<div class="cd"><h3>Annualized Return</h3><div class="v p">+20.1%</div><div class="d">78 months</div></div>
+<div class="cd"><h3>Win Rate</h3><div class="v">59.0%</div><div class="d">Streak: 8W / 4L</div></div>
+<div class="cd"><h3>Max Drawdown</h3><div class="v n">36.2%</div><div class="d">Sharpe: 0.73</div></div>
+</div>
+
+<div class="g g2">
+<div class="cc"><h2>📈 Cumulative Return</h2><canvas id="c1"></canvas></div>
+<div class="cc"><h2>📊 Monthly Returns</h2><canvas id="c2"></canvas></div>
+</div>
+<div class="g g2">
+<div class="cc"><h2>📉 Drawdown</h2><canvas id="c3"></canvas></div>
+<div class="cc"><h2>📅 Yearly Performance</h2><canvas id="c4"></canvas></div>
+</div>
+
+<div class="cc"><h2>📅 Yearly Summary</h2><div class="tw"><table>
+<thead><tr><th>Year</th><th>Return</th><th>Win Rate</th><th>Best</th><th>Worst</th></tr></thead>
+<tbody><tr><td><strong>2020</strong></td><td style="color:#22c55e;font-weight:700">+54.8%</td><td>8/12</td><td>2020-07 (+15.4%)</td><td>2020-03 (-15.3%)</td></tr>
+<tr><td><strong>2021</strong></td><td style="color:#ef4444;font-weight:700">-29.6%</td><td>4/12</td><td>2021-05 (+7.7%)</td><td>2021-12 (-10.7%)</td></tr>
+<tr><td><strong>2022</strong></td><td style="color:#22c55e;font-weight:700">+7.0%</td><td>7/12</td><td>2022-06 (+14.8%)</td><td>2022-09 (-15.4%)</td></tr>
+<tr><td><strong>2023</strong></td><td style="color:#ef4444;font-weight:700">-4.8%</td><td>5/12</td><td>2023-01 (+12.2%)</td><td>2023-08 (-11.6%)</td></tr>
+<tr><td><strong>2024</strong></td><td style="color:#22c55e;font-weight:700">+81.0%</td><td>9/12</td><td>2024-03 (+16.1%)</td><td>2024-06 (-6.8%)</td></tr>
+<tr><td><strong>2025</strong></td><td style="color:#22c55e;font-weight:700">+71.4%</td><td>9/12</td><td>2025-02 (+35.5%)</td><td>2025-10 (-4.2%)</td></tr>
+<tr><td><strong>2026</strong></td><td style="color:#ef4444;font-weight:700">-4.7%</td><td>4/6</td><td>2026-01 (+11.6%)</td><td>2026-03 (-15.1%)</td></tr>
+</tbody></table></div></div>
+
+<div class="g g2">
+<div class="cc"><h2>🏆 Stock Leaderboard</h2><div class="tw" style="max-height:400px"><table>
+<thead><tr><th>Stock</th><th>×</th><th>Avg Ret</th><th></th></tr></thead>
+<tbody><tr><td><strong>比亚迪</strong></td><td>18</td><td style="color:#22c55e;font-weight:600">+4.16%</td><td><div style="background:linear-gradient(90deg,#3b82f6 100.0%,transparent 100.0%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>小米</strong></td><td>15</td><td style="color:#22c55e;font-weight:600">+4.72%</td><td><div style="background:linear-gradient(90deg,#3b82f6 83.33333333333334%,transparent 83.33333333333334%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>吉利</strong></td><td>12</td><td style="color:#22c55e;font-weight:600">+4.01%</td><td><div style="background:linear-gradient(90deg,#3b82f6 66.66666666666666%,transparent 66.66666666666666%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>美团</strong></td><td>11</td><td style="color:#22c55e;font-weight:600">+4.69%</td><td><div style="background:linear-gradient(90deg,#3b82f6 61.111111111111114%,transparent 61.111111111111114%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>创科</strong></td><td>11</td><td style="color:#22c55e;font-weight:600">+0.42%</td><td><div style="background:linear-gradient(90deg,#3b82f6 61.111111111111114%,transparent 61.111111111111114%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>中海油</strong></td><td>9</td><td style="color:#ef4444;font-weight:600">-0.05%</td><td><div style="background:linear-gradient(90deg,#3b82f6 50.0%,transparent 50.0%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>汇丰</strong></td><td>9</td><td style="color:#22c55e;font-weight:600">+1.51%</td><td><div style="background:linear-gradient(90deg,#3b82f6 50.0%,transparent 50.0%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>中石油</strong></td><td>9</td><td style="color:#ef4444;font-weight:600">-1.17%</td><td><div style="background:linear-gradient(90deg,#3b82f6 50.0%,transparent 50.0%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>腾讯</strong></td><td>7</td><td style="color:#22c55e;font-weight:600">+1.00%</td><td><div style="background:linear-gradient(90deg,#3b82f6 38.88888888888889%,transparent 38.88888888888889%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>阿里</strong></td><td>7</td><td style="color:#ef4444;font-weight:600">-2.60%</td><td><div style="background:linear-gradient(90deg,#3b82f6 38.88888888888889%,transparent 38.88888888888889%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>国寿</strong></td><td>7</td><td style="color:#22c55e;font-weight:600">+2.75%</td><td><div style="background:linear-gradient(90deg,#3b82f6 38.88888888888889%,transparent 38.88888888888889%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>安踏</strong></td><td>6</td><td style="color:#22c55e;font-weight:600">+4.04%</td><td><div style="background:linear-gradient(90deg,#3b82f6 33.33333333333333%,transparent 33.33333333333333%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>新鸿基</strong></td><td>5</td><td style="color:#22c55e;font-weight:600">+5.90%</td><td><div style="background:linear-gradient(90deg,#3b82f6 27.77777777777778%,transparent 27.77777777777778%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>银娱</strong></td><td>4</td><td style="color:#ef4444;font-weight:600">-3.93%</td><td><div style="background:linear-gradient(90deg,#3b82f6 22.22222222222222%,transparent 22.22222222222222%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+<tr><td><strong>中电信</strong></td><td>4</td><td style="color:#ef4444;font-weight:600">-5.27%</td><td><div style="background:linear-gradient(90deg,#3b82f6 22.22222222222222%,transparent 22.22222222222222%);height:18px;border-radius:4px;min-width:4px"></div></td></tr>
+</tbody></table></div></div>
+<div class="cc"><h2>🎯 Selection Frequency</h2><canvas id="c5"></canvas></div>
+</div>
+
+<div class="cc"><h2>📋 Monthly Detail (78 months)</h2><div class="tw" style="max-height:500px"><table>
+<thead><tr><th>Month</th><th>Signal (prev)</th><th>Top 1 Exec</th><th>Top 2 Exec</th><th>Port%</th><th>Cum%</th></tr></thead>
+<tbody><tr><td>2020-01</td><td>小米(+20.2%) + 中海油(+13.7%)</td><td>小米 $10.8→$11.5 (+6.9%)</td><td>中海油 $13.0→$11.9 (-8.5%)</td><td style="color:#ef4444;font-weight:700">-0.81%</td><td>99.2%</td></tr>
+<tr><td>2020-02</td><td>小米(+6.9%) + 比亚迪(+5.8%)</td><td>小米 $11.3→$12.6 (+11.2%)</td><td>比亚迪 $13.4→$15.9 (+18.7%)</td><td style="color:#22c55e;font-weight:700">+14.90%</td><td>114.0%</td></tr>
+<tr><td>2020-03</td><td>比亚迪(+18.7%) + 小米(+11.2%)</td><td>比亚迪 $15.7→$13.5 (-13.7%)</td><td>小米 $12.6→$10.4 (-16.9%)</td><td style="color:#ef4444;font-weight:700">-15.31%</td><td>96.5%</td></tr>
+<tr><td>2020-04</td><td>建行(+0.6%) + 工行(-0.4%)</td><td>建行 $6.2→$6.3 (+1.4%)</td><td>工行 $5.2→$5.3 (+1.5%)</td><td style="color:#22c55e;font-weight:700">+1.49%</td><td>98.0%</td></tr>
+<tr><td>2020-05</td><td>银娱(+23.1%) + 比亚迪(+18.3%)</td><td>银娱 $50.5→$52.3 (+3.7%)</td><td>比亚迪 $16.3→$14.5 (-10.9%)</td><td style="color:#ef4444;font-weight:700">-3.60%</td><td>94.4%</td></tr>
+<tr><td>2020-06</td><td>美团(+41.3%) + 小米(+17.8%)</td><td>美团 $145.0→$171.9 (+18.6%)</td><td>小米 $12.2→$12.8 (+5.2%)</td><td style="color:#22c55e;font-weight:700">+11.90%</td><td>105.7%</td></tr>
+<tr><td>2020-07</td><td>比亚迪(+34.2%) + 腾讯(+18.9%)</td><td>比亚迪 $19.9→$24.7 (+23.7%)</td><td>腾讯 $459.6→$492.3 (+7.1%)</td><td style="color:#22c55e;font-weight:700">+15.41%</td><td>122.0%</td></tr>
+<tr><td>2020-08</td><td>吉利(+33.6%) + 比亚迪(+23.7%)</td><td>吉利 $16.3→$16.4 (+0.6%)</td><td>比亚迪 $24.6→$25.7 (+4.2%)</td><td style="color:#22c55e;font-weight:700">+2.40%</td><td>124.9%</td></tr>
+<tr><td>2020-09</td><td>小米(+57.3%) + 美团(+27.8%)</td><td>小米 $23.8→$20.4 (-14.1%)</td><td>美团 $256.2→$241.8 (-5.6%)</td><td style="color:#ef4444;font-weight:700">-9.85%</td><td>112.6%</td></tr>
+<tr><td>2020-10</td><td>比亚迪(+52.0%) + 创科(+6.0%)</td><td>比亚迪 $40.5→$51.4 (+26.9%)</td><td>创科 $101.6→$103.4 (+1.8%)</td><td style="color:#22c55e;font-weight:700">+14.35%</td><td>128.8%</td></tr>
+<tr><td>2020-11</td><td>比亚迪(+26.9%) + 美团(+19.2%)</td><td>比亚迪 $51.6→$60.7 (+17.7%)</td><td>美团 $291.0→$290.0 (-0.3%)</td><td style="color:#22c55e;font-weight:700">+8.68%</td><td>139.9%</td></tr>
+<tr><td>2020-12</td><td>吉利(+34.2%) + 汇丰(+29.1%)</td><td>吉利 $21.8→$26.4 (+21.4%)</td><td>汇丰 $40.7→$40.6 (-0.1%)</td><td style="color:#22c55e;font-weight:700">+10.63%</td><td>154.8%</td></tr>
+<tr><td>2021-01</td><td>小米(+23.6%) + 吉利(+21.4%)</td><td>小米 $33.0→$29.2 (-11.7%)</td><td>吉利 $26.4→$28.4 (+7.4%)</td><td style="color:#ef4444;font-weight:700">-2.13%</td><td>151.5%</td></tr>
+<tr><td>2021-02</td><td>美团(+21.0%) + 腾讯(+20.4%)</td><td>美团 $369.0→$340.0 (-7.9%)</td><td>腾讯 $643.5→$610.7 (-5.1%)</td><td style="color:#ef4444;font-weight:700">-6.47%</td><td>141.7%</td></tr>
+<tr><td>2021-03</td><td>银娱(+21.1%) + 中海油(+20.4%)</td><td>银娱 $72.0→$70.0 (-2.8%)</td><td>中海油 $9.4→$8.1 (-13.4%)</td><td style="color:#ef4444;font-weight:700">-8.10%</td><td>130.2%</td></tr>
+<tr><td>2021-04</td><td>创科(+11.4%) + 工行(+9.8%)</td><td>创科 $134.2→$141.6 (+5.5%)</td><td>工行 $5.6→$5.1 (-9.3%)</td><td style="color:#ef4444;font-weight:700">-1.90%</td><td>127.8%</td></tr>
+<tr><td>2021-05</td><td>安踏(+8.6%) + 汇丰(+7.4%)</td><td>安踏 $139.3→$158.4 (+13.7%)</td><td>汇丰 $48.5→$49.3 (+1.8%)</td><td style="color:#22c55e;font-weight:700">+7.73%</td><td>137.6%</td></tr>
+<tr><td>2021-06</td><td>小米(+18.9%) + 安踏(+13.7%)</td><td>小米 $29.2→$27.0 (-7.7%)</td><td>安踏 $159.4→$182.8 (+14.7%)</td><td style="color:#22c55e;font-weight:700">+3.49%</td><td>142.4%</td></tr>
+<tr><td>2021-07</td><td>比亚迪(+28.3%) + 吉利(+24.2%)</td><td>比亚迪 $77.4→$79.7 (+2.9%)</td><td>吉利 $24.4→$25.9 (+6.1%)</td><td style="color:#22c55e;font-weight:700">+4.53%</td><td>148.9%</td></tr>
+<tr><td>2021-08</td><td>中电信(+8.6%) + 港交所(+7.2%)</td><td>中电信 $3.1→$2.7 (-13.7%)</td><td>港交所 $510.5→$490.8 (-3.9%)</td><td style="color:#ef4444;font-weight:700">-8.75%</td><td>135.9%</td></tr>
+<tr><td>2021-09</td><td>创科(+23.2%) + 美团(+14.8%)</td><td>创科 $172.5→$155.1 (-10.1%)</td><td>美团 $249.0→$246.6 (-1.0%)</td><td style="color:#ef4444;font-weight:700">-5.53%</td><td>128.4%</td></tr>
+<tr><td>2021-10</td><td>中海油(+11.8%) + 中石油(+8.2%)</td><td>中海油 $8.7→$8.6 (-1.4%)</td><td>中石油 $3.7→$3.8 (+1.9%)</td><td style="color:#22c55e;font-weight:700">+0.26%</td><td>128.7%</td></tr>
+<tr><td>2021-11</td><td>比亚迪(+22.1%) + 吉利(+21.0%)</td><td>比亚迪 $97.3→$102.1 (+4.9%)</td><td>吉利 $27.4→$23.1 (-15.4%)</td><td style="color:#ef4444;font-weight:700">-5.21%</td><td>122.0%</td></tr>
+<tr><td>2021-12</td><td>比亚迪(+4.9%) + 安踏(+3.3%)</td><td>比亚迪 $103.1→$88.9 (-13.8%)</td><td>安踏 $126.5→$116.9 (-7.6%)</td><td style="color:#ef4444;font-weight:700">-10.68%</td><td>109.0%</td></tr>
+<tr><td>2022-01</td><td>长实(+10.6%) + 汇丰(+8.3%)</td><td>长实 $49.3→$51.9 (+5.2%)</td><td>汇丰 $47.0→$55.1 (+17.2%)</td><td style="color:#22c55e;font-weight:700">+11.20%</td><td>121.2%</td></tr>
+<tr><td>2022-02</td><td>汇丰(+17.2%) + 中海油(+16.7%)</td><td>汇丰 $55.1→$54.1 (-1.8%)</td><td>中海油 $9.4→$10.0 (+6.4%)</td><td style="color:#22c55e;font-weight:700">+2.29%</td><td>123.9%</td></tr>
+<tr><td>2022-03</td><td>中石油(+7.5%) + 比亚迪(+7.0%)</td><td>中石油 $4.2→$4.1 (-2.6%)</td><td>比亚迪 $80.8→$74.8 (-7.4%)</td><td style="color:#ef4444;font-weight:700">-5.03%</td><td>117.7%</td></tr>
+<tr><td>2022-04</td><td>阿里(+9.7%) + 长实(+8.8%)</td><td>阿里 $106.8→$102.1 (-4.4%)</td><td>长实 $54.0→$53.4 (-1.2%)</td><td style="color:#ef4444;font-weight:700">-2.80%</td><td>114.4%</td></tr>
+<tr><td>2022-05</td><td>美团(+15.9%) + 比亚迪(+6.6%)</td><td>美团 $172.0→$187.0 (+8.7%)</td><td>比亚迪 $78.6→$93.3 (+18.7%)</td><td style="color:#22c55e;font-weight:700">+13.73%</td><td>130.1%</td></tr>
+<tr><td>2022-06</td><td>吉利(+20.6%) + 比亚迪(+18.7%)</td><td>吉利 $15.2→$17.8 (+17.4%)</td><td>比亚迪 $93.3→$104.7 (+12.1%)</td><td style="color:#22c55e;font-weight:700">+14.76%</td><td>149.3%</td></tr>
+<tr><td>2022-07</td><td>吉利(+17.4%) + 阿里(+16.6%)</td><td>吉利 $17.8→$15.5 (-13.1%)</td><td>阿里 $111.9→$93.1 (-16.8%)</td><td style="color:#ef4444;font-weight:700">-14.96%</td><td>127.0%</td></tr>
+<tr><td>2022-08</td><td>创科(+6.3%) + 中石化(+4.8%)</td><td>创科 $88.1→$93.2 (+5.8%)</td><td>中石化 $3.7→$3.7 (+0.0%)</td><td style="color:#22c55e;font-weight:700">+2.89%</td><td>130.7%</td></tr>
+<tr><td>2022-09</td><td>安踏(+10.5%) + 腾讯(+8.3%)</td><td>安踏 $94.8→$83.2 (-12.2%)</td><td>腾讯 $310.6→$253.0 (-18.5%)</td><td style="color:#ef4444;font-weight:700">-15.36%</td><td>110.6%</td></tr>
+<tr><td>2022-10</td><td>银娱(+6.8%) + 中电信(+2.6%)</td><td>银娱 $45.5→$35.9 (-21.1%)</td><td>中电信 $2.8→$2.8 (-0.4%)</td><td style="color:#ef4444;font-weight:700">-10.74%</td><td>98.7%</td></tr>
+<tr><td>2022-11</td><td>小米(+1.1%) + 中海油(+0.4%)</td><td>小米 $9.0→$10.3 (+14.7%)</td><td>中海油 $9.4→$10.2 (+8.1%)</td><td style="color:#22c55e;font-weight:700">+11.36%</td><td>109.9%</td></tr>
+<tr><td>2022-12</td><td>平保(+50.2%) + 港交所(+46.3%)</td><td>平保 $49.4→$51.6 (+4.7%)</td><td>港交所 $314.0→$337.2 (+7.4%)</td><td style="color:#22c55e;font-weight:700">+6.02%</td><td>116.5%</td></tr>
+<tr><td>2023-01</td><td>新鸿基(+12.6%) + 腾讯(+12.1%)</td><td>新鸿基 $106.8→$111.1 (+4.0%)</td><td>腾讯 $317.2→$382.2 (+20.5%)</td><td style="color:#22c55e;font-weight:700">+12.25%</td><td>130.8%</td></tr>
+<tr><td>2023-02</td><td>比亚迪(+27.2%) + 中电信(+25.7%)</td><td>比亚迪 $82.5→$70.4 (-14.7%)</td><td>中电信 $3.9→$3.9 (+1.6%)</td><td style="color:#ef4444;font-weight:700">-6.57%</td><td>122.2%</td></tr>
+<tr><td>2023-03</td><td>中移动(+4.7%) + 汇丰(+3.1%)</td><td>中移动 $59.0→$63.6 (+7.8%)</td><td>汇丰 $59.9→$53.2 (-11.1%)</td><td style="color:#ef4444;font-weight:700">-1.66%</td><td>120.2%</td></tr>
+<tr><td>2023-04</td><td>阿里(+15.8%) + 中石化(+15.7%)</td><td>阿里 $99.0→$82.0 (-17.1%)</td><td>中石化 $4.7→$5.1 (+8.2%)</td><td style="color:#ef4444;font-weight:700">-4.45%</td><td>114.8%</td></tr>
+<tr><td>2023-05</td><td>国寿(+15.4%) + 中石油(+13.4%)</td><td>国寿 $15.0→$13.2 (-12.0%)</td><td>中石油 $5.4→$5.1 (-6.8%)</td><td style="color:#ef4444;font-weight:700">-9.40%</td><td>104.1%</td></tr>
+<tr><td>2023-06</td><td>汇丰(+2.8%) + 比亚迪(+0.2%)</td><td>汇丰 $57.4→$61.0 (+6.3%)</td><td>比亚迪 $78.0→$83.3 (+6.8%)</td><td style="color:#22c55e;font-weight:700">+6.55%</td><td>110.9%</td></tr>
+<tr><td>2023-07</td><td>创科(+17.2%) + 美团(+10.3%)</td><td>创科 $85.8→$88.0 (+2.6%)</td><td>美团 $123.9→$146.3 (+18.1%)</td><td style="color:#22c55e;font-weight:700">+10.35%</td><td>122.3%</td></tr>
+<tr><td>2023-08</td><td>阿里(+18.9%) + 美团(+18.1%)</td><td>阿里 $99.7→$90.2 (-9.5%)</td><td>美团 $149.0→$128.5 (-13.8%)</td><td style="color:#ef4444;font-weight:700">-11.64%</td><td>108.1%</td></tr>
+<tr><td>2023-09</td><td>中石化(+6.0%) + 中海油(+5.2%)</td><td>中石化 $4.6→$4.3 (-6.8%)</td><td>中海油 $13.4→$13.8 (+3.0%)</td><td style="color:#ef4444;font-weight:700">-1.88%</td><td>106.1%</td></tr>
+<tr><td>2023-10</td><td>建行(+5.2%) + 汇丰(+4.8%)</td><td>建行 $4.4→$4.4 (+0.5%)</td><td>汇丰 $61.7→$56.1 (-9.0%)</td><td style="color:#ef4444;font-weight:700">-4.27%</td><td>101.5%</td></tr>
+<tr><td>2023-11</td><td>小米(+13.6%) + 友邦(+6.3%)</td><td>小米 $14.2→$15.6 (+10.3%)</td><td>友邦 $67.4→$67.4 (+0.0%)</td><td style="color:#22c55e;font-weight:700">+5.16%</td><td>106.8%</td></tr>
+<tr><td>2023-12</td><td>腾讯(+13.2%) + 创科(+10.4%)</td><td>腾讯 $324.8→$293.6 (-9.6%)</td><td>创科 $79.2→$93.0 (+17.5%)</td><td style="color:#22c55e;font-weight:700">+3.94%</td><td>111.0%</td></tr>
+<tr><td>2024-01</td><td>创科(+17.5%) + 电能(+11.3%)</td><td>创科 $93.0→$83.2 (-10.6%)</td><td>电能 $45.2→$45.8 (+1.2%)</td><td style="color:#ef4444;font-weight:700">-4.69%</td><td>105.8%</td></tr>
+<tr><td>2024-02</td><td>中海油(+11.2%) + 中石油(+9.5%)</td><td>中海油 $14.4→$16.1 (+11.7%)</td><td>中石油 $5.6→$6.2 (+9.8%)</td><td style="color:#22c55e;font-weight:700">+10.73%</td><td>117.1%</td></tr>
+<tr><td>2024-03</td><td>美团(+26.8%) + 安踏(+19.9%)</td><td>美团 $79.0→$96.8 (+22.5%)</td><td>安踏 $75.8→$83.2 (+9.7%)</td><td style="color:#22c55e;font-weight:700">+16.11%</td><td>136.0%</td></tr>
+<tr><td>2024-04</td><td>创科(+26.8%) + 美团(+22.5%)</td><td>创科 $106.1→$109.4 (+3.1%)</td><td>美团 $99.8→$109.5 (+9.7%)</td><td style="color:#22c55e;font-weight:700">+6.41%</td><td>144.7%</td></tr>
+<tr><td>2024-05</td><td>腾讯(+12.4%) + 中海油(+12.0%)</td><td>腾讯 $349.0→$359.8 (+3.1%)</td><td>中海油 $20.0→$20.9 (+4.6%)</td><td style="color:#22c55e;font-weight:700">+3.85%</td><td>150.3%</td></tr>
+<tr><td>2024-06</td><td>平保(+10.6%) + 中石油(+10.5%)</td><td>平保 $40.2→$35.4 (-11.9%)</td><td>中石油 $8.0→$7.9 (-1.6%)</td><td style="color:#ef4444;font-weight:700">-6.78%</td><td>140.1%</td></tr>
+<tr><td>2024-07</td><td>中海油(+7.2%) + 比亚迪(+3.9%)</td><td>中海油 $23.0→$20.5 (-10.9%)</td><td>比亚迪 $77.3→$76.0 (-1.7%)</td><td style="color:#ef4444;font-weight:700">-6.30%</td><td>131.3%</td></tr>
+<tr><td>2024-08</td><td>电能(+17.0%) + 创科(+12.2%)</td><td>电能 $49.9→$54.5 (+9.1%)</td><td>创科 $99.6→$105.1 (+5.5%)</td><td style="color:#22c55e;font-weight:700">+7.32%</td><td>140.9%</td></tr>
+<tr><td>2024-09</td><td>小米(+16.2%) + 新鸿基(+12.4%)</td><td>小米 $19.3→$22.5 (+16.6%)</td><td>新鸿基 $76.0→$85.5 (+12.6%)</td><td style="color:#22c55e;font-weight:700">+14.61%</td><td>161.5%</td></tr>
+<tr><td>2024-10</td><td>美团(+45.1%) + 吉利(+39.7%)</td><td>美团 $178.0→$182.5 (+2.5%)</td><td>吉利 $12.4→$13.7 (+10.2%)</td><td style="color:#22c55e;font-weight:700">+6.34%</td><td>171.7%</td></tr>
+<tr><td>2024-11</td><td>小米(+18.7%) + 吉利(+10.2%)</td><td>小米 $27.0→$27.8 (+2.8%)</td><td>吉利 $13.6→$13.9 (+1.9%)</td><td style="color:#22c55e;font-weight:700">+2.34%</td><td>175.8%</td></tr>
+<tr><td>2024-12</td><td>小米(+2.8%) + 吉利(+1.9%)</td><td>小米 $28.2→$34.6 (+22.6%)</td><td>吉利 $14.0→$14.8 (+6.0%)</td><td style="color:#22c55e;font-weight:700">+14.33%</td><td>200.9%</td></tr>
+<tr><td>2025-01</td><td>小米(+22.6%) + 工行(+14.2%)</td><td>小米 $34.8→$38.1 (+9.6%)</td><td>工行 $5.0→$5.3 (+4.8%)</td><td style="color:#22c55e;font-weight:700">+7.19%</td><td>215.4%</td></tr>
+<tr><td>2025-02</td><td>小米(+9.6%) + 阿里(+6.6%)</td><td>小米 $38.9→$51.9 (+33.3%)</td><td>阿里 $92.5→$127.5 (+37.8%)</td><td style="color:#22c55e;font-weight:700">+35.53%</td><td>291.9%</td></tr>
+<tr><td>2025-03</td><td>阿里(+37.8%) + 比亚迪(+36.8%)</td><td>阿里 $129.8→$128.0 (-1.4%)</td><td>比亚迪 $125.4→$130.9 (+4.4%)</td><td style="color:#22c55e;font-weight:700">+1.51%</td><td>296.3%</td></tr>
+<tr><td>2025-04</td><td>长和(+12.0%) + 中石油(+8.4%)</td><td>长和 $44.0→$43.8 (-0.5%)</td><td>中石油 $6.3→$5.9 (-6.5%)</td><td style="color:#ef4444;font-weight:700">-3.46%</td><td>286.1%</td></tr>
+<tr><td>2025-05</td><td>电能(+10.0%) + 安踏(+6.7%)</td><td>电能 $51.1→$49.6 (-2.9%)</td><td>安踏 $90.1→$95.5 (+5.9%)</td><td style="color:#22c55e;font-weight:700">+1.50%</td><td>290.4%</td></tr>
+<tr><td>2025-06</td><td>银娱(+17.2%) + 新鸿基(+14.6%)</td><td>银娱 $33.4→$34.9 (+4.5%)</td><td>新鸿基 $84.2→$90.0 (+6.9%)</td><td style="color:#22c55e;font-weight:700">+5.69%</td><td>306.9%</td></tr>
+<tr><td>2025-07</td><td>小米(+19.9%) + 国寿(+19.7%)</td><td>小米 $60.4→$53.1 (-12.0%)</td><td>国寿 $18.4→$22.8 (+23.6%)</td><td style="color:#22c55e;font-weight:700">+5.82%</td><td>324.8%</td></tr>
+<tr><td>2025-08</td><td>国寿(+23.6%) + 中石油(+13.6%)</td><td>国寿 $22.6→$24.0 (+6.3%)</td><td>中石油 $7.6→$7.5 (-1.7%)</td><td style="color:#22c55e;font-weight:700">+2.29%</td><td>332.2%</td></tr>
+<tr><td>2025-09</td><td>吉利(+11.0%) + 腾讯(+8.2%)</td><td>吉利 $19.9→$19.6 (-1.5%)</td><td>腾讯 $605.0→$663.0 (+9.6%)</td><td style="color:#22c55e;font-weight:700">+4.04%</td><td>345.6%</td></tr>
+<tr><td>2025-10</td><td>阿里(+33.1%) + 汇丰(+9.7%)</td><td>阿里 $177.0→$165.1 (-6.7%)</td><td>汇丰 $110.0→$108.1 (-1.7%)</td><td style="color:#ef4444;font-weight:700">-4.23%</td><td>331.0%</td></tr>
+<tr><td>2025-11</td><td>中石油(+13.0%) + 国寿(+10.7%)</td><td>中石油 $8.1→$8.7 (+7.2%)</td><td>国寿 $24.8→$26.9 (+8.5%)</td><td style="color:#22c55e;font-weight:700">+7.82%</td><td>356.9%</td></tr>
+<tr><td>2025-12</td><td>国寿(+8.5%) + 中电信(+8.4%)</td><td>国寿 $27.0→$27.4 (+1.6%)</td><td>中电信 $5.9→$5.4 (-8.6%)</td><td style="color:#ef4444;font-weight:700">-3.50%</td><td>344.4%</td></tr>
+<tr><td>2026-01</td><td>平保(+14.5%) + 汇丰(+11.8%)</td><td>平保 $65.5→$72.7 (+11.1%)</td><td>汇丰 $121.8→$136.6 (+12.2%)</td><td style="color:#22c55e;font-weight:700">+11.61%</td><td>384.4%</td></tr>
+<tr><td>2026-02</td><td>新鸿基(+32.5%) + 国寿(+27.6%)</td><td>新鸿基 $124.3→$146.0 (+17.5%)</td><td>国寿 $34.2→$31.6 (-7.6%)</td><td style="color:#22c55e;font-weight:700">+4.93%</td><td>403.3%</td></tr>
+<tr><td>2026-03</td><td>创科(+19.8%) + 新鸿基(+17.5%)</td><td>创科 $125.5→$102.1 (-18.6%)</td><td>新鸿基 $146.0→$129.2 (-11.5%)</td><td style="color:#ef4444;font-weight:700">-15.08%</td><td>342.5%</td></tr>
+<tr><td>2026-04</td><td>吉利(+31.2%) + 比亚迪(+13.8%)</td><td>吉利 $21.4→$22.9 (+7.1%)</td><td>比亚迪 $106.9→$102.5 (-4.1%)</td><td style="color:#22c55e;font-weight:700">+1.50%</td><td>347.6%</td></tr>
+<tr><td>2026-05</td><td>中石油(+13.5%) + 国寿(+11.8%)</td><td>中石油 $12.1→$10.9 (-10.2%)</td><td>国寿 $29.2→$28.9 (-1.2%)</td><td style="color:#ef4444;font-weight:700">-5.66%</td><td>328.0%</td></tr>
+<tr><td>2026-06</td><td>长和(+7.4%) + 创科(+3.3%)</td><td>长和 $69.8→$68.4 (-2.0%)</td><td>创科 $115.8→$118.3 (+2.2%)</td><td style="color:#22c55e;font-weight:700">+0.08%</td><td>328.2%</td></tr>
+</tbody></table></div></div>
+
+<div class="ft">HSI Blue Chip Momentum Rotation Backtest · 2020-01 → 2026-06 · Yahoo Finance unadjusted prices</div>
+</div>
+
+<script>
+var M=["2020-01", "2020-02", "2020-03", "2020-04", "2020-05", "2020-06", "2020-07", "2020-08", "2020-09", "2020-10", "2020-11", "2020-12", "2021-01", "2021-02", "2021-03", "2021-04", "2021-05", "2021-06", "2021-07", "2021-08", "2021-09", "2021-10", "2021-11", "2021-12", "2022-01", "2022-02", "2022-03", "2022-04", "2022-05", "2022-06", "2022-07", "2022-08", "2022-09", "2022-10", "2022-11", "2022-12", "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05", "2026-06"];
+var C=[99.19, 113.97, 96.52, 97.96, 94.44, 105.68, 121.97, 124.9, 112.6, 128.76, 139.94, 154.82, 151.52, 141.71, 130.23, 127.76, 137.64, 142.44, 148.9, 135.86, 128.36, 128.69, 121.98, 108.95, 121.16, 123.94, 117.7, 114.4, 130.11, 149.31, 126.98, 130.65, 110.58, 98.7, 109.91, 116.54, 130.82, 122.22, 120.19, 114.85, 104.06, 110.88, 122.35, 108.11, 106.07, 101.54, 106.78, 110.98, 105.78, 117.13, 136.0, 144.73, 150.3, 140.11, 131.29, 140.9, 161.48, 171.73, 175.75, 200.93, 215.38, 291.9, 296.31, 286.07, 290.37, 306.9, 324.76, 332.2, 345.61, 331.01, 356.89, 344.4, 384.4, 403.34, 342.53, 347.65, 327.99, 328.24];
+var P=[-0.81, 14.9, -15.31, 1.49, -3.6, 11.9, 15.41, 2.4, -9.85, 14.35, 8.68, 10.63, -2.13, -6.47, -8.1, -1.9, 7.73, 3.49, 4.53, -8.75, -5.53, 0.26, -5.21, -10.68, 11.2, 2.29, -5.03, -2.8, 13.73, 14.76, -14.96, 2.89, -15.36, -10.74, 11.36, 6.02, 12.25, -6.57, -1.66, -4.45, -9.4, 6.55, 10.35, -11.64, -1.88, -4.27, 5.16, 3.94, -4.69, 10.73, 16.11, 6.41, 3.85, -6.78, -6.3, 7.32, 14.61, 6.34, 2.34, 14.33, 7.19, 35.53, 1.51, -3.46, 1.5, 5.69, 5.82, 2.29, 4.04, -4.23, 7.82, -3.5, 11.61, 4.93, -15.08, 1.5, -5.66, 0.08];
+var D=[0.0, 0.0, -15.31, -14.05, -17.14, -7.27, 0.0, 0.0, -9.85, 0.0, 0.0, 0.0, -2.13, -8.47, -15.88, -17.48, -11.1, -8.0, -3.82, -12.25, -17.09, -16.88, -21.21, -29.63, -21.74, -19.95, -23.98, -26.11, -15.96, -3.56, -17.98, -15.61, -28.58, -36.25, -29.01, -24.73, -15.5, -21.06, -22.37, -25.82, -32.79, -28.38, -20.97, -30.17, -31.49, -34.41, -31.03, -28.32, -31.68, -24.34, -12.16, -6.52, -2.92, -9.5, -15.2, -8.99, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -3.46, -2.0, 0.0, 0.0, 0.0, 0.0, -4.22, 0.0, -3.5, 0.0, 0.0, -15.08, -13.81, -18.68, -18.62];
+var SN=["\u6bd4\u4e9a\u8fea", "\u5c0f\u7c73", "\u5409\u5229", "\u7f8e\u56e2", "\u521b\u79d1", "\u4e2d\u6d77\u6cb9", "\u6c47\u4e30", "\u4e2d\u77f3\u6cb9", "\u817e\u8baf", "\u963f\u91cc", "\u56fd\u5bff", "\u5b89\u8e0f", "\u65b0\u9e3f\u57fa", "\u94f6\u5a31", "\u4e2d\u7535\u4fe1"];
+var SC=[18, 15, 12, 11, 11, 9, 9, 9, 7, 7, 7, 6, 5, 4, 4];
+var SR=[4.16, 4.72, 4.01, 4.69, 0.42, -0.05, 1.51, -1.17, 1.0, -2.6, 2.75, 4.04, 5.9, -3.93, -5.27];
+var YC={"2020": 54.8, "2021": -29.6, "2022": 7.0, "2023": -4.8, "2024": 81.0, "2025": 71.4, "2026": -4.7};
+Chart.defaults.color='#94a3b8';
+Chart.defaults.borderColor='#334155';
+new Chart(document.getElementById('c1'),{type:'line',data:{labels:M,datasets:[{label:'Cumulative',data:C,borderColor:'#3b82f6',backgroundColor:'rgba(59,130,246,.08)',fill:true,tension:.3,pointRadius:2,pointHoverRadius:6},{label:'Baseline',data:M.map(function(){return 100}),borderColor:'#475569',borderDash:[5,5],pointRadius:0}]},options:{responsive:true,plugins:{legend:{display:false},tooltip:{callbacks:{label:function(c){return c.parsed.y.toFixed(1)+'%'}}}},scales:{x:{ticks:{maxTicksLimit:12}},y:{ticks:{callback:function(v){return v+'%'}}}}}});
+new Chart(document.getElementById('c2'),{type:'bar',data:{labels:M,datasets:[{data:P,backgroundColor:P.map(function(v){return v>=0?'rgba(34,197,94,.7)':'rgba(239,68,68,.7)'}),borderRadius:3}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{x:{ticks:{maxTicksLimit:12}},y:{ticks:{callback:function(v){return v+'%'}}}}}});
+new Chart(document.getElementById('c3'),{type:'line',data:{labels:M,datasets:[{data:D,borderColor:'#ef4444',backgroundColor:'rgba(239,68,68,.1)',fill:true,tension:.3,pointRadius:2}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{x:{ticks:{maxTicksLimit:12}},y:{ticks:{callback:function(v){return v+'%'}},max:0}}}});
+new Chart(document.getElementById('c4'),{type:'bar',data:{labels:Object.keys(YC),datasets:[{data:Object.values(YC),backgroundColor:Object.values(YC).map(function(v){return v>=0?'rgba(34,197,94,.7)':'rgba(239,68,68,.7)'}),borderRadius:6}]},options:{responsive:true,plugins:{legend:{display:false}},scales:{y:{ticks:{callback:function(v){return v+'%'}}}}}});
+new Chart(document.getElementById('c5'),{type:'bar',data:{labels:SN,datasets:[{data:SC,backgroundColor:SR.map(function(v){return v>=0?'rgba(59,130,246,.7)':'rgba(239,68,68,.7)'}),borderRadius:4}]},options:{responsive:true,indexAxis:'y',plugins:{legend:{display:false}},scales:{x:{beginAtZero:true}}}});
+</script></body></html>
